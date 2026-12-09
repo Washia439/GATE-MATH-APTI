@@ -1,0 +1,1148 @@
+{
+  "year": 2021,
+  "status": "available",
+  "note": null,
+  "sets": [
+    "SET-1",
+    "SET-2"
+  ],
+  "totalQuestions": 42,
+  "totalMarks": 64,
+  "subjectCounts": {
+    "Engineering Mathematics": 5,
+    "Discrete Mathematics": 17,
+    "General Aptitude": 20
+  },
+  "typeCounts": {
+    "MCQ": 26,
+    "MSQ": 5,
+    "NAT": 11
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2021-set-1-1121156",
+      "sourceId": 1121156,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The ratio of boys to girls in a class is 7 to 3.<br><br>\n\nAmong the options below, an acceptable value for the total number of students in the class is:",
+      "options": [
+        "21",
+        "37",
+        "50",
+        "73"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Boys : girls = 7 : 3, so the total must be a multiple of 7 + 3 = 10. Only 50 is (35 boys, 15 girls).<br><br>\n<b>Answer: 50</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357476/gate-cse-2021-set-1-ga-question-1#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121157",
+      "sourceId": 1121157,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A polygon is convex if, for every pair of points, P and Q belonging to the polygon, the line segment PQ lies completely inside or on the polygon.\n<br>\nWhich one of the following is NOT a convex polygon?<br><img src=\"/pyq/images/GATE_CS_20211_q57.jpg\" />",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Shape (A) has a notch (an inward corner). A segment between two points on either side of the notch passes outside the shape, so it is <b>not convex</b>. The triangle, square and trapezium are convex.<br><br>\n<b>Answer: A</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357475/gate-cse-2021-set-1-ga-question-2#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121158",
+      "sourceId": 1121158,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Consider the following sentences:\n<br><br>\ni.   Everybody in the class is prepared for the exam.\n<br>ii.  Babu invited Danish to his home because he enjoys playing chess.<br><br>\nWhich of the following is the CORRECT observation about the above two sentences?",
+      "options": [
+        "(i) is grammatically correct and (ii) is unambiguous",
+        "(i) is grammatically incorrect and (ii) is unambiguous",
+        "(i) is grammatically correct and (ii) is ambiguous",
+        "(i) is grammatically incorrect and (ii) is ambiguous"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Checking each statement:<br>- (i) \"Everybody ... is prepared\" is grammatically correct (\"everybody\" takes a singular verb).<br>\n- (ii) \"he\" could mean Babu or Danish [latex]\\rightarrow[/latex] <b>ambiguous</b>.<br><br>\n<b>Answer: (i) is grammatically correct and (ii) is ambiguous</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357474/gate-cse-2021-set-1-ga-question-3#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121159",
+      "sourceId": 1121159,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "<br><img src=\"/pyq/images/GATE_CS_20211_q59a.jpg\" /><br>A circular sheet of paper is folded along the lines in the direction shown. The paper, after being punched in the final folded state as shown and unfolded in the reverse order of folding, will look like _______.<br><img src=\"/pyq/images/GATE_CS_20211_q59b.jpg\" />",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Unfold in reverse order:<br>\n- The punch on the vertical fold line opens into a <b>long horizontal</b> slot at the top; unfolding the horizontal fold copies it to the bottom.<br>\n- The small punch on the horizontal fold line opens into a <b>small vertical</b> slot; unfolding the vertical fold copies it to the other side.<br>\n- The quarter-circle at the corner becomes a full circle in the centre.<br><br>\nThis is pattern (A): long horizontal slots top and bottom, small vertical slots left and right.<br><br>\n<b>Answer: A</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357473/gate-cse-2021-set-1-ga-question-4#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121160",
+      "sourceId": 1121160,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "_________ is to surgery as writer is to ___________\n<br><br>\nWhich one of the following options maintains a similar logical relation in the above sentence?",
+      "options": [
+        "Plan, outline",
+        "Hospital, library",
+        "Doctor, book",
+        "Medicine, grammar"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "A <b>doctor</b> performs surgery; a writer produces a <b>book</b> (person : their work).<br><br>\n<b>Answer: Doctor, book</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357472/gate-cse-2021-set-1-ga-question-5#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121161",
+      "sourceId": 1121161,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "We have 2 rectangular sheets of paper, M and N, of dimensions 6 cm x 1 cm each. Sheet M is rolled to form an open cylinder by bringing the short edges of the sheet together. Sheet N is cut into equal square patches and assembled to form the largest possible closed cube. Assuming the ends of the cylinder are closed, the ratio of the volume of the cylinder to that of the cube is _________",
+      "options": [
+        "[latex]\\frac{\\pi}{2}[/latex]",
+        "[latex]\\frac{3}{\\pi}[/latex]",
+        "[latex]\\frac{9}{\\pi}[/latex]",
+        "[latex]3 \\pi [/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "<b>Cylinder</b>: short edges (1 cm) joined [latex]\\rightarrow[/latex] circumference 6, height 1. [latex]r=\\frac{3}{\\pi}[/latex], [latex]V=\\pi r^2h=\\frac{9}{\\pi}[/latex].<br><br>\n<b>Cube</b>: area 6 cm[latex]^2[/latex] cut into 6 squares of 1 cm[latex]^2[/latex] [latex]\\rightarrow[/latex] side 1, V = 1.<br><br>\nRatio [latex]=\\frac{9}{\\pi}[/latex]<br><br>\n<b>Answer: [latex]\\frac{9}{\\pi}[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357471/gate-cse-2021-set-1-ga-question-6#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121162",
+      "sourceId": 1121162,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "[latex]\\begin{array}{|c|c|c|c|} \\hline \\textbf{Items} & \\textbf{Cost} & \\textbf{Profit \\%} & \\textbf{Marked Price} \\\\ & (Rs.) & & (Rs.) \\\\ \\hline P &5,400 &---&5,860\\\\ \\hline Q&---&25&10,000\\\\ \\hline \\end{array}[/latex] <br><br>Details of prices of two items P and Q are presented in the above table. The ratio of cost of item P to cost of item Q is 3:4. Discount is calculated as the difference between the marked price and the selling price. The profit percentage is calculated as the ratio of the difference between selling price and cost, to the cost <br>\n\n[latex](\\text{Profit} \\%=\\dfrac{\\text{Selling price - Cost}}{\\text{Cost}} \\times 100)[/latex]\n<br>The discount on item Q, as a percentage of its marked price, is _______",
+      "options": [
+        "25",
+        "12.5",
+        "10",
+        "5"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Cost of Q = [latex]5400\\times\\frac43=7200[/latex].<br>\nSelling price of Q = 7200 [latex]\\times[/latex] 1.25 = 9000.<br>\nDiscount = 10000 [latex]-[/latex] 9000 = 1000 = 10% of the marked price.<br><br>\n<b>Answer: 10</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357470/gate-cse-2021-set-1-ga-question-7#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121163",
+      "sourceId": 1121163,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "There are five bags each containing identical sets of ten distinct chocolates. One chocolate is picked from each bag.\n<br>\nThe probability that at least two chocolates are identical is _________",
+      "options": [
+        "0.3024",
+        "0.4235",
+        "0.6976",
+        "0.8125"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "P(all 5 different) = [latex]\\frac{10\\times9\\times8\\times7\\times6}{10^5}=\\frac{30240}{100000}=0.3024[/latex]<br><br>\nP(at least two identical) = 1 [latex]-[/latex] 0.3024 = 0.6976<br><br>\n<b>Answer: 0.6976</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357469/gate-cse-2021-set-1-ga-question-8#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121164",
+      "sourceId": 1121164,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Given below are two statements 1 and 2, and two conclusions I and II<br><br>\nStatement 1: All bacteria are microorganisms.<br>\nStatement 2: All pathogens are microorganisms.<br><br>\nConclusion I: Some pathogens are bacteria.<br>\nConclusion II: All pathogens are not bacteria.<br><br>\nBased on the above statements and conclusions, which one of the following options is logically CORRECT?",
+      "options": [
+        "Only conclusion I is correct",
+        "Only conclusion II is correct",
+        "Either conclusion I or II is correct",
+        "Neither conclusion I nor II is correct"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Both bacteria and pathogens are inside \"microorganisms\", but nothing says how bacteria and pathogens relate to each other. They may overlap or not, so neither \"some pathogens are bacteria\" nor \"all pathogens are not bacteria\" follows. They are also not complementary (both could fail), so \"either\" is wrong too.<br><br>\n<b>Answer: Neither conclusion I nor II is correct</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357468/gate-cse-2021-set-1-ga-question-9#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121165",
+      "sourceId": 1121165,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Some people suggest anti-obesity measures (AOM) such as displaying calorie information in restaurant menus. Such measures sidestep addressing the core problems that cause obesity: poverty and income inequality.<br><br>\n\nWhich one of the following statements summarizes the passage?",
+      "options": [
+        "The proposed AOM addresses the core problems that cause obesity",
+        "If obesity reduces, poverty will naturally reduce, since obesity causes poverty",
+        "AOM are addressing the core problems and are likely to succeed",
+        "AOM are addressing the problem superficially"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The passage says these measures \"sidestep\" the core problems (poverty and inequality). So they deal with obesity only on the surface.<br><br>\n<b>Answer: AOM are addressing the problem superficially</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357467/gate-cse-2021-set-1-ga-question-10#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121120",
+      "sourceId": 1121120,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "NAT",
+      "question": "Consider the following expression.<br>[latex]\\lim_{x\\rightarrow-3}\\frac{\\sqrt{2x+22}-4}{x+3}[/latex]\n<br>\nThe value of the above expression (rounded to 2 decimal places) is ___________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.25,
+        "max": 0.25
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "At x = [latex]-[/latex]3 the numerator is [latex]\\sqrt{16}-4=0[/latex] (form 0/0). Use L'Hospital:<br>\n[latex]\\frac{d}{dx}\\sqrt{2x+22}=\\frac{1}{\\sqrt{2x+22}}[/latex] [latex]\\rightarrow[/latex] at x = [latex]-[/latex]3: [latex]\\frac14=0.25[/latex]<br><br>\n<b>Answer: 0.25</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/357431/gate-cse-2021-set-1-question-20#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121152",
+      "sourceId": 1121152,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "NAT",
+      "question": "Consider the following matrix.<br>[latex]\\begin{pmatrix} 0 & 1 & 1 & 1\\\\ 1& 0& 1 & 1\\\\ 1& 1 & 0 & 1 \\\\1 & 1 & 1 & 0 \\end{pmatrix}[/latex]<br>The largest eigenvalue of the above matrix is __________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "The matrix is [latex]J-I[/latex], where J is the 4 [latex]\\times[/latex] 4 all-ones matrix.<br>\nEigenvalues of J: 4, 0, 0, 0. Subtracting 1: 3, [latex]-[/latex]1, [latex]-[/latex]1, [latex]-[/latex]1.<br><br>\nLargest = 3<br><br>\n<b>Answer: 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/357399/gate-cse-2021-set-1-question-52#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121107",
+      "sourceId": 1121107,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Let p and q be two propositions. Consider the following two formulae in propositional logic.<br>\n<br>[latex]S1: (\\neg p\\wedge(p\\vee q))\\rightarrow q[/latex]<br>[latex]S2: q\\rightarrow(\\neg p\\wedge(p\\vee q))[/latex]<br><br>Which one of the following choices is correct?",
+      "options": [
+        "Both S1 and S2 are tautologies.",
+        "S1 is a tautology but S2 is not a tautology",
+        "S1 is not a tautology but S2 is a tautology",
+        "Niether S1 nor S2 is a tautology"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Checking each statement:<br>- S1: [latex]\\neg p\\wedge(p\\vee q)\\equiv\\neg p\\wedge q[/latex], and [latex](\\neg p\\wedge q)\\rightarrow q[/latex] is always true [latex]\\rightarrow[/latex] tautology.<br>\n- S2: take p = q = 1: q is true but [latex]\\neg p\\wedge(p\\vee q)[/latex] is false [latex]\\rightarrow[/latex] S2 is false [latex]\\rightarrow[/latex] not a tautology.<br><br>\n<b>Answer: S1 is a tautology but S2 is not a tautology</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357445/gate-cse-2021-set-1-question-7#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121116",
+      "sourceId": 1121116,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Planar Graph",
+      "questionType": "NAT",
+      "question": "In an undirected connected planar graph G, there are eight vertices and five faces. The number of edges in G is _________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 11,
+        "max": 11
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Euler's formula for a connected planar graph: V [latex]-[/latex] E + F = 2.<br><br>\n8 [latex]-[/latex] E + 5 = 2 [latex]\\rightarrow[/latex] E = 11<br><br>\n<b>Answer: 11</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357435/gate-cse-2021-set-1-question-16#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121118",
+      "sourceId": 1121118,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "The lifetime of a component of a certain type is a random variable whose probability density function is exponentially distributed with parameter 2. For a randomly picked component of this type, the probability that its lifetime exceeds the expected lifetime (rounded to 2 decimal places) is _________",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.35,
+        "max": 0.39
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Exponential with [latex]\\lambda=2[/latex]: mean = [latex]\\frac1\\lambda=\\frac12[/latex], and [latex]P(X \\gt x)=e^{-\\lambda x}[/latex].<br><br>\n[latex]P\\left(X \\gt \\frac12\\right)=e^{-2\\cdot\\frac12}=e^{-1}\\approx0.37[/latex]<br><br>\n<b>Answer: 0.37</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357433/gate-cse-2021-set-1-question-18#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121119",
+      "sourceId": 1121119,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Combination",
+      "questionType": "NAT",
+      "question": "There are 6 jobs with distinct difficulty levels, and 3 computers with distinct processing speeds. Each job is assigned to a computer such that:<br><br>\n\nThe fastest computer gets the toughest job and the slowest computer gets the easiest job.<br>\nEvery computer gets at least one job.<br><br>\nThe number of ways in which this can be done is ___________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 65,
+        "max": 65
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "The toughest job goes to the fastest and the easiest to the slowest. The other 4 jobs can go to any of the 3 computers: [latex]3^4=81[/latex] ways.<br><br>\nThe middle computer must get at least one job; remove the cases where all 4 go to the other two: [latex]2^4=16[/latex].<br><br>\n81 [latex]-[/latex] 16 = 65<br><br>\n<b>Answer: 65</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357432/gate-cse-2021-set-1-question-19#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121134",
+      "sourceId": 1121134,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Group Theory",
+      "questionType": "MCQ",
+      "question": "Let G be a group of order 6, and H be a subgroup of G such that 1 < |H| < 6. Which one of the following options is correct?",
+      "options": [
+        "Both G and H are always cyclic.",
+        "G may not be cyclic, but H is always cyclic.",
+        "G is always cyclic, but H may not be cyclic.",
+        "Both G and H may not be cyclic."
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Checking each statement:<br>- G can be the non-abelian group [latex]S_3[/latex] (order 6), which is not cyclic.<br>\n- By Lagrange, |H| divides 6 and is strictly between 1 and 6, so |H| = 2 or 3, which are primes. Every group of prime order is cyclic.<br><br>\n<b>Answer: G may not be cyclic, but H is always cyclic</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357417/gate-cse-2021-set-1-question-34#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121135",
+      "sourceId": 1121135,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "Consider the two statements.\n<br><br>\nS1: There exist random variables [latex]X[/latex] and [latex]Y[/latex] such that [latex]\\left(\\mathbb E[(X-\\mathbb E(X))(Y-\\mathbb E(Y))]\\right)^2 > \\textsf{Var}[X]\\textsf{Var}[Y][/latex]<br>\nS2: For all random variables [latex]X[/latex] and [latex]Y[/latex], [latex]\\textsf{Cov}[X,Y]=\\mathbb E \\left[|X-\\mathbb E[X]||Y-\\mathbb E[Y]|\\right ][/latex]<br><br>\nWhich one of the following choices is correct?",
+      "options": [
+        "Both S1 and S2 are true.",
+        "S1 is true, but S2 is false.",
+        "S1 is false, but S2 is true.",
+        "Both S1 and S2 are false."
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Checking each statement:<br>- S1: the left side is [latex]Cov(X,Y)^2[/latex]. By Cauchy-Schwarz, [latex]Cov(X,Y)^2\\le Var(X)Var(Y)[/latex] always, so S1 is FALSE.<br>\n- S2: the right side is always [latex]\\ge0[/latex], but covariance can be negative (e.g. Y = [latex]-[/latex]X) [latex]\\rightarrow[/latex] FALSE.<br><br>\n<b>Answer: Both S1 and S2 are false</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357416/gate-cse-2021-set-1-question-35#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121141",
+      "sourceId": 1121141,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MSQ",
+      "question": "An articulation point in a connected graph is a vertex such that removing the vertex and its incident edges disconnects the graph into two or more connected components.\n<br>\nLet T be a DFS tree obtained by doing DFS in a connected undirected graph G.\n<br>\nWhich of the following options is/are correct?",
+      "options": [
+        "Root of T can never be an articulation point in G.",
+        "Root of T is an articulation point in G if and only if it has 2 or more children.",
+        "A leaf of T can be an articulation point in G.",
+        "If u is an articulation point in G such that x is an ancestor of u in T and y is a descendent of u in T, then all paths from x to y in G must pass through u."
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Checking each statement:<br>- The root is an articulation point exactly when it has <b>two or more</b> DFS children: there are no cross edges in an undirected DFS, so its subtrees connect only through the root [latex]\\text{---}[/latex] TRUE (option 1 is FALSE).<br>\n- A leaf of T: removing it leaves the rest of T connected [latex]\\rightarrow[/latex] never an articulation point [latex]\\text{---}[/latex] FALSE.<br>\n- Option 4: y's subtree may have a back edge to an ancestor above u (u is an articulation point because of another subtree), giving a path from x to y that avoids u [latex]\\text{---}[/latex] FALSE.<br><br>\n<b>Answer: Root of T is an articulation point iff it has 2 or more children</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357410/gate-cse-2021-set-1-question-41#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121143",
+      "sourceId": 1121143,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Relation",
+      "questionType": "MSQ",
+      "question": "A relation [latex]R[/latex] is said to be circular if [latex]aRb[/latex] and [latex]bRc[/latex] together imply [latex]cRa[/latex].\n<br>\nWhich of the following options is/are correct?",
+      "options": [
+        "If a relation S is reflexive and symmetric, then S is an equivalence relation.",
+        "If a relation S is circular and symmetric, then S is an equivalence relation.",
+        "If a relation S is reflexive and circular, then S is an equivalence relation.",
+        "If a relation S is transitive and circular, then S is an equivalence relation."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "<b>Reflexive + circular</b> gives an equivalence relation:<br>\n- Symmetric: aRb and bRb (reflexive) [latex]\\Rightarrow[/latex] bRa (circular).<br>\n- Transitive: aRb and bRc [latex]\\Rightarrow[/latex] cRa (circular) [latex]\\Rightarrow[/latex] aRc (symmetric).<br><br>\nThe others fail: reflexive + symmetric need not be transitive; circular + symmetric need not be reflexive (e.g. the empty relation); transitive + circular need not be reflexive either.<br><br>\n<b>Answer: Reflexive and circular [latex]\\Rightarrow[/latex] equivalence relation</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357408/gate-cse-2021-set-1-question-43#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-1-1121154",
+      "sourceId": 1121154,
+      "year": 2021,
+      "set": "SET-1",
+      "exam": "GATE CSE 2021 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "A sender (S) transmits a signal, which can be one of the two kinds: H and L with probabilities 0.1 and 0.9 respectively, to a receiver (R)<br>\nIn the graph below, the weight of edge [latex](u,v)[/latex] is the probability of receiving [latex]v[/latex] when [latex]u[/latex] is transmitted, where [latex]u,v\\in\\{H,L\\}[/latex]. For example, the probability that the received signal is [latex]L[/latex] given the transmitted signal was [latex]H[/latex], is 0.7.\n<br><img src=\"/pyq/images/GATE_CS_20211_q54.jpg\" /><br>\nIf the received signal is [latex]H[/latex], the probability that the transmitted signal was [latex]H[/latex] (rounded to 2 decimal places) is __________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.04,
+        "max": 0.04
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "From the graph: P(recv H | sent H) = 0.3 and P(recv H | sent L) = 0.8.<br><br>\nP(recv H) = 0.1 [latex]\\times[/latex] 0.3 + 0.9 [latex]\\times[/latex] 0.8 = 0.03 + 0.72 = 0.75<br><br>\nBayes: [latex]P(\\text{sent H}\\mid\\text{recv H})=\\frac{0.03}{0.75}=0.04[/latex]<br><br>\n<b>Answer: 0.04</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357396/gate-cse-2021-set-1-question-54#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121256",
+      "sourceId": 1121256,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Gauri said that she can play the keyboard __________ her sister.",
+      "options": [
+        "as well as",
+        "as better as",
+        "as nicest as",
+        "as worse as"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "The correct comparison phrase is \"<b>as well as</b>\" (as + adverb + as). \"As better as\", \"as nicest as\" and \"as worse as\" are ungrammatical.<br><br>\n<b>Answer: as well as</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357549/gate-cse-2021-set-2-ga-question-1#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121257",
+      "sourceId": 1121257,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "<br><img src=\"/pyq/images/GATE_CS_20212_q57a.jpg\" /><br>A transparent square sheet shown above is folded along the dotted line. The folded sheet will look like ___________<br><img src=\"/pyq/images/GATE_CS_20212_q57b.jpg\" /><br>",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "The sheet is transparent, so folding the left half over the dotted line puts the <b>mirror image</b> of the left drawing on top of the right half.<br><br>\nThe rising curve on the left reflects into a falling curve that meets the existing curve at the fold, making a closed lens. The two small vertical ticks on the left reflect and join the two horizontal dashes, giving the step-shaped marks inside the lens. Only option B shows this.<br><br>\n<b>Answer: B</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357548/gate-cse-2021-set-2-ga-question-2#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121258",
+      "sourceId": 1121258,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "If [latex]\\theta[/latex] is the angle, in degrees, between the longest diagonal of the cube and any one of the edges of the cube, then, [latex]\\cos \\theta =[/latex]",
+      "options": [
+        "[latex]\\frac{1}{2}[/latex]",
+        "[latex]\\frac{1}{\\sqrt{3}}[/latex]",
+        "[latex]\\frac{1}{\\sqrt{2}}[/latex]",
+        "[latex]\\frac{\\sqrt{3}}{2}[/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "For a cube of side a, the long diagonal is (a, a, a) with length [latex]a\\sqrt3[/latex]. An edge along the x-axis is (a, 0, 0).<br><br>\n[latex]\\cos\\theta=\\frac{a\\cdot a}{a\\cdot a\\sqrt3}=\\frac{1}{\\sqrt3}[/latex]<br><br>\n<b>Answer: [latex]\\frac{1}{\\sqrt3}[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357547/gate-cse-2021-set-2-ga-question-3#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121259",
+      "sourceId": 1121259,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "If [latex]\\left( x - \\dfrac{1}{2} \\right)^2 - \\left( x- \\dfrac{3}{2} \\right) ^2 = x+2[/latex], then the value of [latex]x[/latex] is:",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Difference of squares: [latex](x-\\tfrac12)^2-(x-\\tfrac32)^2=\\left[(x-\\tfrac12)-(x-\\tfrac32)\\right]\\left[(x-\\tfrac12)+(x-\\tfrac32)\\right]=1\\cdot(2x-2)[/latex]<br><br>\n[latex]2x-2=x+2\\Rightarrow x=4[/latex]<br><br>\n<b>Answer: 4</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357546/gate-cse-2021-set-2-ga-question-4#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121260",
+      "sourceId": 1121260,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Pen : Write :: Knife :  _______<br><br>\nWhich one of the following options maintains a similar logical relation in the above?",
+      "options": [
+        "Vegetables",
+        "Sharp",
+        "Cut",
+        "Blunt"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "A pen is used to <b>write</b>; a knife is used to <b>cut</b> (tool : its function).<br><br>\n<b>Answer: Cut</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357545/gate-cse-2021-set-2-ga-question-5#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121261",
+      "sourceId": 1121261,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Listening to music during exercise improves performance and reduces discomfort. Scientists researched whether listening to music while studying can help students learn better and the results were inconclusive. Students who needed external stimulation for studying fared worse while students who did not need any external stimulation benefited from music.<br><br>\nWhich one of the following statements is the CORRECT inference of the above passage?",
+      "options": [
+        "Listening to music has no effect on learning and a positive effect on physical exercise",
+        "Listening to music has a clear positive effect both in physical exercise and on learning",
+        "Listening to music has a clear positive effect on physical exercise. Music has a positive effect on learning only in some students",
+        "Listening to music has a clear positive effect on learning in all students. Music has a positive effect only in some students who exercise"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The passage says music clearly helps physical exercise, but for studying the results were mixed: it helped some students and hurt others.<br><br>\n<b>Answer: Clear positive effect on exercise; positive effect on learning only in some students</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357544/gate-cse-2021-set-2-ga-question-6#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121262",
+      "sourceId": 1121262,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "<br><img src=\"/pyq/images/GATE_CS_20212_q62a.jpg\" /><br>A jigsaw puzzle has 2 pieces. One of the pieces is shown above. Which one of the given options for the missing piece when assembled will form a rectangle? The piece can be moved, rotated or flipped to assemble with the above piece.<br><img src=\"/pyq/images/GATE_CS_20212_q62b.jpg\" /><br>",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The given piece has a straight right edge and a jagged left edge with teeth of different lengths. The missing piece, rotated to sit next to it, must have teeth that exactly fill those gaps.<br><br>\nOnly option A has the matching pattern of widths and depths, so together they form a rectangle.<br><br>\n<b>Answer: A</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357543/gate-cse-2021-set-2-ga-question-7#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121263",
+      "sourceId": 1121263,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The number of students in three classes is in the ratio 3:13:6. If 18 students are added to each class, the ratio changes to 15:35:21.\n<br><br>\nThe total number of students in all the three classes in the beginning was:",
+      "options": [
+        "22",
+        "66",
+        "88",
+        "110"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Let the classes be 3k, 13k, 6k. After adding 18 to each:<br>\n[latex]\\frac{3k+18}{13k+18}=\\frac{15}{35}=\\frac37\\Rightarrow21k+126=39k+54\\Rightarrow k=4[/latex]<br><br>\nInitial total = 22k = 88. (Check: 30 : 70 : 42 = 15 : 35 : 21 True)<br><br>\n<b>Answer: 88</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357542/gate-cse-2021-set-2-ga-question-8#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121264",
+      "sourceId": 1121264,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "<br><img src=\"/pyq/images/GATE_CS_20212_q64.jpg\" /><br>The number of units of a product sold in three different years and the respective net profits are presented in the figure above. The cost/unit in Year 3 was Re. 1, which was half the cost/unit in Year 2. The cost/unit in Year 3 was one-third of the cost/unit in Year 1. Taxes were paid on the selling price at 10%, 13%, and 15% respectively for the three years. Net profit is calculated as the difference between the selling price and teh sum of cost and taxes paid in that year.<br><br>\nThe ratio of the selling price in Year 2 to the selling price in Year 3 is _________.",
+      "options": [
+        "04:03",
+        "01:01",
+        "03:04",
+        "01:02"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Cost/unit: Year 3 = 1, Year 2 = 2.<br>\nNet profit = SP [latex]-[/latex] cost [latex]-[/latex] tax on SP = SP(1 [latex]-[/latex] t) [latex]-[/latex] cost.<br>\n- Year 2: 200 units, cost 400, profit 296, tax 13%: [latex]0.87\\,SP=696\\Rightarrow SP=800[/latex]<br>\n- Year 3: 300 units, cost 300, profit 210, tax 15%: [latex]0.85\\,SP=510\\Rightarrow SP=600[/latex]<br><br>\nRatio = 800 : 600 = 4 : 3<br><br>\n<b>Answer: 4 : 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357541/gate-cse-2021-set-2-ga-question-9#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121265",
+      "sourceId": 1121265,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Six students P, Q, R, S, T and U, with distinct heights, compare their heights and make the following observations.<br><br>\nObservation I: S is taller than R.<br>\nObservation II: Q is the shortest of all.<br>\nObservation III: U is taller than only one student.<br>\nObservation IV: T is taller than S but is not the tallest<br><br>\nThe number of students that are taller than R is the same as the number of students shorter than ____________.",
+      "options": [
+        "T",
+        "R",
+        "S",
+        "P"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "From the observations: Q is shortest, U is second shortest, and T is taller than S but not tallest, so P is the tallest. R is shorter than S and above U.<br><br>\nOrder (short [latex]\\rightarrow[/latex] tall): Q, U, R, S, T, P.<br><br>\nTaller than R: S, T, P = 3. Shorter than S: R, U, Q = 3.<br><br>\n<b>Answer: S</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/357540/gate-cse-2021-set-2-ga-question-10#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121224",
+      "sourceId": 1121224,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "NAT",
+      "question": "Suppose that P is a 4x5 matrix such that every solution of the equation Px=0 is a scalar multiple of [latex]\\begin{bmatrix} 2 & 5 & 4 &3 & 1 \\end{bmatrix}^T[/latex]. The rank of P is _______",
+      "options": [],
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "All solutions of Px = 0 are multiples of one vector [latex]\\rightarrow[/latex] nullity = 1.<br>\nP has 5 columns, so by rank-nullity: rank = 5 [latex]-[/latex] 1 = 4.<br><br>\n<b>Answer: 4</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/357516/gate-cse-2021-set-2-question-24#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121225",
+      "sourceId": 1121225,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "NAT",
+      "question": "Suppose that [latex]f: \\mathbb{R} \\rightarrow \\mathbb{R}[/latex] is a continuous function on the interval [-3,3] and a differentiable function in the interval (-3,3) such that for every [latex]x[/latex] in the interval, [latex]f'(x) \\leq 2[/latex]. If [latex]f(-3) =7[/latex], then [latex]f(3) [/latex] is at most __________",
+      "options": [],
+      "correctAnswer": {
+        "min": 19,
+        "max": 19
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "By the mean value theorem, [latex]f(3)-f(-3)=f'(c)\\cdot6\\le2\\times6=12[/latex].<br><br>\n[latex]f(3)\\le7+12=19[/latex]<br><br>\n<b>Answer: 19</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/357515/gate-cse-2021-set-2-question-25#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121237",
+      "sourceId": 1121237,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "For two n-dimensional real vectors [latex]P[/latex] and [latex]Q[/latex], the operation [latex]s(P,Q)[/latex] is defined as follows:\n<br><br>\n[latex]s(P,Q) = \\displaystyle \\sum_{i=1}^n (P[i] \\cdot Q[i])[/latex]\n<br><br>Let [latex]\\mathcal{L}[/latex] be a set of 10-dimensional non-zero real vectors such that for every pair of distinct vectors [latex]P,Q \\in \\mathcal{L}, s(P,Q)=0[/latex]. What is the maximum cardinality possible for the set [latex]\\mathcal{L}[/latex]?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "100"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "s(P, Q) is the dot product, so the set contains mutually <b>orthogonal</b> non-zero vectors. Such vectors are linearly independent, and [latex]\\mathbb{R}^{10}[/latex] has at most 10 independent vectors (e.g. the 10 unit vectors).<br><br>\n<b>Answer: 10</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/357503/gate-cse-2021-set-2-question-37#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121211",
+      "sourceId": 1121211,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Functions",
+      "questionType": "MSQ",
+      "question": "Consider the following sets, where [latex]n\\geq 2[/latex]:<br><br>\n\nS1: Set of all nxn matrices with entries from the set [latex]\\{a, b, c\\}[/latex]<br>\nS2: Set of all functions from the set[latex]\\{0,1,2,...,n^2-1\\}[/latex] to the set [latex]\\{0, 1, 2 \\}[/latex]<br><br>\nWhich of the following choice(s) is/are correct?",
+      "options": [
+        "There does not exist a bijection from S1 to S2",
+        "There exists a surjection from S1 to S2",
+        "There exists a bijection from S1 to S2",
+        "There does not exist an injection from S1 to S2"
+      ],
+      "correctAnswer": [
+        1,
+        2
+      ],
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Checking each statement:<br>- [latex]|S_1|=3^{n^2}[/latex] (each of the [latex]n^2[/latex] entries has 3 choices).<br>\n- [latex]|S_2|=3^{n^2}[/latex] (each of the [latex]n^2[/latex] inputs has 3 choices).<br><br>\nEqual finite sizes [latex]\\rightarrow[/latex] a bijection exists (read the matrix entries in order as the function values). A bijection is also a surjection and an injection.<br><br>\n<b>Answer: A surjection exists; a bijection exists</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357529/gate-cse-2021-set-2-question-11#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121215",
+      "sourceId": 1121215,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MSQ",
+      "question": "Choose the correct choice(s) regarding the following proportional logic assertion S:<br><br>[latex]S: (( P \\wedge Q) \\rightarrow R) \\rightarrow (( P \\wedge Q) \\rightarrow (Q \\rightarrow R))[/latex]",
+      "options": [
+        "S  is neither a tautology nor a contradiction",
+        "S  is a tautology",
+        "S  is a contradiction",
+        "The antecedent of S is logically equivalent to the consequent of S"
+      ],
+      "correctAnswer": [
+        1,
+        3
+      ],
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Simplify the consequent: [latex](P\\wedge Q)\\rightarrow(Q\\rightarrow R)\\equiv(P\\wedge Q\\wedge Q)\\rightarrow R\\equiv(P\\wedge Q)\\rightarrow R[/latex], which is exactly the antecedent.<br><br>\nSo S has the form [latex]A\\rightarrow A[/latex], which is always true.<br><br>\n<b>Answer: S is a tautology; its antecedent is equivalent to its consequent</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357525/gate-cse-2021-set-2-question-15#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121222",
+      "sourceId": 1121222,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "For a given biased coin, the probability that the outcome of a toss is a head is 0.4. This coin is tossed 1,000 times. Let X denote the random variable whose value is the number of times that head appeared in these 1,000 tosses. The standard deviation of X (rounded to 2 decimal place) is ________",
+      "options": [],
+      "correctAnswer": {
+        "min": 15,
+        "max": 16
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "X is binomial with n = 1000, p = 0.4.<br>\n[latex]\\sigma=\\sqrt{np(1-p)}=\\sqrt{1000\\times0.4\\times0.6}=\\sqrt{240}\\approx15.49[/latex]<br><br>\n<b>Answer: 15.49</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357518/gate-cse-2021-set-2-question-22#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121229",
+      "sourceId": 1121229,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "In an examination, a student can choose the order in which two questions (QuesA and QuesB) must be attempted.<br><br>\n\nIf the first question is answered wrong, the student gets zero marks.<br>\nIf the first question is answered correctly and the second question is not answered correctly, the student gets the marks only for the first question.<br>\nIf both the questions are answered correctly, the student gets the sum of the marks of the two questions.<br><br>\nThe following table shows the probability of correctly answering a question and the marks of the question respectively.\n<br><br>[latex]\\begin{array}{c|c|c} \\text{question} & \\text{probabiloty of answering correctly} & \\text{marks} \\\\ \\hline \\textsf{QuesA} & 0.8 & 10 \\\\ \\textsf{QuesB} & 0.5 & 20 \\end{array}[/latex]\n<br><br>\nAssuming that the student always wants to maximize her expected marks in the examination, in which order should she attempt  the questions and what is the expected marks for that order (assume that the questions are independent)?",
+      "options": [
+        "First QuesA and then QuesB. Expected marks 14.",
+        "First QuesB and then QuesA. Expected marks 14.",
+        "First QuesB and then QuesA. Expected marks 22.",
+        "First QuesA and then QuesB. Expected marks 16."
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Checking each statement:<br>- A first: [latex]0.8\\times(10+0.5\\times20)=0.8\\times20=16[/latex]<br>\n- B first: [latex]0.5\\times(20+0.8\\times10)=0.5\\times28=14[/latex]<br><br>\nA first gives more.<br><br>\n<b>Answer: First QuesA and then QuesB. Expected marks 16</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357511/gate-cse-2021-set-2-question-29#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121233",
+      "sourceId": 1121233,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "A bag has [latex]r[/latex] red balls and [latex]b[/latex] black balls. All balls are identical except for their colours. In a trial, a ball is randomly drawn from the bag, its colour is noted and the ball is placed back into the bag along with another ball of the same colour. Note that the number of balls in the bag will increase by one, after the trial. A sequence of four such trials is conducted. Which one of the following choices gives the probability of drawing a red ball in the fourth trial?",
+      "options": [
+        "[latex]\\dfrac{r}{r+b}[/latex]",
+        "[latex]\\dfrac{r}{r+b+3}[/latex]",
+        "[latex]\\dfrac{r+3}{r+b+3}[/latex]",
+        "[latex]\\left( \\dfrac{r}{r+b} \\right) \\left ( \\dfrac{r+1}{r+b+1} \\right) \\left( \\dfrac{r+2}{r+b+2} \\right) \\left( \\dfrac{r+3}{r+b+3} \\right)[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "This is Polya's urn. By symmetry, every draw has the same chance of being red as the first draw.<br><br>\nCheck for the 2nd draw: [latex]\\frac{r}{r+b}\\cdot\\frac{r+1}{r+b+1}+\\frac{b}{r+b}\\cdot\\frac{r}{r+b+1}=\\frac{r(r+b+1)}{(r+b)(r+b+1)}=\\frac{r}{r+b}[/latex]. The same holds for the 4th.<br><br>\n<b>Answer: [latex]\\frac{r}{r+b}[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357507/gate-cse-2021-set-2-question-33#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121246",
+      "sourceId": 1121246,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MSQ",
+      "question": "Consider the following directed graph:<br><img src=\"/pyq/images/GATE_CS_20212_q46.jpg\" /><br>\nWhich of the following is/are correct about the graph?",
+      "options": [
+        "The graph does not have a topological order",
+        "A depth-first traversal starting at vertex S classifies three directed edges as back edges",
+        "The graph does not have a strongly connected component",
+        "For each pair of vertices u and v, there is a directed path from u to v"
+      ],
+      "correctAnswer": [
+        0,
+        1
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Following the arrows, the graph has three directed cycles:<br>\n- around the top-middle square (between the top two rows),<br>\n- around the bottom-left square through S,<br>\n- around the bottom-right square.<br><br>\n- A cycle means there is no topological order [latex]\\text{---}[/latex] TRUE.<br>\n- A DFS from S reaches every vertex, and each of these three cycles produces exactly one back edge [latex]\\rightarrow[/latex] 3 back edges [latex]\\text{---}[/latex] TRUE.<br>\n- Every graph has strongly connected components (at least single vertices) [latex]\\text{---}[/latex] FALSE.<br>\n- Not every pair is mutually reachable (e.g. nothing returns from the top-right corner) [latex]\\text{---}[/latex] FALSE.<br><br>\n<b>Answer: Options 1 and 2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357494/gate-cse-2021-set-2-question-46#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121250",
+      "sourceId": 1121250,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "NAT",
+      "question": "Let S be a set of consisting of 10 elements. The number of tuples of the form (A,B) such that A and B are subsets of S, and [latex]A\\subseteq B[/latex] is _______",
+      "options": [],
+      "correctAnswer": {
+        "min": 59049,
+        "max": 59049
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "For [latex]A\\subseteq B\\subseteq S[/latex], each element of S is in one of 3 states: not in B, in B but not A, or in A.<br><br>\n[latex]3^{10}=59049[/latex]<br><br>\n<b>Answer: 59049</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357487/gate-cse-2021-set-2-question-50#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2021-set-2-1121255",
+      "sourceId": 1121255,
+      "year": 2021,
+      "set": "SET-2",
+      "exam": "GATE CSE 2021 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "NAT",
+      "question": "In a directed acyclic graph with a source vertex s, the quality-score of a directed path is defined to be the product of the weights of the edges on the path. Further, for a vertex v other than s, the quality-score of v is defined to be the maximum among the quality-scores of all the paths from s to v. The quality-score of s is assumed to be 1.\n<br><img src=\"/pyq/images/GATE_CS_20212_q55.jpg\" /><br>\nThe sum of the quality-scores of all vertices on the graph shown above is ______",
+      "options": [],
+      "correctAnswer": {
+        "min": 929,
+        "max": 929
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Go in topological order, taking the best product into each vertex:<br>\n- s = 1, c = 1, a = 9<br>\n- f = c [latex]\\times[/latex] 9 = 9, b = a [latex]\\times[/latex] 1 = 9<br>\n- d = max(c [latex]\\times[/latex] 1, a [latex]\\times[/latex] 1) = 9<br>\n- g = max(f [latex]\\times[/latex] 1, d [latex]\\times[/latex] 9) = 81<br>\n- e = max(d [latex]\\times[/latex] 9, b [latex]\\times[/latex] 1) = 81<br>\n- t = max(g [latex]\\times[/latex] 1, e [latex]\\times[/latex] 9) = 729<br><br>\nSum = 1 + 1 + 9 + 9 + 9 + 9 + 81 + 81 + 729 = 929<br><br>\n<b>Answer: 929</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/357482/gate-cse-2021-set-2-question-55#a_list_title"
+      }
+    }
+  ]
+}

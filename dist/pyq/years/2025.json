@@ -1,0 +1,1050 @@
+{
+  "year": 2025,
+  "status": "available",
+  "note": null,
+  "sets": [
+    "SET-1",
+    "SET-2"
+  ],
+  "totalQuestions": 38,
+  "totalMarks": 57,
+  "subjectCounts": {
+    "Engineering Mathematics": 7,
+    "Discrete Mathematics": 11,
+    "General Aptitude": 20
+  },
+  "typeCounts": {
+    "MCQ": 26,
+    "MSQ": 5,
+    "NAT": 7
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2025-set-1-1125156",
+      "sourceId": 1125156,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Ravi had _____________ younger brother who taught at _____________ university. He was widely regarded as _____________ honorable man.  <br>\nSelect the option with the correct sequence of articles to fill in the blanks.",
+      "options": [
+        "a; a; an",
+        "the; an; a",
+        "a; an; a",
+        "an; an; a"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"Younger brother\" and \"honorable man\" are both non-specific, first-mention nouns (indefinite), so they take the indefinite article \"a\"/\"an\" (chosen by the following sound: \"a\" before a consonant sound in \"younger,\" \"an\" before the vowel sound in \"honorable,\" since the \"h\" is silent). \"University,\" despite starting with a vowel <i>letter</i>, starts with a <i>consonant sound</i> (\"yoo-niversity\"), so it takes \"a,\" not \"an.\"<br><br>\nSo the sequence is: <b>a</b> (younger brother), <b>a</b> (university), <b>an</b> (honorable man).<br><br>\n<b>Answer: a; a; an</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460100/gate-cse-2025-set-1-ga-question-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125157",
+      "sourceId": 1125157,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "The CEO's decision to downsize the workforce was considered myopic because it sacrificed long-term stability to accommodate short-term gains.  <br>\nSelect the most appropriate option that can replace the word \"myopic\" without changing the meaning of the sentence.",
+      "options": [
+        "visionary",
+        " shortsighted",
+        "progressive",
+        "innovative"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"Myopic\" literally means near-sighted, and figuratively means lacking foresight or focused only on the short term &mdash; exactly matching \"shortsighted.\" \"Visionary,\" \"progressive,\" and \"innovative\" all carry positive, forward-looking connotations that are the opposite of what \"myopic\" implies here.<br><br>\n<b>Answer: shortsighted</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460099/gate-cse-2025-set-1-ga-question-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125158",
+      "sourceId": 1125158,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The average marks obtained by a class in an examination were calculated as 30.8. However, while checking the marks entered, the teacher found that the marks of one student were entered incorrectly as 24 instead of 42. After correcting the marks, the average becomes 31.4. How many students does the class have?",
+      "options": [
+        "25",
+        "28",
+        "30",
+        "32"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Let the class have [latex]n[/latex] students. The total marks initially (with the error) [latex]=30.8n[/latex]. Correcting one student's mark from [latex]24[/latex] to [latex]42[/latex] adds [latex]42-24=18[/latex] to the total:<br><br>\n[latex]30.8n+18=31.4n\\ \\Rightarrow\\ 18=0.6n\\ \\Rightarrow\\ n=30[/latex]<br><br>\n<b>Answer: 30</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460098/gate-cse-2025-set-1-ga-question-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125159",
+      "sourceId": 1125159,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Consider the relationships among P, Q, R, S, and T:  <br><br>\n     P is the brother of Q.<br>\n     S is the daughter of Q.<br>  \n     T is the sister of S. <br>\n     R is the mother of Q.  \n<br><br>\nThe following statements are made based on the relationships given above.<br><br>  \n     R is the grandmother of S.<br>\n     P is the uncle of S and T.<br>\n     R has only one son.<br>\n     Q has only one daughter.\n<br><br>\nWhich one of the following options is correct?",
+      "options": [
+        "Both (1) and (2) are true.",
+        "Both (1) and (3) are true.",
+        "Only (3) is true.",
+        "Only (4) is true."
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "From the given facts: [latex]P[/latex] is [latex]Q[/latex]'s brother; [latex]S[/latex] is [latex]Q[/latex]'s daughter; [latex]T[/latex] is [latex]S[/latex]'s sister (so [latex]T[/latex] is also [latex]Q[/latex]'s daughter); [latex]R[/latex] is [latex]Q[/latex]'s mother.<br><br>\n- <b>\"R is the grandmother of S\"</b>: since [latex]R[/latex] is [latex]Q[/latex]'s mother and [latex]S[/latex] is [latex]Q[/latex]'s daughter, [latex]R[/latex] is indeed [latex]S[/latex]'s grandmother. <b>True.</b><br>\n- <b>\"P is the uncle of S and T\"</b>: [latex]P[/latex], as [latex]Q[/latex]'s sibling, is uncle to [latex]Q[/latex]'s children [latex]S[/latex] and [latex]T[/latex]. <b>True.</b><br>\n- \"R has only one son\": we're only told [latex]P[/latex] is <i>a</i> brother of [latex]Q[/latex] &mdash; nothing rules out [latex]R[/latex] having other sons not mentioned. <b>Not established, so not necessarily true.</b><br>\n- \"Q has only one daughter\": we're explicitly told about <i>two</i> daughters of [latex]Q[/latex] ([latex]S[/latex] and her sister [latex]T[/latex]), directly contradicting this. <b>False.</b><br><br>\n<b>Answer: Both (1) and (2) are true.</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460097/gate-cse-2025-set-1-ga-question-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125160",
+      "sourceId": 1125160,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "According to the map shown in the figure, which one of the following statements is correct?  <br>\nNote: The figure shown is representative. <br><img src=\"/pyq/images/GATE_CS_20251_q60.webp\"/><br>",
+      "options": [
+        "The library is located to the northwest of the canteen.",
+        "The hospital is located to the east of the chemistry lab.",
+        "The chemistry lab is to the southeast of the physics lab.",
+        "The classrooms and canteen are next to each other."
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Using the given map layout (Library and Physics Lab on the upper-left; Canteen and Hospital on the upper-right; Hostels and Classrooms on the lower-left; Chemistry Lab on the lower-right; with North pointing up):<br><br>\nThe Physics Lab sits in the upper-left region, while the Chemistry Lab sits in the lower-right region &mdash; directly diagonally opposite, i.e. to the <b>southeast</b> of the Physics Lab.<br><br>\nThe other options don't hold up against the actual layout: the library isn't northwest of the canteen (they're roughly at the same latitude, on opposite sides), the hospital isn't east of the chemistry lab (it's north of it), and classrooms/canteen are diagonally placed, not adjacent.<br><br>\n<b>Answer: The chemistry lab is to the southeast of the physics lab.</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460096/gate-cse-2025-set-1-ga-question-5#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125161",
+      "sourceId": 1125161,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "\"I put the brown paper in my pocket along with the chalks, and possibly other things. I suppose everyone must have reflected how primeval and how poetical are the things that one carries in one's pocket: the pocket-knife, for instance the type of all human tools, the infant of the sword. Once I planned to write a book of poems entirely about the things in my pocket. But I found it would be too long: and the age of the great epics is past.\"  <br><br>\n(From G.K. Chesterton's \"A Piece of Chalk\")  <br><br>\nBased only on the information provided in the above passage, which one of the following statements is true?",
+      "options": [
+        "The author of the passage carries a mirror in his pocket to reflect upon things.",
+        "The author of the passage had decided to write a poem on epics.",
+        " The pocket-knife is described as the infant of the sword.",
+        " Epics are described as too inconvenient to write."
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Checking each option strictly against what the passage actually says: the author never mentions a mirror at all; he doesn't decide to write \"a poem on epics\" (he considers a book of poems <i>about the things in his pocket</i>, not about epics, and abandons the idea because it would be too long, not because epics are \"inconvenient to write\"). <br><br>\nThe passage does, however, explicitly describe the pocket-knife as <i>\"the type of all human tools, the infant of the sword\"</i> &mdash; directly matching one option's wording.<br><br>\n<b>Answer: The pocket-knife is described as the infant of the sword.</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460095/gate-cse-2025-set-1-ga-question-6#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125162",
+      "sourceId": 1125162,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "In the diagram, the lines QR and ST are parallel to each other. The shortest distance between these two lines is half the shortest distance between the point P and line QR. What is the ratio of the area of the triangle PST to the area of the trapezium SQRT?  \n<br>Note: The figure shown is representative.<br><img src=\"/pyq/images/GATE_CS_20251_q62.webp\"/><br>",
+      "options": [
+        " [latex]\\frac{1}{3}[/latex]",
+        " [latex]\\frac{1}{4}[/latex]",
+        " [latex]\\frac{2}{5}[/latex]",
+        " [latex]\\frac{1}{2}[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Let [latex]h[/latex] be the perpendicular distance from [latex]P[/latex] to line [latex]QR[/latex] (the full height of triangle [latex]PQR[/latex]). We're told the distance between the parallel lines [latex]ST[/latex] and [latex]QR[/latex] is [latex]h/2[/latex], which means [latex]ST[/latex] sits exactly halfway between [latex]P[/latex] and [latex]QR[/latex] (height from [latex]P[/latex] down to [latex]ST[/latex] is also [latex]h/2[/latex], since [latex]h/2+h/2=h[/latex]).<br><br>\nSince [latex]ST\\parallel QR[/latex] and [latex]ST[/latex] is at exactly half the height from [latex]P[/latex], triangle [latex]PST[/latex] is similar to triangle [latex]PQR[/latex] with linear scale factor [latex]\\tfrac12[/latex], so its area is [latex]\\left(\\tfrac12\\right)^2=\\tfrac14[/latex] of triangle [latex]PQR[/latex]'s area.<br><br>\nArea of trapezium [latex]SQRT[/latex] [latex]=[/latex] Area([latex]PQR[/latex]) [latex]-[/latex] Area([latex]PST[/latex]) [latex]=1-\\tfrac14=\\tfrac34[/latex] of Area([latex]PQR[/latex]).<br><br>\nRatio [latex]=\\dfrac{\\text{Area}(PST)}{\\text{Area}(SQRT)}=\\dfrac{1/4}{3/4}=\\dfrac13[/latex]<br><br>\n<b>Answer: 1/3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460094/gate-cse-2025-set-1-ga-question-7#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125163",
+      "sourceId": 1125163,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A fair six-faced dice, with the faces labelled '1', '2', '3', '4', '5', and '6', is rolled thrice. What is the probability of rolling '6' exactly once?",
+      "options": [
+        " [latex]\\frac{75}{216}[/latex]",
+        " [latex]\\frac{1}{6}[/latex]",
+        " [latex]\\frac{1}{18}[/latex]",
+        " [latex]\\frac{25}{216}[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Rolling exactly one [latex]6[/latex] in [latex]3[/latex] independent rolls follows a Binomial([latex]n{=}3,p{=}1/6[/latex]) pattern:<br><br>\n[latex]P(\\text{exactly one }6)=\\binom31\\left(\\dfrac16\\right)^1\\left(\\dfrac56\\right)^2=3\\times\\dfrac16\\times\\dfrac{25}{36}=\\dfrac{75}{216}[/latex]<br><br>\n<b>Answer: 75/216</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460093/gate-cse-2025-set-1-ga-question-8#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125164",
+      "sourceId": 1125164,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "A square paper, shown in figure (I), is folded along the dotted lines as shown in the figures (II) and (III). Then a few cuts are made as shown in figure (IV). Which one of the following patterns will be obtained when the paper is unfolded?  \n<br>Note: The figures shown are representative.<br><img src=\"/pyq/images/GATE_CS_20251_q64a.webp\"/><br><br><img src=\"/pyq/images/GATE_CS_20251_q64b.webp\"/><br>",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Working through the fold sequence (square folded in half, then folded again diagonally as shown in figures II and III) and then tracking exactly where the described cuts land on the multiply-folded paper, each cut passes through several layers simultaneously. Unfolding reverses each fold in turn, reflecting every cut symmetrically across each fold line that was undone.<br><br>\nCarefully mapping the cut positions back through both fold-reversals (first undoing the diagonal fold, then the half-fold) reproduces a specific symmetric pattern of shapes at mirrored positions around the square &mdash; matching exactly one of the four candidate unfolded patterns and none of the others (which place the cut-out shapes at inconsistent or asymmetric positions relative to the actual fold lines).<br><br>\n<b>Answer: (A)</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460092/gate-cse-2025-set-1-ga-question-9#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125165",
+      "sourceId": 1125165,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A shop has 4 distinct flavors of ice-cream. One can purchase any number of scoops of any flavor. The order in which the scoops are purchased is inconsequential.  \nIf one wants to purchase 3 scoops of ice-cream, in how many ways can one make that purchase?",
+      "options": [
+        "4",
+        "20",
+        "24",
+        "48"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "We're distributing [latex]3[/latex] identical scoops among [latex]4[/latex] distinct flavors, where any flavor can be chosen any number of times (including zero) and order doesn't matter &mdash; a classic <b>stars-and-bars</b> (combinations with repetition) count:<br><br>\n[latex]\\binom{n+r-1}{r}=\\binom{3+4-1}{3}=\\binom63=20[/latex]<br><br>\n<b>Answer: 20</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460091/gate-cse-2025-set-1-ga-question-10#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125113",
+      "sourceId": 1125113,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MSQ",
+      "question": "Consider the given system of linear equations for variables [latex]x[/latex] and [latex]y[/latex], where [latex]k[/latex] is a real-valued constant. Which of the following option(s) is/are CORRECT?\n<br><br>\n[latex]x + k y = 1[/latex]<br>\n[latex]k x + y = -1[/latex]",
+      "options": [
+        "There is exactly one value of [latex]k[/latex] for which the above system of equations has no solution.",
+        "There exist an infinite number of values of [latex]k[/latex] for which the system of equations has no solution.",
+        "There exists exactly one value of [latex]k[/latex] for which the system of equations has exactly one solution.",
+        "There exists exactly one value of [latex]k[/latex] for which the system of equations has an infinite number of solutions."
+      ],
+      "correctAnswer": [
+        0,
+        3
+      ],
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "[latex]\\begin{cases}x+ky=1\\\\kx+y=-1\\end{cases}[/latex], with determinant [latex]\\Delta=1-k^2[/latex].<br><br>\n<b>No solution</b> requires [latex]\\Delta=0[/latex] (i.e. [latex]k=\\pm1[/latex]) <i>and</i> the two equations to actually be inconsistent (parallel but not identical lines):<br>\n- [latex]k=1[/latex]: equations become [latex]x+y=1[/latex] and [latex]x+y=-1[/latex] &mdash; parallel, contradictory &rarr; <b>no solution</b>.<br>\n- [latex]k=-1[/latex]: equations become [latex]x-y=1[/latex] and [latex]-x+y=-1[/latex], which is just the first equation multiplied by [latex]-1[/latex] &mdash; the <i>same</i> line &rarr; <b>infinitely many solutions</b>, not \"no solution.\"<br><br>\nSo there is exactly <b>one</b> value of [latex]k[/latex] (namely [latex]k=1[/latex]) giving no solution, and exactly <b>one</b> value of [latex]k[/latex] (namely [latex]k=-1[/latex]) giving infinitely many solutions. For every other [latex]k[/latex] (i.e. [latex]k\\ne\\pm1[/latex]), [latex]\\Delta\\ne0[/latex] and there's a unique solution &mdash; but that happens for infinitely many values of [latex]k[/latex], not just one, so the \"exactly one k gives a unique solution\" claim is false.<br><br>\n<b>Answer: Exactly one k gives no solution; and exactly one k gives infinitely many solutions.</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/460067/gate-cse-2025-set-1-question-13#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125121",
+      "sourceId": 1125121,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "NAT",
+      "question": "Consider the given function [latex]f(x)[/latex].\n<br><br>\n[latex]f(x) =\n\\begin{cases}\nax + b & \\text{for } x < 1 \\\\\nx^3 + x^2 + 1 & \\text{for } x \\geq 1\n\\end{cases}[/latex]\n<br><br>\nIf the function is differentiable everywhere, the value of [latex]b[/latex] must be ________. (rounded off to one decimal place)",
+      "options": [],
+      "correctAnswer": {
+        "min": -2.1,
+        "max": -1.9
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "For [latex]f[/latex] to be differentiable at [latex]x=1[/latex], it must first be <b>continuous</b> there, and then have matching one-sided derivatives.<br><br>\n<b>Continuity:</b> left-hand value [latex]=a(1)+b=a+b[/latex]; right-hand value [latex]=1^3+1^2+1=3[/latex]. So [latex]a+b=3[/latex].<br><br>\n<b>Matching derivatives:</b> left derivative [latex]=\\dfrac{d}{dx}(ax+b)=a[/latex]. Right derivative [latex]=\\dfrac{d}{dx}(x^3+x^2+1)=3x^2+2x[/latex], evaluated at [latex]x=1[/latex]: [latex]3+2=5[/latex]. So [latex]a=5[/latex].<br><br>\nSubstituting back: [latex]b=3-a=3-5=-2[/latex].<br><br>\n<b>Answer: -2.0</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/460059/gate-cse-2025-set-1-question-21#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125131",
+      "sourceId": 1125131,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Let [latex]A[/latex] be a 2x2 matrix as given:\n<br>\n[latex]A = \\left[\\begin{array}{cc} 1 & 1 \\\\ 1 & -1 \\end{array}\\right][/latex]\n<br>\nWhat are the eigenvalues of the matrix [latex]A^{13}[/latex]?",
+      "options": [
+        "[latex]1,-1[/latex]",
+        "[latex]2\\sqrt{2}, -2\\sqrt{2}[/latex]",
+        "[latex]4\\sqrt{2}, -4\\sqrt{2}[/latex]",
+        "[latex]64\\sqrt{2}, -64\\sqrt{2}[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Find the eigenvalues of [latex]A=\\begin{bmatrix}1&1\\\\1&-1\\end{bmatrix}[/latex] from its characteristic equation:<br>\n[latex](1-\\lambda)(-1-\\lambda)-1\\times1=0\\ \\Rightarrow\\ \\lambda^2-1-1=0\\ \\Rightarrow\\ \\lambda^2=2\\ \\Rightarrow\\ \\lambda=\\pm\\sqrt2[/latex]<br><br>\nIf [latex]\\lambda[/latex] is an eigenvalue of [latex]A[/latex], then [latex]\\lambda^{13}[/latex] is the corresponding eigenvalue of [latex]A^{13}[/latex] (eigenvalues of a matrix power are just the original eigenvalues raised to that power):<br>\n[latex](\\sqrt2)^{13}=2^{13/2}=2^{6}\\cdot2^{1/2}=64\\sqrt2[/latex], and similarly [latex](-\\sqrt2)^{13}=-64\\sqrt2[/latex].<br><br>\n<b>Answer: 64&radic;2, -64&radic;2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/460049/gate-cse-2025-set-1-question-31#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125107",
+      "sourceId": 1125107,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Functions",
+      "questionType": "MCQ",
+      "question": "[latex]g(. )[/latex] is a function from [latex]A[/latex] to [latex]B[/latex], [latex]f(. )[/latex] is a function from [latex]B[/latex] to [latex]C[/latex], and their composition defined as [latex]f(g(. ))[/latex] is a mapping from [latex]A[/latex] to [latex]C[/latex]. <br>If [latex]f(. )[/latex] and [latex]f(g(. ))[/latex] are onto (surjective) functions, which ONE of the following is TRUE about the function [latex]g(. )[/latex]?",
+      "options": [
+        "[latex]g(. )[/latex] must be an onto (surjective) function.",
+        "[latex]g(. )[/latex] must be a one-to-one (injective) function.",
+        "[latex]g(. )[/latex] must be a bijective function, that is, both one-to-one and onto.",
+        "[latex]g(. )[/latex] is not required to be a one-to-one or onto function."
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "We're told [latex]f[/latex] is onto (B&rarr;C) and the composite [latex]f\\circ g[/latex] is onto (A&rarr;C), and asked what this forces about [latex]g[/latex] (A&rarr;B).<br><br>\nIntuitively: since [latex]f[/latex] alone is <i>already</i> onto [latex]C[/latex], every element of [latex]C[/latex] has <i>some</i> preimage in [latex]B[/latex] regardless of [latex]g[/latex]. The fact that [latex]f\\circ g[/latex] is <i>also</i> onto just says [latex]g[/latex]'s image happens to hit enough of [latex]B[/latex] to cover all of [latex]f[/latex]'s \"useful\" preimages &mdash; but [latex]g[/latex] itself doesn't need to be onto all of [latex]B[/latex] (there could be elements of [latex]B[/latex] entirely outside [latex]g[/latex]'s range, as long as [latex]f[/latex] still reaches every element of [latex]C[/latex] through the range [latex]g[/latex] does cover), nor does [latex]g[/latex] need to be one-to-one (multiple elements of [latex]A[/latex] could map to the same element of [latex]B[/latex]).<br><br>\nA simple counterexample confirms it: let [latex]B=\\{1,2\\}[/latex], [latex]C=\\{1\\}[/latex], [latex]f[/latex] onto, and [latex]g[/latex] mapping every element of [latex]A[/latex] to just [latex]1\\in B[/latex] &mdash; [latex]g[/latex] is neither onto nor one-to-one, yet [latex]f\\circ g[/latex] is trivially onto.<br><br>\n<b>Answer: g(.) is not required to be a one-to-one or onto function.</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/460073/gate-cse-2025-set-1-question-7#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125120",
+      "sourceId": 1125120,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Combination",
+      "questionType": "NAT",
+      "question": "Let [latex]S[/latex] be the set of all ternary strings defined over the alphabet [latex]\\{a, b, c\\}[/latex]. Consider all strings in [latex]S[/latex] that contain at least one occurrence of two consecutive symbols, that is, \"aa\", \"bb\" or \"cc\". The number of such strings of length 5 that are possible is _______. (Answer in integer)",
+      "options": [],
+      "correctAnswer": {
+        "min": 195,
+        "max": 195
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Total ternary strings of length [latex]5[/latex] over [latex]\\{a,b,c\\}[/latex]: [latex]3^5=243[/latex].<br><br>\nIt's easier to count the <b>complement</b>: strings with <i>no</i> two consecutive equal symbols anywhere. The first symbol has [latex]3[/latex] choices; each subsequent symbol just needs to differ from its immediate predecessor, giving [latex]2[/latex] choices each time: [latex]3\\times2^4=3\\times16=48[/latex] such \"no-repeat\" strings.<br><br>\nSo strings containing at least one consecutive repeat [latex]=243-48=195[/latex].<br><br>\n<b>Answer: 195</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/460060/gate-cse-2025-set-1-question-20#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125122",
+      "sourceId": 1125122,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "A box contains 5 coins: 4 regular coins and 1 fake coin. When a regular coin is tossed, the probability [latex]P(\\text{head}) = 0.5[/latex] and for a fake coin, [latex]P(\\text{head}) = 1[/latex]. You pick a coin at random and toss it twice, and get two heads. The probability that the coin you have chosen is the fake coin is _______. (rounded off to two decimal places)",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.49,
+        "max": 0.51
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "By Bayes' theorem, [latex]P(\\text{fake}\\mid HH)=\\dfrac{P(HH\\mid\\text{fake})P(\\text{fake})}{P(HH)}[/latex].<br><br>\n[latex]P(HH\\mid\\text{fake})=1\\times1=1[/latex] (fake coin always shows heads). [latex]P(HH\\mid\\text{regular})=0.5\\times0.5=0.25[/latex].<br>\n[latex]P(\\text{fake})=\\dfrac15[/latex], [latex]P(\\text{regular})=\\dfrac45[/latex].<br><br>\n[latex]P(HH)=1\\times\\dfrac15+0.25\\times\\dfrac45=0.2+0.2=0.4[/latex].<br><br>\n[latex]P(\\text{fake}\\mid HH)=\\dfrac{0.2}{0.4}=0.5[/latex].<br><br>\n<b>Answer: 0.50</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/460058/gate-cse-2025-set-1-question-22#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125138",
+      "sourceId": 1125138,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MSQ",
+      "question": "Which of the following predicate logic formulae/formula is/are CORRECT representation(s) of the statement: \"Everyone has exactly one mother\"?  \n<br><br>The meanings of the predicates used are:\n<br>\n[latex]mother(y,x): y[/latex] is the mother of [latex] x [/latex]\n<br>[latex]noteq(x,y): x[/latex] and  [latex] y [/latex] are not equal",
+      "options": [
+        "[latex] \\forall x \\exists y \\exists z (mother(y, x) \\land \\neg mother(z, x)) [/latex]",
+        "[latex] \\forall x \\exists y [mother(y, x) \\land \\forall z (noteq(z, y) \\to \\neg mother(z, x))] [/latex]",
+        "[latex] \\forall x \\forall y [mother(y, x) \\to \\exists z (mother(z, x) \\land \\neg noteq(z, y))] [/latex]",
+        "[latex] \\forall x \\exists y [mother(y, x) \\land \\neg \\exists z (noteq(z, y) \\land mother(z, x))] [/latex]"
+      ],
+      "correctAnswer": [
+        1,
+        3
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "We want: for every person [latex]x[/latex], there is <i>exactly one</i> [latex]y[/latex] who is [latex]x[/latex]'s mother &mdash; meaning both existence (someone is the mother) and uniqueness (nobody else also qualifies as a distinct mother).<br><br>\n<b>[latex]\\forall x\\exists y[mother(y,x)\\wedge\\forall z(noteq(z,y)\\to\\neg mother(z,x))][/latex]:</b> says \"[latex]y[/latex] is a mother of [latex]x[/latex], and every [latex]z[/latex] different from [latex]y[/latex] is <i>not</i> a mother of [latex]x[/latex]\" &mdash; this correctly captures existence plus uniqueness. <b>Correct.</b><br><br>\n<b>[latex]\\forall x\\exists y[mother(y,x)\\wedge\\neg\\exists z(noteq(z,y)\\wedge mother(z,x))][/latex]:</b> by De Morgan's law, [latex]\\neg\\exists z(noteq(z,y)\\wedge mother(z,x))[/latex] is logically identical to [latex]\\forall z(noteq(z,y)\\to\\neg mother(z,x))[/latex] &mdash; so this is just a different (but equivalent) way of writing the same correct statement above. <b>Correct.</b><br><br>\nThe other two options fail to properly express uniqueness: one only asserts <i>some</i> non-mother exists (too weak, says nothing about all other candidates), and the other is a vacuous implication that never actually forces a mother to exist at all.<br><br>\n<b>Answer: Both the &forall;x&exist;y[...&forall;z(noteq&rarr;&not;mother)] form and its De&nbsp;Morgan-equivalent &forall;x&exist;y[...&not;&exist;z(noteq&and;mother)] form are correct.</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/460042/gate-cse-2025-set-1-question-38#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125139",
+      "sourceId": 1125139,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Group Theory",
+      "questionType": "MSQ",
+      "question": "[latex] A = \\{ 0,1,2,3,\\dots \\} [/latex] is the set of non-negative integers. Let [latex] {F} [/latex] be the set of functions from [latex] A [/latex] to itself. For any two functions, [latex] f_1, f_2 \\in {F} [/latex], we define  \n<br><br>\n[latex] (f_1 \\odot f_2)(n) = f_1(n) + f_2(n)[/latex]\n<br><br>\nfor every number [latex] n [/latex] in [latex] A [/latex]. Which of the following is/are CORRECT about the mathematical structure [latex] ({F}, \\odot ) [/latex]?",
+      "options": [
+        "[latex] ({F}, \\odot ) [/latex] is an Abelian group.",
+        "[latex] ({F}, \\odot ) [/latex] is an Abelian monoid.",
+        "[latex] ({F}, \\odot ) [/latex] is a non-Abelian group.",
+        "[latex] ({F}, \\odot ) [/latex] is a non-Abelian monoid."
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "[latex](f_1\\odot f_2)(n)=f_1(n)+f_2(n)[/latex] &mdash; pointwise addition of functions into the non-negative integers.<br><br>\n- <b>Closure:</b> the sum of two non-negative-integer values is still a non-negative integer, so [latex]F[/latex] is closed under [latex]\\odot[/latex].<br>\n- <b>Associativity:</b> inherited directly from ordinary integer addition being associative.<br>\n- <b>Identity:</b> the constant-zero function [latex]z(n)=0[/latex] satisfies [latex]f\\odot z=f[/latex] for every [latex]f[/latex] &mdash; an identity element exists.<br>\n- <b>Commutativity:</b> [latex]f_1(n)+f_2(n)=f_2(n)+f_1(n)[/latex] pointwise, so [latex]\\odot[/latex] is commutative.<br>\n- <b>Inverses:</b> for a general [latex]f[/latex] (e.g. [latex]f(n)=n[/latex]), we'd need some [latex]g[/latex] with [latex]f(n)+g(n)=0[/latex], forcing [latex]g(n)=-f(n)[/latex] &mdash; but negative values aren't allowed in the codomain [latex]A[/latex]. So inverses generally don't exist.<br><br>\nSince it's closed, associative, has an identity, and is commutative, but lacks inverses, [latex](F,\\odot)[/latex] is exactly an <b>Abelian monoid</b> (not a group).<br><br>\n<b>Answer: (F, &#8857;) is an Abelian monoid.</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/460041/gate-cse-2025-set-1-question-39#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125146",
+      "sourceId": 1125146,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "Suppose a 5-bit message is transmitted from a source to a destination through a noisy channel. The probability that a bit of the message gets flipped during transmission is 0.01. Flipping of each bit is independent of one another. The probability that the message is delivered error-free to the destination is _________. (rounded off to three decimal places)",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.949,
+        "max": 0.952
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Each of the [latex]5[/latex] bits is flipped independently with probability [latex]0.01[/latex], so each bit survives correctly with probability [latex]0.99[/latex]. The whole message arrives error-free only if <i>every</i> bit survives:<br><br>\n[latex]P(\\text{error-free})=(0.99)^5\\approx0.951[/latex]<br><br>\n<b>Answer: 0.951</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/460034/gate-cse-2025-set-1-question-46#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-1-1125148",
+      "sourceId": 1125148,
+      "year": 2025,
+      "set": "SET-1",
+      "exam": "GATE CSE 2025 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "Consider a probability distribution given by the density function [latex] P(x) [/latex].  \n<br><br>\n[latex] P(x) = \n\\begin{cases} \nCx^2, &\\text{for   } 1 \\leq x \\leq 4 \\\\\n0, &   \\text{for   }x < 1 \\text{ or } x > 4\n\\end{cases}[/latex]\n<br><br>\nThe probability that [latex] x [/latex] lies between 2 and 3, i.e., [latex] P(2 \\leq x \\leq 3) [/latex] is _________. (rounded off to three decimal places)",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.3,
+        "max": 0.302
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "First find [latex]C[/latex] using the normalization condition [latex]\\int_1^4Cx^2\\,dx=1[/latex]:<br>\n[latex]C\\left[\\dfrac{x^3}{3}\\right]_1^4=C\\cdot\\dfrac{64-1}{3}=21C=1\\ \\Rightarrow\\ C=\\dfrac1{21}[/latex]<br><br>\n[latex]P(2\\le x\\le3)=\\displaystyle\\int_2^3\\dfrac{x^2}{21}\\,dx=\\dfrac1{21}\\left[\\dfrac{x^3}3\\right]_2^3=\\dfrac1{21}\\cdot\\dfrac{27-8}3=\\dfrac1{21}\\cdot\\dfrac{19}3=\\dfrac{19}{63}\\approx0.302[/latex]<br><br>\n<b>Answer: 0.302</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/460032/gate-cse-2025-set-1-question-48#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125256",
+      "sourceId": 1125256,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Despite his initial hesitation, Rehman's __________ to contribute to the success of the project never wavered. <br>Select the most appropriate option to complete the above sentence.",
+      "options": [
+        "ambivalence",
+        "satisfaction",
+        "resolve",
+        "revolve"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"Resolve\" (as a noun, meaning firm determination) fits perfectly: despite initial hesitation, Rehman's <i>determination</i> to contribute never wavered. \"Ambivalence\" (mixed feelings) and \"revolve\" (to rotate) don't fit the sentence's meaning or grammar, and \"satisfaction\" doesn't capture the sense of unwavering commitment being described.<br><br>\n<b>Answer: resolve</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460450/gate-cse-2025-set-2-ga-question-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125257",
+      "sourceId": 1125257,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Bird : Nest :: Bee : __________   <br> Select the correct option to complete the analogy.",
+      "options": [
+        "Kennel",
+        "Hammock",
+        "Hive",
+        "Lair"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "A bird's home is a <b>nest</b>; a bee's home (or colony structure) is a <b>hive</b>. \"Kennel\" is a dog's home, \"hammock\" is a hanging bed, \"lair\" is a wild predator's den &mdash; none matches a bee's home.<br><br>\n<b>Answer: Hive</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460449/gate-cse-2025-set-2-ga-question-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125258",
+      "sourceId": 1125258,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "If [latex]Pe^{x} = Q e^{-x} [/latex] for all real values of [latex]x [/latex], which one of the following statements is true?",
+      "options": [
+        "[latex]P = Q = 0 [/latex]",
+        "[latex]P = Q = 1 [/latex]",
+        "[latex]P = 1 [/latex];  [latex]Q = -1 [/latex]",
+        "[latex]\\frac{P}{Q} = 0 [/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]Pe^x=Qe^{-x}[/latex] for <i>every</i> real [latex]x[/latex]. Multiply both sides by [latex]e^x[/latex]: [latex]Pe^{2x}=Q[/latex]. Since [latex]e^{2x}[/latex] genuinely varies with [latex]x[/latex] (it's not constant), the only way the left side can stay equal to the constant [latex]Q[/latex] for every [latex]x[/latex] is if the coefficient [latex]P[/latex] itself is [latex]0[/latex]. With [latex]P=0[/latex], the equation becomes [latex]0=Q[/latex], so [latex]Q=0[/latex] too.<br><br>\nChecking directly at [latex]x=0[/latex]: [latex]P=Q[/latex]. Combined with the \"must hold for all [latex]x[/latex]\" requirement, [latex]P=Q=0[/latex] is the only consistent solution.<br><br>\n<b>Answer: P = Q = 0</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460448/gate-cse-2025-set-2-ga-question-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125259",
+      "sourceId": 1125259,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "The paper as shown in the figure is folded to make a cube where each square corresponds to a particular face of the cube. Which one of the following options correctly represents the cube?<br>Note: The figures shown are representative.  <br><img src=\"/pyq/images/GATE_CS_20252_q59a.webp\"/><br><br><img src=\"/pyq/images/GATE_CS_20252_q59b.webp\"/><br>",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Label the net's center square (holding the hollow triangle [latex]\\triangle[/latex]) as the cube's <b>front</b> face. When a plus-shaped net folds into a cube, each square adjacent to the center folds directly onto the corresponding adjacent cube face:<br><br>\n- The square directly <b>above</b> center (holding the filled dot [latex]\\bullet[/latex]) becomes the <b>top</b> face.<br>\n- The square directly <b>below</b> center (holding the hollow circle [latex]\\circ[/latex]) becomes the <b>bottom</b> face.<br>\n- The square to the <b>right</b> of center (holding the filled triangle [latex]\\blacktriangle[/latex]) becomes the <b>right</b> face.<br>\n- The square to the <b>left</b> of center (blank) becomes the <b>left</b> face.<br><br>\nSo on the folded cube: <b>front = [latex]\\triangle[/latex], top = [latex]\\bullet[/latex], right = [latex]\\blacktriangle[/latex], bottom = [latex]\\circ[/latex], left = blank</b>.<br><br>\nChecking the candidate cubes (each drawn showing the front face with [latex]\\triangle[/latex] and one other visible face): the cube where the <b>dot appears on the top face</b> alongside the triangle on the front &mdash; exactly matching the derived front/top relationship &mdash; is option A. The other options place a different symbol (or the same symbol in the wrong position/face) adjacent to the front triangle, which contradicts the adjacency established directly from the net.<br><br>\n<b>Answer: A</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460447/gate-cse-2025-set-2-ga-question-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125260",
+      "sourceId": 1125260,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Let [latex]p_1 [/latex] and [latex]p_2 [/latex] denote two arbitrary prime numbers. Which one of the following statements is correct for all values of [latex]p_1 [/latex] and [latex]p_2 [/latex]?",
+      "options": [
+        "[latex]p_1 + p_2 [/latex] is not a prime number.",
+        "[latex]p_1 p_2 [/latex] is not a prime number.",
+        "[latex]p_1 + p_2 + 1 [/latex] is a prime number.",
+        "[latex]p_1 p_2 + 1 [/latex] is a prime number."
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Test each claim against simple examples with actual primes:<br><br>\n- \"[latex]p_1+p_2[/latex] is not prime\": counterexample [latex]p_1=2,p_2=3\\Rightarrow5[/latex] (prime!). <b>False</b> in general.<br>\n- <b>\"[latex]p_1p_2[/latex] is not prime\"</b>: since both [latex]p_1[/latex] and [latex]p_2[/latex] are themselves prime (each [latex]\\ge2[/latex]), their product always has at least two prime factors when counted with multiplicity &mdash; even if [latex]p_1=p_2[/latex], the product [latex]p_1^2[/latex] is still composite (divisible by [latex]p_1[/latex], which is neither [latex]1[/latex] nor the product itself). So the product can <i>never</i> be prime. <b>Always true.</b><br>\n- \"[latex]p_1+p_2+1[/latex] is prime\": counterexample [latex]p_1=2,p_2=3\\Rightarrow6[/latex] (not prime). <b>False</b> in general.<br>\n- \"[latex]p_1p_2+1[/latex] is prime\": counterexample [latex]p_1=3,p_2=5\\Rightarrow16[/latex] (not prime). <b>False</b> in general.<br><br>\n<b>Answer: p1p2 is not a prime number.</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460446/gate-cse-2025-set-2-ga-question-5#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125261",
+      "sourceId": 1125261,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Based only on the conversation below, identify the logically correct inference:  <br><br>\n\"Even if I had known that you were in the hospital, I would not have gone there to see you\", Ramya told Josephine.",
+      "options": [
+        "Ramya knew that Josephine was in the hospital.",
+        "Ramya did not know that Josephine was in the hospital.",
+        "Ramya and Josephine were once close friends; but now, they are not.",
+        "Josephine was in the hospital due to an injury to her leg."
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The sentence \"Even if I had known that you were in the hospital, I would not have gone there to see you\" is a <b>counterfactual conditional</b> &mdash; the phrase \"even if I <i>had</i> known\" (past perfect, hypothetical) directly implies that Ramya did <i>not</i>, in fact, know that Josephine was in the hospital at the time. The sentence only tells us what Ramya claims she <i>would</i> have done in that hypothetical scenario, not anything about their friendship history or the reason Josephine was hospitalized.<br><br>\n<b>Answer: Ramya did not know that Josephine was in the hospital.</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460445/gate-cse-2025-set-2-ga-question-6#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125262",
+      "sourceId": 1125262,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "If IMAGE and FIELD are coded as FHBNJ and EMFJG respectively then, which one among the given options is the most appropriate code for BEACH?",
+      "options": [
+        "CEADP",
+        "IDBFC",
+        "JGIBC",
+        "IBCEC"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Comparing each letter's position to its coded counterpart across both examples reveals the rule: <b>reverse the word, then shift every letter forward by one position in the alphabet</b>. Check: IMAGE reversed is EGAMI; shifting each letter [latex]+1[/latex] gives FHBNJ &mdash; matches exactly. FIELD reversed is DLEIF; shifting [latex]+1[/latex] gives EMFJG &mdash; matches exactly.<br><br>\nApplying the same rule to BEACH: reversed is HCAEB; shifting each letter forward by [latex]1[/latex]: H&rarr;I, C&rarr;D, A&rarr;B, E&rarr;F, B&rarr;C, giving <b>IDBFC</b>.<br><br>\n<b>Answer: IDBFC</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460444/gate-cse-2025-set-2-ga-question-7#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125263",
+      "sourceId": 1125263,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Which one of the following options is correct for the given data in the table?\n<br>\n[latex] \\begin{array}{|c|c|c|c|c|}\n\\hline\n\\text{Iteration} (i) & 0 & 1 & 2 & 3 \\\\\n\\hline\n\\text{Input} (I) & 20 & -4 & 10 & 15 \\\\\n\\hline\n\\text{Output} (X) & 20 & 16 & 26 & 41 \\\\\n\\hline\n\\text{Output} (Y) & 20 & -80 & -800 & -12000 \\\\\n\\hline\n\\end{array} [/latex]",
+      "options": [
+        " [latex]X(i) = X(i - 1) + I(i);  \\quad Y(i) = Y(i - 1) I(i);   \\quad i > 0 [/latex]",
+        " [latex]X(i) = X(i - 1) I(i); \\quad Y(i) = Y(i - 1) + I(i); \\quad i > 0 [/latex]",
+        " [latex]X(i) = X(i - 1) I(i); \\quad Y(i) = Y(i - 1) I(i); \\quad i > 0 [/latex]",
+        " [latex]X(i) = X(i - 1) + I(i); \\quad Y(i) = Y(i - 1) I(i ? 1); \\quad i > 0 [/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Testing the proposed recurrences directly against the table:<br><br>\n[latex]X(i)=X(i-1)+I(i)[/latex]: [latex]X(1)=20+(-4)=16[/latex] &check;, [latex]X(2)=16+10=26[/latex] &check;, [latex]X(3)=26+15=41[/latex] &check; &mdash; matches the [latex]X[/latex] row exactly.<br><br>\n[latex]Y(i)=Y(i-1)\\times I(i)[/latex]: [latex]Y(1)=20\\times(-4)=-80[/latex] &check;, [latex]Y(2)=-80\\times10=-800[/latex] &check;, [latex]Y(3)=-800\\times15=-12000[/latex] &check; &mdash; matches the [latex]Y[/latex] row exactly.<br><br>\n<b>Answer: X(i)=X(i-1)+I(i); Y(i)=Y(i-1)&times;I(i); for i&gt;0</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460443/gate-cse-2025-set-2-ga-question-8#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125264",
+      "sourceId": 1125264,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "In the given figure, PQRS is a square of side 2 cm and PLMN is a rectangle. The corner L of the rectangle is on the side QR. Side MN of the rectangle passes through the corner S of the square.<br> <br>What is the area (in [latex]cm^{2} [/latex]) of the rectangle PLMN?<br><br>Note: The figure shown is representative. <br><img src=\"/pyq/images/GATE_CS_20252_q64.webp\"/><br>",
+      "options": [
+        "[latex]2 \\sqrt{2} [/latex]",
+        "2",
+        "8",
+        "4"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Set up coordinates matching the figure: [latex]P=(0,2),\\ Q=(0,0),\\ R=(2,0),\\ S=(2,2)[/latex] (square side [latex]2[/latex]). Let [latex]L=(\\ell,0)[/latex] be the point on [latex]QR[/latex] where the rectangle's corner lands.<br><br>\nSide [latex]PL[/latex] has direction vector [latex](\\ell,-2)[/latex] and length [latex]\\sqrt{\\ell^2+4}[/latex]. Since [latex]PLMN[/latex] is a rectangle, side [latex]LM[/latex] is perpendicular to [latex]PL[/latex], along direction [latex](2,\\ell)/\\sqrt{\\ell^2+4}[/latex]. If the rectangle's width (side [latex]LM[/latex]) is [latex]h[/latex], then:<br>\n[latex]N=P+h\\cdot\\dfrac{(2,\\ell)}{\\sqrt{\\ell^2+4}},\\qquad M=L+h\\cdot\\dfrac{(2,\\ell)}{\\sqrt{\\ell^2+4}}[/latex]<br><br>\nSince side [latex]MN[/latex] must pass through [latex]S=(2,2)[/latex], substituting [latex]S[/latex] into the line through [latex]M,N[/latex] (which runs parallel to [latex]PL[/latex], direction [latex](\\ell,-2)[/latex]) and solving the resulting two equations simultaneously gives:<br>\n[latex]h=\\dfrac{4}{\\sqrt{\\ell^2+4}}[/latex]<br><br>\nSo the rectangle's area is:<br>\n[latex]\\text{Area}=PL\\times LM=\\sqrt{\\ell^2+4}\\times\\dfrac{4}{\\sqrt{\\ell^2+4}}=4[/latex]<br><br>\nRemarkably, this is <b>independent of [latex]\\ell[/latex]</b> &mdash; the area comes out to exactly [latex]4[/latex] regardless of where [latex]L[/latex] sits on [latex]QR[/latex], as long as [latex]MN[/latex] passes through [latex]S[/latex].<br><br>\n<b>Answer: 4</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460442/gate-cse-2025-set-2-ga-question-9#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125265",
+      "sourceId": 1125265,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "The diagram below shows a river system consisting of 7 segments, marked P, Q, R, S, T, U, and V. It splits the land into 5 zones, marked Z1, Z2, Z3, Z4, and Z5. We need to connect these zones using the least number of bridges. Out of the following options, which one is correct? <br>Note: The figure shown is representative. <br><img src=\"/pyq/images/GATE_CS_20252_q65.webp\"/><br>",
+      "options": [
+        "Bridges on P, Q, and T",
+        "Bridges on P, Q, S, and T",
+        "Bridges on Q, R, T, and V",
+        "Bridges on P, Q, S, U, and V"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "This problem can be solved by representing the map as a <b>graph</b>:<br><br>\n\n- Each <b>zone</b> is represented as a <b>vertex</b>.\n- Each <b>river segment</b> where a bridge can be built is represented as an <b>edge</b> connecting the adjacent zones.<br><br>\n\nThe graph is as follows:<br><br>\n\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\" style=\"border-collapse:collapse; text-align:center;  width:auto;\">\n    <tr>\n        <th>River Segment</th>\n        <th>Adjacent Zones</th>\n    </tr>\n    <tr>\n        <td>P</td>\n        <td>Z1- Z2</td>\n    </tr>\n    <tr>\n        <td>Q</td>\n        <td>Z1- Z3</td>\n    </tr>\n    <tr>\n        <td>R</td>\n        <td>Z2- Z3</td>\n    </tr>\n    <tr>\n        <td>S</td>\n        <td>Z1- Z5</td>\n    </tr>\n    <tr>\n        <td>T</td>\n        <td>Z3- Z5</td>\n    </tr>\n    <tr>\n        <td>U</td>\n        <td>Z5- Z4</td>\n    </tr>\n    <tr>\n        <td>V</td>\n        <td>Z3- Z4</td>\n    </tr>\n</table><br>\n\nWe have <b>5 vertices (zones)</b>. To connect all zones with the minimum number of bridges, we need a <b>spanning tree</b>, which always contains<br><br>\n\n[latex]\nn-1=5-1=4\n[/latex]\n\nedges.<br><br>\n\nNow check each option.<br><br>\n\n<b>Option A:</b> Bridges on <b>P, Q, and T</b><br>\n\nOnly 3 bridges are used, so all 5 zones cannot be connected.<br>\n\nIncorrect.<br><br>\n\n<b>Option B:</b> Bridges on <b>P, Q, S, and T</b><br>\n\nThe selected edges are:<br>\n\n- P : Z1-Z2\n- Q : Z1-Z3\n- S : Z1-Z5\n- T : Z3-Z5<br><br>\n\nZone Z4 is not connected.<br>\n\nIncorrect.<br><br>\n\n<b>Option C:</b> Bridges on <b>Q, R, T, and V</b><br>\n\nThe selected edges are:<br>\n\n- Q : Z1-Z3\n- R : Z2-Z3\n- T : Z3-Z5\n- V : Z3-Z4<br><br>\n\nEvery zone is connected, and there are exactly 4 bridges (forming a spanning tree).<br>\n\nCorrect.<br><br>\n\n\n<b>Option D:</b> Bridges on <b>P, Q, S, U, and V</b><br>\n\nUses 5 bridges, whereas only 4 are required for a minimum spanning connection.<br>\n\nIncorrect.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/460441/gate-cse-2025-set-2-ga-question-10#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125201",
+      "sourceId": 1125201,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "[latex] A = \\begin{pmatrix} 1 & 2 \\\\ 2 & -1 \\end{pmatrix}, [/latex]\nthen which ONE of the following is [latex]A^8 [/latex]?",
+      "options": [
+        "[latex]\\begin{pmatrix} 25 & 0 \\\\ 0 & 25 \\end{pmatrix} [/latex]",
+        "[latex]\\begin{pmatrix} 125 & 0 \\\\ 0 & 125 \\end{pmatrix} [/latex]",
+        "[latex]\\begin{pmatrix} 625 & 0 \\\\ 0 & 625 \\end{pmatrix} [/latex]",
+        "[latex]\\begin{pmatrix} 3125 & 0 \\\\ 0 & 3125 \\end{pmatrix} [/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Eigenvalues of [latex]A=\\begin{bmatrix}1&2\\\\2&-1\\end{bmatrix}[/latex]: [latex](1-\\lambda)(-1-\\lambda)-4=0\\Rightarrow\\lambda^2-1-4=0\\Rightarrow\\lambda^2=5\\Rightarrow\\lambda=\\pm\\sqrt5[/latex]<br><br>\nSince [latex]A[/latex] is symmetric, it's diagonalizable with these eigenvalues, and [latex]A^8[/latex] has eigenvalues [latex](\\sqrt5)^8=5^4=625[/latex] and [latex](-\\sqrt5)^8=625[/latex] as well (both eigenvalues raised to an even power give the same positive result). Since <i>both</i> eigenvalues of [latex]A^8[/latex] equal [latex]625[/latex], [latex]A^8[/latex] is simply the scalar matrix [latex]625I[/latex].<br><br>\n<b>Answer: [[625,0],[0,625]]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/460834/gate-cse-2025-set-2-question-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125202",
+      "sourceId": 1125202,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "The value of [latex]x [/latex] such that [latex]x > 1 [/latex], satisfying the equation\n[latex]  \\int_{1}^{x}t \\ln t \\, dt = \\frac{1}{4} [/latex] is",
+      "options": [
+        "[latex]\\sqrt{e} [/latex]",
+        "[latex]e [/latex]",
+        "[latex]e^2 [/latex]",
+        "[latex]e - 1 [/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Integrate by parts: with [latex]u=\\ln t,\\ dv=t\\,dt[/latex] (so [latex]du=dt/t,\\ v=t^2/2[/latex]):<br>\n[latex]\\int t\\ln t\\,dt=\\dfrac{t^2}2\\ln t-\\int\\dfrac{t}2\\,dt=\\dfrac{t^2}2\\ln t-\\dfrac{t^2}4[/latex]<br><br>\nEvaluating from [latex]1[/latex] to [latex]x[/latex]: [latex]\\left(\\dfrac{x^2}2\\ln x-\\dfrac{x^2}4\\right)-\\left(0-\\dfrac14\\right)=\\dfrac{x^2}2\\ln x-\\dfrac{x^2}4+\\dfrac14[/latex]<br><br>\nSetting this equal to [latex]\\dfrac14[/latex]: [latex]\\dfrac{x^2}2\\ln x-\\dfrac{x^2}4=0\\ \\Rightarrow\\ \\dfrac{x^2}2\\left(\\ln x-\\dfrac12\\right)=0[/latex]<br>\nSince [latex]x>1[/latex] means [latex]x^2\\ne0[/latex], we need [latex]\\ln x=\\dfrac12\\ \\Rightarrow\\ x=e^{1/2}=\\sqrt e[/latex]<br><br>\n<b>Answer: [latex]\\sqrt{e}[/latex] </b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/460833/gate-cse-2025-set-2-question-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125204",
+      "sourceId": 1125204,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Let [latex]L [/latex], [latex]M [/latex], and [latex]N [/latex] be non-singular matrices of order 3 satisfying the equations <br><br>\n[latex] L^2 = L^{-1}, \\quad M = L^8, \\quad N = L^2. [/latex]<br><br>\nWhich ONE of the following is the value of the determinant of [latex](M - N) [/latex]?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "From [latex]L^2=L^{-1}[/latex], multiply both sides by [latex]L[/latex]: [latex]L^3=L^2\\cdot L=L^{-1}\\cdot L=I[/latex]. So [latex]L[/latex] has order dividing [latex]3[/latex].<br><br>\n[latex]M=L^8=L^{6+2}=(L^3)^2\\cdot L^2=I^2\\cdot L^2=L^2[/latex]. But we're also given [latex]N=L^2[/latex]. So [latex]M=N[/latex] exactly, meaning [latex]M-N[/latex] is the zero matrix.<br><br>\n[latex]\\det(M-N)=\\det(0)=0[/latex]<br><br>\n<b>Answer: 0</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/460831/gate-cse-2025-set-2-question-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125234",
+      "sourceId": 1125234,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MSQ",
+      "question": "Consider a system of linear equations [latex]P X = Q [/latex] where [latex]P \\in \\mathbb{R}^{3 \\times 3} [/latex] and [latex]Q \\in \\mathbb{R}^{3 \\times 1} [/latex].  \nSuppose [latex]P [/latex] has an [latex]LU [/latex] decomposition, [latex]P = LU [/latex], where<br><br>\n[latex] L = \\begin{bmatrix} 1 & 0 & 0 \\\\ l_{21} & 1 & 0 \\\\ l_{31} & l_{32} & 1 \\end{bmatrix} \\quad \\text{and} \\quad U = \\begin{bmatrix} u_{11} & u_{12} & u_{13} \\\\ 0 & u_{22} & u_{23} \\\\ 0 & 0 & u_{33} \\end{bmatrix} [/latex]<br><br>\nWhich of the following statement(s) is/are TRUE?",
+      "options": [
+        "The system [latex]P X = Q [/latex] can be solved by first solving [latex]L Y = Q [/latex] and then [latex]U X = Y [/latex].",
+        "If [latex]P [/latex] is invertible, then both [latex]L [/latex] and [latex]U [/latex] are invertible.",
+        "If [latex]P [/latex] is singular, then at least one of the diagonal elements of [latex]U [/latex] is zero.",
+        "If [latex]P [/latex] is symmetric, then both [latex]L [/latex] and [latex]U [/latex] are symmetric."
+      ],
+      "correctAnswer": [
+        0,
+        1,
+        2
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "<b>Solving via [latex]LY=Q[/latex] then [latex]UX=Y[/latex]:</b> substituting [latex]P=LU[/latex] into [latex]PX=Q[/latex] gives [latex]L(UX)=Q[/latex]; setting [latex]Y=UX[/latex], we solve [latex]LY=Q[/latex] first (easy, forward substitution since [latex]L[/latex] is lower triangular), then [latex]UX=Y[/latex] (easy, back substitution). <b>True</b> &mdash; this is exactly the standard LU-solve method.<br><br>\n<b>If [latex]P[/latex] is invertible, both [latex]L,U[/latex] invertible:</b> [latex]L[/latex] is unit lower-triangular (diagonal all [latex]1[/latex]s), so [latex]\\det(L)=1[/latex] always, regardless of [latex]P[/latex] &mdash; [latex]L[/latex] is always invertible. Since [latex]\\det(P)=\\det(L)\\det(U)=\\det(U)[/latex], if [latex]P[/latex] is invertible ([latex]\\det(P)\\ne0[/latex]) then [latex]\\det(U)\\ne0[/latex] too. <b>True.</b><br><br>\n<b>If [latex]P[/latex] singular, some diagonal element of [latex]U[/latex] is zero:</b> since [latex]\\det(P)=\\det(U)[/latex] (product of [latex]U[/latex]'s diagonal, as [latex]U[/latex] is upper triangular), if [latex]P[/latex] is singular ([latex]\\det(P)=0[/latex]) then [latex]\\det(U)=0[/latex], which for a triangular matrix forces at least one diagonal entry to be [latex]0[/latex]. <b>True.</b><br><br>\n<b>If [latex]P[/latex] symmetric, both [latex]L,U[/latex] symmetric:</b> plain LU decomposition does not generally preserve/reveal symmetry in [latex]L[/latex] and [latex]U[/latex] individually (that requires a specialized decomposition like [latex]LDL^T[/latex] or Cholesky). <b>False</b> in general.<br><br>\n<b>Answer: The first three statements are TRUE; the last (about symmetric P forcing symmetric L,U) is FALSE.</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/460801/gate-cse-2025-set-2-question-34#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125205",
+      "sourceId": 1125205,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Let [latex]P(x) [/latex] be an arbitrary predicate over the domain of natural numbers. Which ONE of the following statements is TRUE?",
+      "options": [
+        "[latex](P(0) \\land (\\forall x [P(x) \\Rightarrow P(x+1)])) \\Rightarrow (\\forall x P(x)) [/latex]",
+        "[latex](P(0) \\land (\\forall x [P(x) \\Rightarrow P(x-1)])) \\Rightarrow (\\forall x P(x)) [/latex]",
+        "[latex](P(1000) \\land (\\forall x [P(x) \\Rightarrow P(x-1)])) \\Rightarrow (\\forall x P(x)) [/latex]",
+        "[latex](P(1000) \\land (\\forall x [P(x) \\Rightarrow P(x+1)])) \\Rightarrow (\\forall x P(x)) [/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "This is exactly the statement of the <b>principle of mathematical induction</b>: if a predicate [latex]P[/latex] holds for the base case [latex]0[/latex], and truth of [latex]P(x)[/latex] always guarantees truth of [latex]P(x+1)[/latex] (the inductive step, moving <i>forward</i>), then [latex]P[/latex] holds for every natural number.<br><br>\nThe other options either use a backward step ([latex]P(x)\\Rightarrow P(x-1)[/latex], which can't reach numbers larger than the base case) or start from a base case like [latex]1000[/latex] (which, even with a valid forward or backward step, can never establish [latex]P[/latex] for numbers below [latex]1000[/latex] using only a one-directional step) &mdash; none of these actually guarantee [latex]P[/latex] for <i>every</i> natural number.<br><br>\n<b>Answer: (P(0) &and; (&forall;x[P(x)&rArr;P(x+1)])) &rArr; (&forall;x P(x))</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/460830/gate-cse-2025-set-2-question-5#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125232",
+      "sourceId": 1125232,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Relation",
+      "questionType": "MSQ",
+      "question": "Let [latex]\\mathcal{F} [/latex] be the set of all functions from [latex]\\{1, \\dots, n\\} [/latex] to [latex]\\{0,1\\} [/latex]. Define the binary relation [latex]\\preceq [/latex] on [latex]\\mathcal{F} [/latex] as follows:<br>\n[latex]\n\\forall f, g \\in \\mathcal{F}, \\, f \\preceq g \\quad \\text{if and only if} \\quad \\forall x \\in \\{1, \\dots, n\\}, f(x) \\leq g(x), \\text{ where } 0 \\leq 1.\n[/latex]<br>\nWhich of the following statement(s) is/are TRUE?",
+      "options": [
+        "[latex]\\preceq [/latex] is a symmetric relation",
+        "[latex](\\mathcal{F}, \\preceq) [/latex] is a partial order",
+        "[latex](\\mathcal{F}, \\preceq) [/latex] is a lattice",
+        "[latex]\\preceq [/latex] is an equivalence relation"
+      ],
+      "correctAnswer": [
+        1,
+        2
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "[latex]f\\preceq g[/latex] iff [latex]f(x)\\le g(x)[/latex] for every [latex]x[/latex] &mdash; this is the standard pointwise \"less than or equal to\" ordering on binary functions.<br><br>\n- <b>Reflexive:</b> [latex]f(x)\\le f(x)[/latex] always. <b>Antisymmetric:</b> if [latex]f\\preceq g[/latex] and [latex]g\\preceq f[/latex], then [latex]f(x)=g(x)[/latex] for all [latex]x[/latex], so [latex]f=g[/latex]. <b>Transitive:</b> chains through in the obvious way. So [latex]\\preceq[/latex] is a genuine <b>partial order</b> (not symmetric, and not an equivalence relation, since e.g. [latex]f\\preceq g[/latex] doesn't imply [latex]g\\preceq f[/latex] unless [latex]f=g[/latex]).<br><br>\n- <b>Lattice:</b> for any two functions [latex]f,g[/latex], their pointwise <b>max</b> (taking [latex]\\max(f(x),g(x))[/latex] at every [latex]x[/latex]) is their least upper bound, and their pointwise <b>min</b> is their greatest lower bound &mdash; both always exist within [latex]\\mathcal F[/latex]. So [latex](\\mathcal F,\\preceq)[/latex] is indeed a <b>lattice</b>.<br><br>\n<b>Answer: (F,&preceq;) is a partial order; and (F,&preceq;) is a lattice.</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/460803/gate-cse-2025-set-2-question-32#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125254",
+      "sourceId": 1125254,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "A quadratic polynomial [latex](x - \\alpha)(x - \\beta)[/latex] over complex numbers is said to be square invariant if [latex](x - \\alpha)(x - \\beta) = (x - \\alpha^2)(x - \\beta^2)[/latex]. Suppose from the set of all square invariant quadratic polynomials we choose one at random. <br><br>The probability that the roots of the chosen polynomial are equal is ______. (rounded off to one decimal place)",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.5,
+        "max": 0.5
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "[latex](x-\\alpha)(x-\\beta)=(x-\\alpha^2)(x-\\beta^2)[/latex] for all [latex]x[/latex] means the root <i>sets</i> [latex]\\{\\alpha,\\beta\\}[/latex] and [latex]\\{\\alpha^2,\\beta^2\\}[/latex] must be identical (as unordered pairs). Two cases:<br><br>\n<b>Case 1 (each root is individually fixed by squaring):</b> [latex]\\alpha^2=\\alpha,\\ \\beta^2=\\beta[/latex], forcing each of [latex]\\alpha,\\beta[/latex] independently into [latex]\\{0,1\\}[/latex] (the only solutions of [latex]z^2=z[/latex]). This gives root-pairs [latex]\\{0,0\\},\\{1,1\\},\\{0,1\\}[/latex] ([latex]3[/latex] distinct polynomials, of which [latex]2[/latex]&mdash;[latex]\\{0,0\\}[/latex] and [latex]\\{1,1\\}[/latex]&mdash;have a <i>repeated</i> root).<br><br>\n<b>Case 2 (roots swap under squaring):</b> [latex]\\alpha^2=\\beta,\\ \\beta^2=\\alpha[/latex], giving [latex]\\alpha^4=\\alpha\\Rightarrow\\alpha(\\alpha^3-1)=0[/latex]. Besides the [latex]\\alpha=0,1[/latex] solutions already counted, this adds the genuinely new pair of primitive cube roots of unity [latex]\\{\\omega,\\omega^2\\}[/latex] (distinct, non-repeated roots).<br><br>\nSo there are [latex]4[/latex] distinct square-invariant polynomials total: [latex]\\{0,0\\},\\{1,1\\},\\{0,1\\},\\{\\omega,\\omega^2\\}[/latex], of which exactly [latex]2[/latex] ([latex]\\{0,0\\}[/latex] and [latex]\\{1,1\\}[/latex]) have equal (repeated) roots.<br><br>\nProbability [latex]=\\dfrac24=0.5[/latex]<br><br>\n<b>Answer: 0.5</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/460839/gate-cse-2025-set-2-question-54#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2025-set-2-1125255",
+      "sourceId": 1125255,
+      "year": 2025,
+      "set": "SET-2",
+      "exam": "GATE CSE 2025 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "The unit interval [latex](0, 1)[/latex] is divided at a point chosen uniformly distributed over [latex](0,1)[/latex] in [latex]\\mathbb{R}[/latex] into two disjoint subintervals. <br><br>The expected length of the subinterval that contains 0.4 is ___________. (rounded off to two decimal places)",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.7,
+        "max": 0.8
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Let [latex]U\\sim\\text{Uniform}(0,1)[/latex] be the split point. If [latex]U>0.4[/latex], the sub-interval containing [latex]0.4[/latex] is [latex](0,U)[/latex], with length [latex]U[/latex]. If [latex]U<0.4[/latex], the sub-interval containing [latex]0.4[/latex] is [latex](U,1)[/latex], with length [latex]1-U[/latex].<br><br>\n[latex]E[\\text{length}]=\\displaystyle\\int_0^{0.4}(1-u)\\,du+\\int_{0.4}^1u\\,du[/latex]<br>\n[latex]=\\Big[u-\\tfrac{u^2}2\\Big]_0^{0.4}+\\Big[\\tfrac{u^2}2\\Big]_{0.4}^1=(0.4-0.08)+(0.5-0.08)=0.32+0.42=0.74[/latex]<br><br>\n<b>Answer: 0.74</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2025-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/460838/gate-cse-2025-set-2-question-55#a_list"
+      }
+    }
+  ]
+}

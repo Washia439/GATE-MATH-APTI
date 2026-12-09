@@ -1,0 +1,560 @@
+{
+  "year": 2013,
+  "status": "available",
+  "note": null,
+  "sets": [],
+  "totalQuestions": 20,
+  "totalMarks": 28,
+  "subjectCounts": {
+    "Engineering Mathematics": 3,
+    "Discrete Mathematics": 7,
+    "General Aptitude": 10
+  },
+  "typeCounts": {
+    "MCQ": 20,
+    "MSQ": 0,
+    "NAT": 0
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2013-1113156",
+      "sourceId": 1113156,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Which one of the following options is the closest in meaning to the word given below?<br><br>\nNadir",
+      "options": [
+        "Highest",
+        "Lowest",
+        "Medium",
+        "Integration"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Nadir = the lowest point (opposite of zenith).<br><br>\n<b>Answer: Lowest</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/1559/gate-cse-2013-question-56#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113157",
+      "sourceId": 1113157,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Complete the sentence:\n<br><br>\nUniversalism is to particularism as diffuseness is to ________.",
+      "options": [
+        "specificity",
+        "neutrality",
+        "generality",
+        "adaptation"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Universalism and particularism are opposite cultural dimensions. The opposite of diffuseness is specificity.<br><br>\n<b>Answer: specificity</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/1560/gate-cse-2013-question-57#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113158",
+      "sourceId": 1113158,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "What will be the maximum sum of 44, 42, 40, ... ?",
+      "options": [
+        "502",
+        "504",
+        "506",
+        "500"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "The sum is largest when we stop before the terms become negative: 44 + 42 + ... + 2 (+ 0).<br><br>\n= 2(22 + 21 + ... + 1) = 2 [latex]\\times[/latex] 253 = 506<br><br>\n<b>Answer: 506</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/1562/gate-cse-2013-question-58#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113159",
+      "sourceId": 1113159,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Were you a bird, you ______ in the sky.",
+      "options": [
+        "would fly",
+        "shall fly",
+        "should fly",
+        "shall have flown"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"Were you a bird\" is an unreal condition (= If you were a bird), so the result uses \"would\": you would fly.<br><br>\n<b>Answer: would fly</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/1563/gate-cse-2013-question-59#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113160",
+      "sourceId": 1113160,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Choose the grammatically INCORRECT sentence:",
+      "options": [
+        "He is of Asian origin.",
+        "They belonged to Africa.",
+        "She is an European.",
+        "They migrated from India to Australia."
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"European\" starts with a \"yoo\" sound (a consonant sound), so it takes \"a\": a European.<br><br>\n<b>Answer: She is an European</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/1564/gate-cse-2013-question-60#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113161",
+      "sourceId": 1113161,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Find the sum of the expression<br><br>[latex]   \\frac{1}{\\sqrt{1}+\\sqrt{2}}+\\frac{1}{\\sqrt{2}+\\sqrt{3}}+\\frac{1}{\\sqrt{3}+\\sqrt{4}}+............+\\frac{1}{\\sqrt{80}+\\sqrt{81}} [/latex]",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Rationalise: [latex]\\frac{1}{\\sqrt k+\\sqrt{k+1}}=\\sqrt{k+1}-\\sqrt k[/latex]<br><br>\nThe sum telescopes: [latex]\\sqrt{81}-\\sqrt1=9-1=8[/latex]<br><br>\n<b>Answer: 8</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/1565/gate-cse-2013-question-61#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113162",
+      "sourceId": 1113162,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Out of all the 2-digit integers between 1 and 100, a 2-digit number has to be selected at random. What is the probability that the selected number is not divisible by 7 ?",
+      "options": [
+        "[latex] \\left(\\dfrac{13}{90}\\right) [/latex]",
+        "[latex] \\left(\\dfrac{12}{90}\\right) [/latex]",
+        "[latex] \\left(\\dfrac{78}{90}\\right) [/latex]",
+        "[latex] \\left(\\dfrac{77}{90}\\right) [/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Two-digit numbers: 10 to 99 = 90. Multiples of 7: 14, 21, ..., 98 = 13.<br><br>\nNot divisible = 90 [latex]-[/latex] 13 = 77 [latex]\\rightarrow[/latex] probability 77/90<br><br>\n<b>Answer: 77/90</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/1566/gate-cse-2013-question-62#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113163",
+      "sourceId": 1113163,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "After several defeats in wars, Robert Bruce went in exile and wanted to commit suicide. Just before committing suicide, he came across a spider attempting tirelessly to have its net. Time and again, the spider failed but that did not deter it to refrain from making attempts. Such attempts by the spider made Bruce curious. Thus, Bruce started observing the near-impossible goal of the spider to have the net. Ultimately, the spider succeeded in having its net despite several failures. Such act of the spider encouraged Bruce not to commit suicide. And then, Bruce went back again and won many a battle, and the rest is history.\n<br><br>\nWhich one of the following assertions is best supported by the above information?",
+      "options": [
+        "Failure is the pillar of success.",
+        "Honesty is the best policy.",
+        "Life begins and ends with adventures.",
+        "No adversity justifies giving up hope."
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Bruce was about to give up but the spider's persistence gave him hope, and he went on to win. The message: no difficulty justifies losing hope.<br><br>\n<b>Answer: No adversity justifies giving up hope</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/1567/gate-cse-2013-question-63#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113164",
+      "sourceId": 1113164,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A tourist covers half of his journey by train at 60 km/h, half of the remainder by bus at 30 km/h and the rest by cycle at 10 km/h. The average speed of the tourist in km/h during his entire journey is",
+      "options": [
+        "36",
+        "30",
+        "24",
+        "18"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Let total distance = D.<br>\n- Train D/2 at 60: D/120<br>\n- Bus D/4 at 30: D/120<br>\n- Cycle D/4 at 10: D/40 = 3D/120<br><br>\nTotal time = 5D/120 = D/24 [latex]\\rightarrow[/latex] average speed = 24 km/h<br><br>\n<b>Answer: 24</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/1568/gate-cse-2013-question-64#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113165",
+      "sourceId": 1113165,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The current erection cost of a structure is Rs. 13,200. If the labour wages per day increase by 1/5 of the current wages and the working hours decrease by 1/24 of the current period, then the new cost of erection in Rs. Is",
+      "options": [
+        "16500",
+        "15180",
+        "11000",
+        "10120"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Cost [latex]\\propto[/latex] wage per day [latex]\\times[/latex] working time.<br><br>\nNew cost = [latex]13200\\times\\frac65\\times\\frac{23}{24}=13200\\times1.15=15180[/latex]<br><br>\n<b>Answer: 15180</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/1569/gate-cse-2013-question-65#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113103",
+      "sourceId": 1113103,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Which one of the following does NOT equal  <br> [latex]\\begin{bmatrix} 1 & x&x^{2} \\\\ 1& y & y^{2}\\\\ 1&z & z^{2} \\end{bmatrix}[/latex]?",
+      "options": [
+        "[latex]\\begin{bmatrix} 1 & x(x+1)&x+1 \\\\ 1& y(y+1) & y+1\\\\ 1&z(z+1) & z+1 \\end{bmatrix}[/latex]",
+        "[latex]\\begin{bmatrix} 1 & (x+1)&x^{2}+1 \\\\ 1& (y+1) & y^{2}+1\\\\ 1& (z+1) & z^{2}+1 \\end{bmatrix}[/latex]",
+        "[latex]\\begin{bmatrix} 0& x-y & x^{2}-y^2 \\\\ 0& y-z & y^{2}- z^2 \\\\ 1&z & z^{2} \\end{bmatrix}[/latex]",
+        "[latex]\\begin{bmatrix} 2& x+y &x^{2}+y^2 \\\\ 2& y+z & y^{2}+z^2\\\\ 1&z & z^{2} \\end{bmatrix}[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Adding one row/column to another does not change a determinant:<br>\n- Option 2: add column 1 to columns 2 and 3 [latex]\\rightarrow[/latex] same<br>\n- Option 3: [latex]R_1-R_2[/latex], [latex]R_2-R_3[/latex] [latex]\\rightarrow[/latex] same<br>\n- Option 4: [latex]R_1+R_2[/latex], [latex]R_2+R_3[/latex], then undo with row operations [latex]\\rightarrow[/latex] same<br>\n- Option 1: columns 1, [latex]x^2+x[/latex], [latex]x+1[/latex] reduce to columns 1, [latex]x^2[/latex], x, i.e. columns 2 and 3 swapped [latex]\\rightarrow[/latex] the sign changes<br><br>\n<b>Answer: Option 1</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/1412/gate2013-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113122",
+      "sourceId": 1113122,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "Which one of the following functions is continuous at x = 3?",
+      "options": [
+        "[latex]f(x)=\\left\\{\\begin{matrix} 2, & if \\; x=3\\\\ x-1,& if \\;  x \\gt 3\\\\ \\frac{x+3}{3},&if \\; x \\lt 3 \\end{matrix}\\right.[/latex]",
+        "[latex]f(x)=\\left\\{\\begin{matrix} 4, & if \\; x=3\\\\ 8-x&if \\;  x\\neq 3 \\end{matrix}\\right.[/latex]",
+        "[latex]f(x)=\\left\\{\\begin{matrix} x+3, & if  \\; x\\leq 3\\\\ x-4&if \\; x \\gt  3 \\end{matrix}\\right.[/latex]",
+        "[latex]f(x)=\\frac{1}{x^{3}-27}, if \\; x\\neq 3[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Option 1 at x = 3: f(3) = 2, right limit 3 [latex]-[/latex] 1 = 2, left limit (3 + 3)/3 = 2 [latex]\\rightarrow[/latex] continuous.<br><br>\n- Option 2: limit 5 [latex]\\ne[/latex] f(3) = 4<br>\n- Option 3: left 6, right [latex]-[/latex]1<br>\n- Option 4: not defined at 3<br><br>\n<b>Answer: Option 1</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/1533/gate2013-22#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113123",
+      "sourceId": 1113123,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "Engineering Mathematics",
+      "topic": "Numerical Method",
+      "questionType": "MCQ",
+      "question": "Function f is known at the following points: <br><img src=\"/pyq/images/GATE_CS_20131_q23.jpg\"/> <br> The value of [latex]\\int_{0}^{3}f(x)dx[/latex] computed using the trapezoidal rule is",
+      "options": [
+        "8.983",
+        "9.003",
+        "9.017",
+        "9.045"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "h = 0.3. Trapezoidal rule: [latex]\\frac h2[f_0+f_{10}+2(f_1+\\dots+f_9)][/latex]<br><br>\nInner sum = 0.09 + 0.36 + 0.81 + 1.44 + 2.25 + 3.24 + 4.41 + 5.76 + 7.29 = 25.65<br><br>\n[latex]0.15\\times(0+9+51.3)=0.15\\times60.3=9.045[/latex]<br><br>\n<b>Answer: 9.045</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/1534/gate2013-23#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113101",
+      "sourceId": 1113101,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "MCQ",
+      "question": "A binary operation [latex]\\oplus[/latex] on a set of integers is defined as [latex] x \\oplus y= x^{2}+y^{2}[/latex]. Which one of the following statements is TRUE about [latex]\\oplus[/latex] ?",
+      "options": [
+        "Commutative but not associative",
+        "Both commutative and associative",
+        "Associative but not commutative",
+        "Neither commutative nor associative"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Checking each statement:<br>- Commutative: [latex]x^2+y^2=y^2+x^2[/latex] [latex]\\rightarrow[/latex] yes<br>\n- Associative: [latex](x\\oplus y)\\oplus z=(x^2+y^2)^2+z^2[/latex] but [latex]x\\oplus(y\\oplus z)=x^2+(y^2+z^2)^2[/latex]. For x = 1, y = 1, z = 0: [latex](1+1)^2+0=4[/latex] but [latex]1+(1+0)^2=2[/latex] [latex]\\rightarrow[/latex] not associative<br><br>\n<b>Answer: Commutative but not associative</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/59/gate2013-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113102",
+      "sourceId": 1113102,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "Suppose p is the number of cars per minute passing through a certain road junction between 5 PM\nand 6 PM, and p has a Poisson distribution with mean 3. What is the probability of observing fewer\nthan 3 cars during any given minute in this interval?",
+      "options": [
+        "[latex]8/(2e^{3})[/latex]",
+        "[latex]9/(2e^{3})[/latex]",
+        "[latex]17/(2e^{3})[/latex]",
+        "[latex]26/(2e^{3})[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Poisson with mean 3: [latex]P(k)=\\frac{e^{-3}3^k}{k!}[/latex]<br><br>\n[latex]P(p\\lt3)=e^{-3}\\left(1+3+\\frac92\\right)=\\frac{17}{2e^3}[/latex]<br><br>\n<b>Answer: [latex]17/(2e^3)[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/62/gate2013-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113124",
+      "sourceId": 1113124,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "Consider an undirected random graph of eight vertices. The probability that there is an edge\nbetween a pair of vertices is 1/2. What is the expected number of unordered cycles of length three?",
+      "options": [
+        "[latex]1/8[/latex]",
+        "1",
+        "7",
+        "8"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Each set of 3 vertices forms a triangle with probability [latex](1/2)^3=1/8[/latex].<br><br>\nExpected triangles = [latex]\\binom83\\times\\frac18=\\frac{56}{8}=7[/latex]<br><br>\n<b>Answer: 7</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1535/gate2013-24#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113125",
+      "sourceId": 1113125,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "Which of the following statements is/are TRUE for undirected graphs?<br>\nP: Number of odd degree vertices is even. <br>\nQ: Sum of degrees of all vertices is even.",
+      "options": [
+        "P only",
+        "Q only",
+        "Both P and Q",
+        "Neither P nor Q"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "The sum of degrees = 2|E|, always even (Q). An even total forces the number of odd-degree vertices to be even (P).<br><br>\n<b>Answer: Both P and Q</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1536/gate2013-25#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113126",
+      "sourceId": 1113126,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "The line graph L(G) of a simple graph G is defined as follows: <br>\n   There is exactly one vertex v(e) in L(G) for each edge e in G. <br>\n   For any two edges e and e' in G, L(G) has an edge between v(e) and v(e'), if and only if e and e'  are incident with the same vertex in G. <br>\nWhich of the following statements is/are TRUE? <br>\n(P) The line graph of a cycle is a cycle.<br>\n(Q) The line graph of a clique is a clique.<br>\n(R) The line graph of a planar graph is planar.<br>\n(S) The line graph of a tree is a tree.",
+      "options": [
+        "P only",
+        "P and R only",
+        "R only",
+        "P, Q and S only"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Checking each statement:<br>- P: consecutive edges of a cycle share a vertex in a ring, so the line graph is again a cycle [latex]\\rightarrow[/latex] True<br>\n- Q: in [latex]K_4[/latex], edges 12 and 34 share no vertex, so the line graph is not complete [latex]\\rightarrow[/latex] False<br>\n- R: the star [latex]K_{1,5}[/latex] is planar but its line graph is [latex]K_5[/latex] [latex]\\rightarrow[/latex] False<br>\n- S: line graph of [latex]K_{1,3}[/latex] is a triangle, not a tree [latex]\\rightarrow[/latex] False<br><br>\n<b>Answer: P only</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1537/gate2013-26#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113127",
+      "sourceId": 1113127,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "What is the logical translation of the following statement? <br>\n\"None of my friends are perfect.\"",
+      "options": [
+        "[latex]\\exists x(F(x)\\wedge \\neg P(x))[/latex]",
+        "[latex]\\exists x(\\neg F(x)\\wedge P(x))[/latex]",
+        "[latex]\\exists x(\\neg F(x)\\wedge \\neg P(x))[/latex]",
+        "[latex]\\neg \\exists x( F(x) \\wedge P(x))[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "\"None of my friends are perfect\" = there is no x who is my friend and perfect.<br><br>\n[latex]\\neg\\exists x(F(x)\\wedge P(x))[/latex]<br><br>\n<b>Answer: [latex]\\neg\\exists x(F(x)\\wedge P(x))[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1538/gate2013-27#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2013-1113147",
+      "sourceId": 1113147,
+      "year": 2013,
+      "set": null,
+      "exam": "GATE CSE 2013",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Which one of the following is NOT logically equivalent to [latex]\\neg \\exists x(\\forall y(\\alpha )\\wedge \\forall z(\\beta ))[/latex]?",
+      "options": [
+        "[latex]\\forall x(\\exists z(\\neg \\beta )\\rightarrow \\forall y(\\alpha ))[/latex]",
+        "[latex]\\forall x(\\forall z(\\beta )\\rightarrow \\exists z(\\neg \\alpha ))[/latex]",
+        "[latex]\\forall x(\\forall y(\\alpha )\\rightarrow \\exists z(\\neg \\beta ))[/latex]",
+        "[latex]\\forall x (\\exists y(\\neg \\alpha )\\rightarrow \\exists z(\\neg \\beta ))[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "[latex]\\neg\\exists x(\\forall y\\,\\alpha\\wedge\\forall z\\,\\beta)\\equiv\\forall x(\\neg\\forall y\\,\\alpha\\vee\\neg\\forall z\\,\\beta)\\equiv\\forall x(\\forall y\\,\\alpha\\rightarrow\\exists z\\,\\neg\\beta)[/latex], which is option 3 (option 2 is the same form).<br><br>\n- Option 1: [latex]\\forall x(\\exists z\\neg\\beta\\rightarrow\\forall y\\,\\alpha)\\equiv\\forall x(\\forall z\\,\\beta\\vee\\forall y\\,\\alpha)[/latex] [latex]\\rightarrow[/latex] not equivalent<br>\n- Option 4: [latex]\\forall x(\\exists y\\neg\\alpha\\rightarrow\\exists z\\neg\\beta)\\equiv\\forall x(\\forall y\\,\\alpha\\vee\\exists z\\neg\\beta)[/latex] [latex]\\rightarrow[/latex] not equivalent<br><br>\nTwo options are not equivalent, so marks were given to all.<br><br>\n<b>Answer: Options 1 and 4</b><br><br>In GATE 2013 marks were given to all for this question",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/80/gate2013-47#a_list"
+      }
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "year": 2009,
+  "status": "available",
+  "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+  "sets": [],
+  "totalQuestions": 9,
+  "totalMarks": 14,
+  "subjectCounts": {
+    "Engineering Mathematics": 1,
+    "Discrete Mathematics": 8,
+    "General Aptitude": 0
+  },
+  "typeCounts": {
+    "MCQ": 9,
+    "MSQ": 0,
+    "NAT": 0
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2009-1109125",
+      "sourceId": 1109125,
+      "year": 2009,
+      "set": null,
+      "exam": "GATE CSE 2009",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "[latex]\\int_{0}^{\\pi /4}(1-tanx)/(1+tanx)dx[/latex] evaluates to",
+      "options": [
+        "0",
+        "1",
+        "ln 2",
+        "1/2ln2"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2009",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/802/gate2009-25#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2009-1109101",
+      "sourceId": 1109101,
+      "year": 2009,
+      "set": null,
+      "exam": "GATE CSE 2009",
+      "subject": "Discrete Mathematics",
+      "topic": "Group Theory",
+      "questionType": "MCQ",
+      "question": "Which one of the following in NOT necessarily a property of a Group?",
+      "options": [
+        "Commutativity",
+        "Associativity",
+        "Existence of inverse for every element",
+        "Existence of identity"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2009",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/795/gate2009-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2009-1109102",
+      "sourceId": 1109102,
+      "year": 2009,
+      "set": null,
+      "exam": "GATE CSE 2009",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "What is the chromatic number of an n-vertex simple connected graph which does\nnot contain any odd length cycle? Assume n[latex]\\geq[/latex]2.",
+      "options": [
+        "2",
+        "3",
+        "n-1",
+        "n "
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2009",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/796/gate2009-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2009-1109103",
+      "sourceId": 1109103,
+      "year": 2009,
+      "set": null,
+      "exam": "GATE CSE 2009",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "Which one of the following is TRUE for any simple connected undirected graph\nwith more than 2 vertices?",
+      "options": [
+        "No two vertices have the same degree.",
+        "At least two vertices have the same degree.",
+        "At least three vertices have the same degree.",
+        "All vertices have the same degree."
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2009",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/804/gate2009-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2009-1109104",
+      "sourceId": 1109104,
+      "year": 2009,
+      "set": null,
+      "exam": "GATE CSE 2009",
+      "subject": "Discrete Mathematics",
+      "topic": "Relation",
+      "questionType": "MCQ",
+      "question": "Consider the binary relation R = {(x,y), (x,z), (z,x), (z,y)} on the set {x,y,z}.\nWhich one of the following is TRUE?",
+      "options": [
+        "R is symmetric but NOT antisymmetric",
+        "R is NOT symmetric but antisymmetric",
+        "R is both symmetric and antisymmetric",
+        "R is neither symmetric nor antisymmetric"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2009",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/797/gate2009-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2009-1109121",
+      "sourceId": 1109121,
+      "year": 2009,
+      "set": null,
+      "exam": "GATE CSE 2009",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "An unbalanced dice (with 6 faces, numbered from 1 to 6) is thrown. The\nprobability that the face value is odd is 90% of the probability that the face value\nis even. The probability of getting any even numbered face is the same. <br>\nIf the probability that the face is even given that it is greater than 3 is 0.75,\nwhich one of the following options is closest to the probability that the face value exceeds 3?",
+      "options": [
+        "0.453",
+        "0.468",
+        "0.485",
+        "0.492"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2009",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/798/gate2009-21#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2009-1109122",
+      "sourceId": 1109122,
+      "year": 2009,
+      "set": null,
+      "exam": "GATE CSE 2009",
+      "subject": "Discrete Mathematics",
+      "topic": "Group Theory",
+      "questionType": "MCQ",
+      "question": "For the composition table of a cyclic group shown below  <br><img src=\"/pyq/images/GATE_CS_20091_q22.jpg\"/> <br>Which one of the following choices is correct?",
+      "options": [
+        "a, b are generators",
+        "b, c are generators",
+        "c, d are generators",
+        "d, a are generators"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2009",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/799/gate2009-22#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2009-1109123",
+      "sourceId": 1109123,
+      "year": 2009,
+      "set": null,
+      "exam": "GATE CSE 2009",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Which one of the following is the most appropriate logical formula to represent\r\nthe statement? <br><br>\"Gold and silver ornaments are precious\".\r\n<br><br> The following notations are used: <br><br> \r\nG(x): x is a gold ornament<br> \r\nS(x): x is a silver ornament<br> \r\nP(x): x is precious",
+      "options": [
+        "[latex]\\forall x(P(x)\\rightarrow (G(x)\\wedge S(x)))[/latex]",
+        "[latex]\\forall x((G(x) \\wedge S(x)) \\rightarrow P(x))[/latex]",
+        "[latex]\\forall x((G(x) \\wedge S(x)) \\rightarrow P(x))[/latex]",
+        "[latex]\\forall x((G(x) \\vee S(x)) \\rightarrow P(x))[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2009",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/800/gate2009-23#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2009-1109126",
+      "sourceId": 1109126,
+      "year": 2009,
+      "set": null,
+      "exam": "GATE CSE 2009",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Consider the following well-formed formulae:<br> I. [latex]\\neg \\forall x(P(x))[/latex] <br> II. [latex]\\neg \\exists x(P(x))[/latex] <br>  III. [latex]\\neg \\exists x(\\neg P(x))[/latex]  <br> IV. [latex]\\exists x(\\neg P(x))[/latex]<br> Which of the above are equivalent?",
+      "options": [
+        "I and III",
+        "I and IV",
+        "II and III",
+        "II and IV"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2009",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/803/gate2009-26#a_list"
+      }
+    }
+  ]
+}

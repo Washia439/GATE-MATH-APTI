@@ -1,0 +1,263 @@
+{
+  "year": 2002,
+  "status": "available",
+  "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+  "sets": [],
+  "totalQuestions": 9,
+  "totalMarks": 9,
+  "subjectCounts": {
+    "Engineering Mathematics": 3,
+    "Discrete Mathematics": 6,
+    "General Aptitude": 0
+  },
+  "typeCounts": {
+    "MCQ": 9,
+    "MSQ": 0,
+    "NAT": 0
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2002-1102101",
+      "sourceId": 1102101,
+      "year": 2002,
+      "set": null,
+      "exam": "GATE CSE 2002",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "The rank of the matrix [latex]\\begin{bmatrix} 1 & 1\\\\ 0& 0 \\end{bmatrix}[/latex] is",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "0"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2002",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/805/gate2002-1-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2002-1102102",
+      "sourceId": 1102102,
+      "year": 2002,
+      "set": null,
+      "exam": "GATE CSE 2002",
+      "subject": "Engineering Mathematics",
+      "topic": "Numerical Method",
+      "questionType": "MCQ",
+      "question": "The trapezoidal rule for integration gives exact result when the integrand is a polynomial of degree",
+      "options": [
+        "0 but not 1",
+        "1 but not 0",
+        "0 or 1",
+        "2"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2002",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/806/gate2002-1-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2002-1102140",
+      "sourceId": 1102140,
+      "year": 2002,
+      "set": null,
+      "exam": "GATE CSE 2002",
+      "subject": "Engineering Mathematics",
+      "topic": "Numerical Method",
+      "questionType": "MCQ",
+      "question": "The Newton-Raphson iteration [latex]X_{n+1}=(X_{n}/2)+(3/(2X_{n}))[/latex]\n can be used to solve the equation",
+      "options": [
+        "[latex]X^{2}=3[/latex]",
+        "[latex]X^{3}=3[/latex]",
+        "[latex]X^{2}=2[/latex]",
+        "[latex]X^{3}=2[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2002",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/845/gate2002-2-15#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2002-1102104",
+      "sourceId": 1102104,
+      "year": 2002,
+      "set": null,
+      "exam": "GATE CSE 2002",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "The minimum number of colours required to colour the vertices of a cycle with n\nnodes in such a way that no two adjacent nodes have same colour is.",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "[latex]n-2[\\frac{n}{2}]+2[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2002",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/808/gate2002-1-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2002-1102106",
+      "sourceId": 1102106,
+      "year": 2002,
+      "set": null,
+      "exam": "GATE CSE 2002",
+      "subject": "Discrete Mathematics",
+      "topic": "Group Theory",
+      "questionType": "MCQ",
+      "question": "Which of the following is true?",
+      "options": [
+        "The set of all rational negative numbers forms a group under multiplication.",
+        "The set of all non-singular matrices forms a group under multiplication.",
+        "The set of all matrices forms a group under multiplication.",
+        "Both B and C are true."
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2002",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/810/gate2002-1-6#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2002-1102108",
+      "sourceId": 1102108,
+      "year": 2002,
+      "set": null,
+      "exam": "GATE CSE 2002",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "\"If X then Y unless Z\" is represented by which of the following formulas in prepositional logic? ([latex]\"\\neg\"[/latex], is negation, [latex]\"\\wedge \"[/latex]\n is conjunction, and [latex]\"\\rightarrow \"[/latex]  is implication)",
+      "options": [
+        "[latex](X\\wedge \\neg Z)\\rightarrow Y[/latex]",
+        "[latex](X\\wedge Y)\\rightarrow \\neg Z[/latex]",
+        "[latex]X\\rightarrow (Y \\wedge \\neg Z)[/latex]",
+        "[latex](X\\rightarrow Y )\\wedge \\neg Z[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2002",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/812/gate2002-1-8#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2002-1102125",
+      "sourceId": 1102125,
+      "year": 2002,
+      "set": null,
+      "exam": "GATE CSE 2002",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "Maximum number of edges in a n-node undirected graph without self loops is",
+      "options": [
+        "[latex]{n}^{2}[/latex]",
+        "[latex]\\frac{n(n-1)}{2}[/latex]",
+        "(n-1)",
+        "[latex]\\frac{(n+1)(n)}{2}[/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2002",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/830/gate2002-1-25#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2002-1102141",
+      "sourceId": 1102141,
+      "year": 2002,
+      "set": null,
+      "exam": "GATE CSE 2002",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "Four fair coins are tossed simultaneously. The probability that at least one head and one tail turn up is",
+      "options": [
+        "[latex]1/16[/latex]",
+        "[latex]1/8[/latex]",
+        "[latex]7/8[/latex]",
+        "[latex]15/16[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2002",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/846/gate2002-2-16#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2002-1102142",
+      "sourceId": 1102142,
+      "year": 2002,
+      "set": null,
+      "exam": "GATE CSE 2002",
+      "subject": "Discrete Mathematics",
+      "topic": "Relation",
+      "questionType": "MCQ",
+      "question": "The binary relation?S = [latex]\\phi[/latex] (empty set) on set A = {1,2,3} is",
+      "options": [
+        "Neither reflexive nor symmetric",
+        "Symmetric and reflexive",
+        "Transitive and reflexive",
+        "Transitive and symmetric"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2002",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/847/gate2002-2-17#a_list"
+      }
+    }
+  ]
+}

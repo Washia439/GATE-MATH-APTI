@@ -1,0 +1,600 @@
+{
+  "year": 2018,
+  "status": "available",
+  "note": null,
+  "sets": [],
+  "totalQuestions": 22,
+  "totalMarks": 33,
+  "subjectCounts": {
+    "Engineering Mathematics": 4,
+    "Discrete Mathematics": 8,
+    "General Aptitude": 10
+  },
+  "typeCounts": {
+    "MCQ": 15,
+    "MSQ": 0,
+    "NAT": 7
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2018-1118156",
+      "sourceId": 1118156,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "\"From where are they bringing their books? _______ bringing _______ books from ________\"\n<br><br>\nThe words that best fill the blanks in the above sentence are",
+      "options": [
+        "Their, they're, there",
+        "They're, their, there",
+        "There, their, they're",
+        "They're, there,there"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"<b>They're</b> (they are) bringing <b>their</b> (belonging to them) books from <b>there</b> (that place).\"<br><br>\n<b>Answer: They're, their, there</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/204062/gate-cse-2018-question-ga-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118157",
+      "sourceId": 1118157,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "A ________ investigation can sometimes yield new facts, but typically organized ones are more successful.\n<br><br>\nThe word that best fills the blank in the above sentence is",
+      "options": [
+        "meandering",
+        "timely",
+        "consistent",
+        "systematic"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "The contrast is with \"organized\" investigations, so the blank needs an unorganized, wandering kind: <b>meandering</b>.<br><br>\n<b>Answer: meandering</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/204063/gate-cse-2018-question-ga-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118158",
+      "sourceId": 1118158,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The area of a square is [latex]d[/latex]. What is the area of the circle which has the diagonal of the square as its diameter?",
+      "options": [
+        "[latex]\\pi d[/latex]",
+        "[latex]\\pi d^2[/latex]",
+        "[latex]\\frac{1}{4} \\pi d^2[/latex]",
+        "[latex]\\frac{1}{2} \\pi d[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Side s with [latex]s^2=d[/latex]. Diagonal = [latex]s\\sqrt2[/latex], so the circle's radius is [latex]\\frac{s}{\\sqrt2}[/latex].<br>\nArea = [latex]\\pi\\frac{s^2}{2}=\\frac12\\pi d[/latex]<br><br>\n<b>Answer: [latex]\\frac12\\pi d[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/204064/gate-cse-2018-question-ga-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118159",
+      "sourceId": 1118159,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "What would be the smallest natural number which when divided either by 20 or by 42\nor by 76 leaves a remainder of 7 in each case?",
+      "options": [
+        "3047",
+        "6047",
+        "7987",
+        "63847"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "LCM(20, 42, 76) = [latex]2^2\\times3\\times5\\times7\\times19=7980[/latex]. Remainder 7 in each case: 7980 + 7 = 7987.<br><br>\n<b>Answer: 7987</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/204065/gate-cse-2018-question-ga-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118160",
+      "sourceId": 1118160,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "What is the missing number in the following sequence?<br> 2, 12, 60, 240, 720, 1440,  _____ ,0",
+      "options": [
+        "2880",
+        "1440",
+        "720",
+        "0"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Each term is multiplied by 6, 5, 4, 3, 2, 1, 0 in turn: 2 [latex]\\times[/latex] 6 = 12, [latex]\\times[/latex] 5 = 60, [latex]\\times[/latex] 4 = 240, [latex]\\times[/latex] 3 = 720, [latex]\\times[/latex] 2 = 1440, [latex]\\times[/latex] 1 = <b>1440</b>, [latex]\\times[/latex] 0 = 0.<br><br>\n<b>Answer: 1440</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/204066/gate-cse-2018-question-ga-5#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118161",
+      "sourceId": 1118161,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "In appreciation of the social improvements completed in a town, a wealthy philanthropist \ndecided to gift Rs. 750 to each male senior citizen in the town and Rs. 1000 to each\nfemale senior citizen.  Altogether, there were 300 senior citizens eligible for this gift. However,\nonly [latex]{\\frac{8}{9}}^{th}[/latex] of the eligible men and [latex]{\\frac{2}{3}}^{rd}[/latex] of the eligible women claimed the gift. How much\nmoney (in Rupees) did the philanthropist give away in total?",
+      "options": [
+        "1,50,000",
+        "2,00,000",
+        "1,75,000",
+        "1,51,000"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "With m men and w women (m + w = 300):<br>\n[latex]750\\cdot\\frac89m+1000\\cdot\\frac23w=\\frac{2000}{3}(m+w)=\\frac{2000}{3}\\times300=2{,}00{,}000[/latex]<br><br>\n<b>Answer: 2,00,000</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/204067/gate-cse-2018-question-ga-6#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118162",
+      "sourceId": 1118162,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "If [latex]pqr\\neq 0[/latex] and [latex]p^{-x}=\\dfrac{1}{q},q^{-y}=\\dfrac{1}{r},r^{-z}=\\dfrac{1}{p},[/latex]  what is the value\n of the product [latex]xyz[/latex] ?",
+      "options": [
+        "-1",
+        "[latex]\\frac{1}{pqr}[/latex]",
+        "1",
+        "[latex]pqr[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "[latex]p^x=q[/latex], [latex]q^y=r[/latex], [latex]r^z=p[/latex]. Substituting: [latex]p=r^z=(q^y)^z=(p^x)^{yz}=p^{xyz}[/latex], so xyz = 1.<br><br>\n<b>Answer: 1</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/204068/gate-cse-2018-question-ga-7#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118163",
+      "sourceId": 1118163,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "In a party, 60% of the invited guests are male and 40% are female. If 80% of the invited guests attended the party and if all the invited female guests attended, what would be the ratio of males to females among the attendees in the party?",
+      "options": [
+        "02:03",
+        "01:01",
+        "03:02",
+        "02:01"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Of 100 invited: 60 men, 40 women. 80 attended, including all 40 women, so 40 men attended.<br><br>\nMen : women = 40 : 40 = 1 : 1<br><br>\n<b>Answer: 1:1</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/204069/gate-cse-2018-question-ga-8#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118164",
+      "sourceId": 1118164,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "In the figure below,  [latex]\\angle DEC + \\angle BFC[/latex]  is equal to _____<br><img src=\"/pyq/images/GATE_CS_2018_q64.webp\" /> <br>",
+      "options": [
+        "[latex]\\angle BCD - \\angle BAD[/latex]",
+        "[latex]\\angle BAD + \\angle BCF[/latex]",
+        "[latex]\\angle BAD + \\angle BCD[/latex]",
+        "[latex]\\angle CBA + \\angle ADC[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Let [latex]a=\\angle BAD[/latex], [latex]e=\\angle DEC[/latex], [latex]f=\\angle BFC[/latex]. In quadrilateral ABCD:<br>\n- [latex]\\angle ABC=180^\\circ-a-e[/latex] (from triangle AEB)<br>\n- [latex]\\angle ADC=180^\\circ-a-f[/latex] (from triangle ADF)<br>\n- [latex]\\angle BCD=360^\\circ-a-(180^\\circ-a-e)-(180^\\circ-a-f)=a+e+f[/latex]<br><br>\nSo [latex]e+f=\\angle BCD-\\angle BAD[/latex].<br><br>\n<b>Answer: [latex]\\angle BCD-\\angle BAD[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/204070/gate-cse-2018-question-ga-9#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118165",
+      "sourceId": 1118165,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A six sided unbiased die with four green faces and two red faces is rolled seven times. Which of the following combinations is the most likely outcome of the experiment?",
+      "options": [
+        "Three green faces and four red faces.",
+        "Four green faces and three red faces.",
+        "Five green faces and two red faces.",
+        "Six green faces and one red face"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The number of green faces in 7 rolls is Binomial(7, 2/3). Its most likely value is [latex]\\lfloor(7+1)\\cdot\\frac23\\rfloor=5[/latex].<br>\n(Check: P(5) = [latex]\\binom75\\frac{2^5}{3^7}=\\frac{672}{2187}[/latex] is larger than P(4) = [latex]\\frac{560}{2187}[/latex] and P(6) = [latex]\\frac{448}{2187}[/latex].)<br><br>\n<b>Answer: Five green faces and two red faces</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/204071/gate-cse-2018-question-ga-10#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118101",
+      "sourceId": 1118101,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "Which one of the following is a closed form expression for the generating function of the sequence [latex]\\left \\{ a_{n} \\right \\}[/latex], where [latex]a_{n}=2n+3[/latex] for all n = 0, 1, 2,...?",
+      "options": [
+        "[latex]\\frac{3}{(1-x)^{2}}[/latex] ",
+        "[latex]\\frac{3x}{(1-x)^{2}}[/latex] ",
+        "[latex]\\frac{2-x}{(1-x)^{2}}[/latex] ",
+        "[latex]\\frac{3-x}{(1-x)^{2}}[/latex] "
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]\\sum(2n+3)x^n=2\\sum nx^n+3\\sum x^n=\\frac{2x}{(1-x)^2}+\\frac{3}{1-x}=\\frac{2x+3(1-x)}{(1-x)^2}=\\frac{3-x}{(1-x)^2}[/latex]<br><br>\n<b>Answer: [latex]\\frac{3-x}{(1-x)^2}[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/204075/gate2018-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118116",
+      "sourceId": 1118116,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "NAT",
+      "question": "The value of [latex]\\int_{0}^{\\frac{\\pi }{4}}x\\cos (x^{2})dx[/latex] correct to three decimal places\n(assuming that [latex]\\pi[/latex]  = 3.14 ) is",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.27,
+        "max": 0.3
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Substitute [latex]u=x^2[/latex], [latex]du=2x\\,dx[/latex]:<br>\n[latex]\\int_0^{\\pi/4}x\\cos(x^2)dx=\\frac12\\sin(x^2)\\Big|_0^{\\pi/4}=\\frac12\\sin\\left(\\frac{\\pi^2}{16}\\right)=\\frac12\\sin(0.616)\\approx\\frac12(0.578)\\approx0.289[/latex]<br><br>\n<b>Answer: 0.289</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/204090/gate2018-16#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118117",
+      "sourceId": 1118117,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "NAT",
+      "question": "Consider a matrix [latex]A=uv^{T}\\; where \\; u=\\begin{bmatrix} 1\\\\ 2 \\end{bmatrix},v=\\begin{bmatrix} 1\\\\ 1 \\end{bmatrix}[/latex]  Note that [latex]v^{T}[/latex]  denotes the transpose of v. The largest eigenvalue of A is _____.",
+      "options": [],
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "[latex]A=uv^T[/latex] has rank 1. [latex]Au=u(v^Tu)[/latex], so u is an eigenvector with eigenvalue [latex]v^Tu=1+2=3[/latex]; the other eigenvalue is 0.<br><br>\n<b>Answer: 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/204091/gate2018-17#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118126",
+      "sourceId": 1118126,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Consider a matrix P whose only eigenvectors are the multiples of [latex]\\begin{bmatrix} 1\\\\ 4 \\end{bmatrix}[/latex]. <br>\nConsider the following statements. <br>\n(I) P does not have an inverse <br>\n(II) P has a repeated eigenvalue <br>\n(III) P cannot be diagonalized <br>\nWhich one of the following options is correct?",
+      "options": [
+        "Only I and III are necessarily true",
+        "Only II is necessarily true",
+        "Only I and II are necessarily true",
+        "Only II and III are necessarily true"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "A 2 [latex]\\times[/latex] 2 matrix with only one independent eigenvector must have a <b>repeated eigenvalue</b> (II), and without 2 independent eigenvectors it <b>cannot be diagonalized</b> (III). The repeated eigenvalue can be any number, including a non-zero one, and then P is invertible; so I is not necessarily true.<br><br>\n<b>Answer: Only II and III are necessarily true</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/204100/gate2018-26#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118115",
+      "sourceId": 1118115,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "Two people, P and Q, decide to independently roll two identical dice, each with 6 faces, numbered 1 to 6. The person with the lower number wins. In case of a tie, they roll the dice repeatedly until there is no tie. Define a trial as a throw of the dice by P and Q. Assume that all 6 numbers on each dice are equi-probable and that all trials are independent. The probability (rounded to 3 decimal places) that one of them wins on the third trial is",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.021,
+        "max": 0.024
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "A trial ties with probability [latex]\\frac{6}{36}=\\frac16[/latex]. Someone wins on the 3rd trial if the first two tie and the third does not:<br>\n[latex]\\left(\\frac16\\right)^2\\times\\frac56=\\frac{5}{216}\\approx0.023[/latex]<br><br>\n<b>Answer: 0.023</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/204089/gate2018-15#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118118",
+      "sourceId": 1118118,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "NAT",
+      "question": "The chromatic number of the following graph is _______.  <br> <img src=\"/pyq/images/GATE_CS_2018_q18.jpg\" />",
+      "options": [],
+      "correctAnswer": {
+        "min": 3,
+        "max": 3
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "a, b, c form a triangle, so at least 3 colours are needed. A 3-colouring: a = 1, b = 2, c = 3, e = 2, d = 1, f = 3 (check: every edge has different colours).<br><br>\n<b>Answer: 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/204092/gate2018-18#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118119",
+      "sourceId": 1118119,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "Discrete Mathematics",
+      "topic": "Group Theory",
+      "questionType": "NAT",
+      "question": "Let G be a finite group on 84 elements. The size of a largest possible proper subgroup of G is ________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 42,
+        "max": 42
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "By Lagrange's theorem the order of a subgroup divides 84. The largest proper divisor of 84 is 42 (index 2).<br><br>\n<b>Answer: 42</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/204093/gate2018-19#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118127",
+      "sourceId": 1118127,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "MCQ",
+      "question": "Let N be the set of natural numbers. Consider the following sets. <br>\nP: Set of Rational numbers (positive and negative) <br>\nQ: Set of functions from {0, 1} to N <br>\nR: Set of functions from N to {0, 1}<br>\nS: Set of finite subsets of N. <br>\nWhich of the sets above are countable?",
+      "options": [
+        "Q and S only",
+        "P and S only",
+        "P and R only",
+        "P, Q and S only"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Checking each statement:<br>- P (rationals): countable True<br>\n- Q (functions {0, 1} [latex]\\rightarrow[/latex] N): pairs of natural numbers, N [latex]\\times[/latex] N [latex]\\rightarrow[/latex] countable True<br>\n- R (functions N [latex]\\rightarrow[/latex] {0, 1}): infinite binary sequences, like subsets of N [latex]\\rightarrow[/latex] uncountable False<br>\n- S (finite subsets of N): countable union of countable sets [latex]\\rightarrow[/latex] countable True<br><br>\n<b>Answer: P, Q and S only</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/204101/gate2018-27#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118128",
+      "sourceId": 1118128,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Consider the first-order logic sentence <br> [latex]\\varphi \\equiv \\exists s\\exists t\\exists u\\forall v\\forall w\\forall x\\forall y\\varphi (s,t,u,v,w,x,y)[/latex]<br>  where [latex]\\varphi (s,t,u,v,w,x,y)[/latex] is a quantifier-free first-order logic formula using only predicate\nsymbols, and possibly equality, but no function symbols. Suppose [latex]\\varphi [/latex] has a model with a universe containing 7 elements.\nWhich one of the following statements is necessarily true?",
+      "options": [
+        "There exists at least one model of [latex]\\varphi[/latex] with universe of size less than or equal to 3.",
+        "There exists no model of [latex]\\varphi[/latex] with universe of size less than or equal to 3.",
+        "There exists no model of [latex]\\varphi[/latex] with universe of size greater than 7.",
+        "Every model of [latex]\\varphi[/latex] has a universe of size equal to 7."
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The formula has the form [latex]\\exists s\\,\\exists t\\,\\exists u\\,\\forall\\ldots[/latex] with no function symbols. Take any model and keep only the three elements chosen for s, t, u: universally quantified statements remain true on a subset, so this smaller structure (at most 3 elements) is still a model.<br><br>\n<b>Answer: There exists at least one model with universe of size at most 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/204102/gate2018-28#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118130",
+      "sourceId": 1118130,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "Let G be a simple undirected graph. Let TD be a depth first search tree of G. Let TB be a breadth first search tree of G. Consider the following statements. <br><br>\n(I) No edge of G is a cross edge with respect to TD. (A cross edge in G is between two\nnodes neither of which is an ancestor of the other in TD.) <br>\n(II) For every edge (u,v) of G, if u is at depth i and v is at depth j in TB, then |i-j|=1.<br><br>\nWhich of the statements above must necessarily be true?",
+      "options": [
+        "I only",
+        "II only",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Checking each statement:<br>- (I): in DFS of an <b>undirected</b> graph, every non-tree edge joins a vertex to its ancestor (back edge); cross edges cannot occur True<br>\n- (II): in BFS, an edge can join two vertices at the <b>same</b> depth (e.g. a triangle), so |i [latex]-[/latex] j| can be 0 False<br><br>\n<b>Answer: I only</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/204104/gate2018-30#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118143",
+      "sourceId": 1118143,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "NAT",
+      "question": "Let G be a graph with 100! vertices, with each vertex labelled by a distinct permutation of the numbers 1,2,...,100. There is an edge between vertices u and v if and only if the label of u can be obtained by swapping two adjacent numbers in the label of v. Let y denote the degree of a vertex in G, and z denote the number of connected components in G. Then, y+ 10z = _____.",
+      "options": [],
+      "correctAnswer": {
+        "min": 109,
+        "max": 109
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Checking each statement:<br>- Degree: a permutation of 100 numbers has 99 adjacent pairs to swap [latex]\\rightarrow[/latex] y = 99.<br>\n- Adjacent swaps can produce every permutation (bubble sort), so the graph is connected [latex]\\rightarrow[/latex] z = 1.<br><br>\ny + 10z = 99 + 10 = 109<br><br>\n<b>Answer: 109</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/204117/gate2018-43#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2018-1118144",
+      "sourceId": 1118144,
+      "year": 2018,
+      "set": null,
+      "exam": "GATE CSE 2018",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "Consider Guwahati (G) and Delhi (D) whose temperatures can be classified as high (G), medium (M) and low (L). Let P([latex]H_{G}[/latex]) denote the probability that Guwahati has high temperature. Similarly, P([latex]M_{G}[/latex]) and P([latex]L_{G}[/latex]\n) denotes the probability of Guwahati having medium and low temperatures respectively. Similarly, we use P([latex]H_{D}[/latex]),P([latex]M_{D}[/latex]) and P([latex]L_{D}[/latex]) for Delhi. <br>\nThe following table gives the conditional probabilities for Delhi's temperature given Guwahati's temperature. <br><img src=\"/pyq/images/GATE_CS_2018_q44.jpg\" /> <br>   Consider the first row in the table above. The first entry denotes that if Guwahati has high\ntemperature ([latex]H_{G}[/latex]) then the probability of Delhi also having a high temperature ([latex]H_{D}[/latex]) is 0.40;\ni.e., ([latex]H_{D}[/latex]|[latex]H_{G}[/latex]) = 0.40. Similarly, the next two entries are P([latex]M_{D}[/latex]| [latex]H_{G}[/latex])= 0.48 and\nP([latex]L_{D}[/latex]|[latex]H_{G}[/latex]) = 0.12. Similarly for the other rows.\nIf it is known that P([latex]H_{G}[/latex])= 0.2, P([latex]M_{G}[/latex])= 0.5, andP([latex]L_{G}[/latex])= 0.3, then the probability\n(correct to two decimal places) that Guwahati has high temperature given that Delhi has high\ntemperature is _______",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.6,
+        "max": 0.62
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "[latex]P(H_D)=0.2(0.40)+0.5(0.10)+0.3(0.01)=0.08+0.05+0.003=0.133[/latex]<br><br>\nBayes: [latex]P(H_G\\mid H_D)=\\frac{0.08}{0.133}\\approx0.60[/latex]<br><br>\n<b>Answer: 0.60</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/204119/gate2018-44#a_list"
+      }
+    }
+  ]
+}

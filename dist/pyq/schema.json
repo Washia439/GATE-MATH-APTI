@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GATE CSE Mathematics & General Aptitude PYQ Year File",
+  "type": "object",
+  "required": ["year", "status", "totalQuestions", "totalMarks", "subjectCounts", "typeCounts", "questions"],
+  "properties": {
+    "year": { "type": "integer", "minimum": 2000, "maximum": 2026 },
+    "status": { "type": "string", "enum": ["available", "unavailable"] },
+    "note": { "type": ["string", "null"] },
+    "sets": { "type": "array", "items": { "type": "string" } },
+    "totalQuestions": { "type": "integer", "minimum": 0 },
+    "totalMarks": { "type": "number", "minimum": 0 },
+    "subjectCounts": {
+      "type": "object",
+      "required": ["Engineering Mathematics", "Discrete Mathematics", "General Aptitude"]
+    },
+    "typeCounts": {
+      "type": "object",
+      "required": ["MCQ", "MSQ", "NAT"]
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "sourceId",
+          "year",
+          "exam",
+          "subject",
+          "topic",
+          "questionType",
+          "question",
+          "options",
+          "correctAnswer",
+          "marks",
+          "negativeMarking",
+          "explanation",
+          "sourceReference"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "sourceId": { "type": "integer" },
+          "year": { "type": "integer", "minimum": 2000, "maximum": 2026 },
+          "set": { "type": ["string", "null"] },
+          "exam": { "type": "string" },
+          "subject": {
+            "type": "string",
+            "enum": ["Engineering Mathematics", "Discrete Mathematics", "General Aptitude"]
+          },
+          "topic": { "type": "string" },
+          "questionType": { "type": "string", "enum": ["MCQ", "MSQ", "NAT"] },
+          "question": { "type": "string" },
+          "options": { "type": "array", "items": { "type": "string" } },
+          "correctAnswer": {
+            "oneOf": [
+              { "type": "integer", "minimum": 0 },
+              { "type": "array", "items": { "type": "integer", "minimum": 0 } },
+              {
+                "type": "object",
+                "required": ["min", "max"],
+                "properties": {
+                  "min": { "type": "number" },
+                  "max": { "type": "number" }
+                }
+              }
+            ]
+          },
+          "marks": { "type": "number", "minimum": 0 },
+          "negativeMarking": { "type": "number", "minimum": 0 },
+          "explanation": { "type": "string" },
+          "sourceReference": {
+            "type": "object",
+            "required": ["provider", "url"],
+            "properties": {
+              "provider": { "type": "string" },
+              "url": { "type": "string" },
+              "subjectUrl": { "type": ["string", "null"] },
+              "detailUrl": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1098 @@
+{
+  "year": 2016,
+  "status": "available",
+  "note": null,
+  "sets": [
+    "SET-1",
+    "SET-2"
+  ],
+  "totalQuestions": 41,
+  "totalMarks": 59,
+  "subjectCounts": {
+    "Engineering Mathematics": 8,
+    "Discrete Mathematics": 13,
+    "General Aptitude": 20
+  },
+  "typeCounts": {
+    "MCQ": 25,
+    "MSQ": 0,
+    "NAT": 16
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2016-set-1-1116156",
+      "sourceId": 1116156,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Out of the following four sentences, select the most suitable sentence with respect to grammar and usage.",
+      "options": [
+        "I will not leave the place until the minister does not meet me.",
+        "I will not leave the place until the minister doesn't meet me.",
+        "I will not leave the place until the minister meet me.",
+        "I will not leave the place until the minister meets me."
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"Until\" already carries the negative idea, so no \"not\" after it, and the singular subject \"minister\" needs \"meets\".<br><br>\n<b>Answer: I will not leave the place until the minister meets me.</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39608/gate-cse-2016-set-1-question-ga01#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116157",
+      "sourceId": 1116157,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "rewording of something written or spoken is a __________.",
+      "options": [
+        "paraphrase",
+        "paradox",
+        "paradigm",
+        "paraffin"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "A <b>paraphrase</b> restates something in different words. (Paradox = self-contradiction, paradigm = model, paraffin = a wax.)<br><br>\n<b>Answer: paraphrase</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39607/gate-cse-2016-set-1-question-ga02#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116158",
+      "sourceId": 1116158,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Archimedes said, \"Give me a lever long enough and a fulcrum on which to place it, and I will move the world.\"\n<br><br>\nThe sentence above is an example of a ____________ statement.",
+      "options": [
+        "figurative",
+        "collateral",
+        "literal",
+        "figurine"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Archimedes did not literally plan to move the world; he used the image to show the power of a lever. That is a <b>figurative</b> statement.<br><br>\n<b>Answer: figurative</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39606/gate-cse-2016-set-1-question-ga03#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116159",
+      "sourceId": 1116159,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "If 'relftaga' means carefree, 'otaga' means careful and 'fertaga' means careless, which of the following could mean 'aftercare'?",
+      "options": [
+        "zentaga",
+        "tagafer",
+        "tagazen",
+        "relffer"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "From the words: taga = care, and the modifier comes <b>before</b> taga: relf-taga = free + care (carefree), o-taga = ful + care, fer-taga = less + care.<br><br>\nIn \"aftercare\", after comes before care in English, so in this code it comes after taga: taga + (after). Only \"tagazen\" has that form.<br><br>\n<b>Answer: tagazen</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39609/gate-cse-2016-set-1-question-ga04#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116160",
+      "sourceId": 1116160,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A cube is built using 64 cubic blocks of side one unit. After it is built, one cubic block is removed from every corner of the cube. The resulting surface area of the body (in square units) after the removal is ________.",
+      "options": [
+        "56",
+        "64",
+        "72",
+        "96"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "The 4 [latex]\\times[/latex] 4 [latex]\\times[/latex] 4 cube has surface area 6 [latex]\\times[/latex] 16 = 96.<br><br>\nRemoving a corner block removes 3 outer unit faces but exposes 3 new unit faces inside the notch. So the area does not change.<br><br>\n<b>Answer: 96</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39610/gate-cse-2016-set-1-question-ga05#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116161",
+      "sourceId": 1116161,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A shaving set company sells 4 different types of razors- Elegance, Smooth, Soft and Executive.<br>\n\nElegance sells at Rs. 48, Smooth at Rs. 63, Soft at Rs. 78 and Executive at Rs. 173 per piece. The table below shows the numbers of each razor sold in each quarter of a year.  <br><br>   [latex]\\begin{array}{|c|r|r|r|r|} \\hline \\textbf{Quarter/Product} & \\textbf{Elegance} &\\textbf{Smooth} &\\textbf{Soft} & \\textbf{Executive}\\\\\\hline \\text{Q1} & \\text{27300} &\\text{20009} &\\text{17602} &\\text{9999}\\\\\\hline \\text{Q2} & \\text{25222} &\\text{19392} & \\text{18445}& \\text{8942}\\\\\\hline \\text{Q3} & \\text{28976} &\\text{22429} & \\text{19544} & \\text{10234}\\\\\\hline \\text{Q4} &\\text{21012} & \\text{18229} & \\text{16595} & \\text{10109}\\\\\\hline \\end{array}[/latex]\n<br> <br>Which product contributes the greatest fraction to the revenue of the company in that year?",
+      "options": [
+        "Elegance",
+        "Executive",
+        "Smooth",
+        "Soft"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Yearly revenue = price [latex]\\times[/latex] total units:<br>\n- Elegance: 48 [latex]\\times[/latex] 102510 [latex]\\approx[/latex] 49.2 lakh<br>\n- Smooth: 63 [latex]\\times[/latex] 80059 [latex]\\approx[/latex] 50.4 lakh<br>\n- Soft: 78 [latex]\\times[/latex] 72186 [latex]\\approx[/latex] 56.3 lakh<br>\n- Executive: 173 [latex]\\times[/latex] 39284 [latex]\\approx[/latex] <b>68.0 lakh</b><br><br>\n<b>Answer: Executive</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39616/gate-cse-2016-set-1-question-ga06#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116162",
+      "sourceId": 1116162,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Indian currency notes show the denomination indicated in at least seventeen languages. If this is not an indication of the nation's diversity, nothing else is.\n<br><br>\nWhich of the following can be logically inferred from the above sentences?",
+      "options": [
+        "India is a country of exactly seventeen languages.",
+        "Linguistic pluralism is the only indicator of a nation's diversity.",
+        "Indian currency notes have sufficient space for all the Indian languages.",
+        "Linguistic pluralism is strong evidence of India's diversity."
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The sentence says the many languages on the notes are a clear sign of diversity, so linguistic plurality is <b>strong evidence</b> of India's diversity. It does not say exactly 17 languages, or that language is the only indicator.<br><br>\n<b>Answer: Linguistic pluralism is strong evidence of India's diversity.</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39613/gate-cse-2016-set-1-question-ga07#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116163",
+      "sourceId": 1116163,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Consider the following statements relating to the level of poker play of four players P, Q, R and S.<br><br>\n\nI.    P always beats Q<br>\nII.   R always beats S<br>\nIII.  S loses to P only sometimes.<br>\nIV.  R always loses to Q<br><br>\nWhich of the following can be logically inferred from the above statements?<br><br>(i).  P is likely to beat all the three other players\n<br>(ii).  S is the absolute worst player in the set",
+      "options": [
+        "(i) only",
+        "(ii) only",
+        "(i) and (ii) only",
+        "neither (i) nor (ii)"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Checking each statement:<br>- (i): P beats Q always and S only sometimes; nothing is said about P vs R [latex]\\rightarrow[/latex] cannot conclude P beats all three.<br>\n- (ii): S loses to R, but S sometimes beats P, so S is not clearly the worst; there is also no information on S vs Q.<br><br>\n<b>Answer: neither (i) nor (ii)</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39617/gate-cse-2016-set-1-question-ga08#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116164",
+      "sourceId": 1116164,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "If [latex]f(x) = 2x^{7}+3x-5[/latex], which of the following is a factor of [latex]f(x)[/latex]?",
+      "options": [
+        "[latex]x^3+8[/latex]",
+        "[latex]x-1[/latex]",
+        "[latex]2x-5[/latex]",
+        "[latex]x+1[/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Factor theorem: [latex]f(1)=2+3-5=0[/latex], so [latex](x-1)[/latex] is a factor.<br>\n(f([latex]-[/latex]1) = [latex]-[/latex]2 [latex]-[/latex] 3 [latex]-[/latex] 5 [latex]\\ne[/latex] 0, so x + 1 is not.)<br><br>\n<b>Answer: x-1</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39611/gate-cse-2016-set-1-question-ga09#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116165",
+      "sourceId": 1116165,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "In a process, the number of cycles to failure decreases exponentially with an increase in load. At a load of 80 units, it takes 100 cycles for failure. When the load is halved, it takes 10000 cycles for failure.The load for which the failure will happen in 5000 cycles is _________",
+      "options": [
+        "40",
+        "46.02",
+        "60.01",
+        "92.02"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Let cycles [latex]N=Ae^{-kL}[/latex]. Halving the load from 80 to 40 multiplies N by 100, so [latex]e^{40k}=100[/latex].<br><br>\nFrom L = 40 (10000 cycles) to 5000 cycles: [latex]e^{k(L-40)}=2\\Rightarrow L-40=\\frac{40\\ln2}{\\ln100}=40\\times\\frac{0.301}{2}=6.02[/latex]<br><br>\nL = 46.02<br><br>\n<b>Answer: 46.02</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39612/gate-cse-2016-set-1-question-ga10#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116103",
+      "sourceId": 1116103,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "NAT",
+      "question": "[latex]\\lim_{x\\rightarrow 4}\\frac{sin(x-4)}{x-4}[/latex]=_________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 1,
+        "max": 1
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Put [latex]t=x-4\\rightarrow0[/latex]: [latex]\\lim_{t\\to0}\\frac{\\sin t}{t}=1[/latex].<br><br>\n<b>Answer: 1</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/39630/gate2016-1-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116105",
+      "sourceId": 1116105,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "NAT",
+      "question": "Two eigen values of a 3x3 real matrix P are (2+[latex]\\sqrt{-1}[/latex]) and 3.The determinantof P is __________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 15,
+        "max": 15
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "A real matrix has complex eigenvalues in conjugate pairs, so [latex]2-i[/latex] is the third eigenvalue.<br><br>\n[latex]\\det P=(2+i)(2-i)\\times3=(4+1)\\times3=15[/latex]<br><br>\n<b>Answer: 15</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/39634/gate2016-1-5#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116126",
+      "sourceId": 1116126,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "NAT",
+      "question": "The coefficient of [latex]x^{12}[/latex] in [latex](x^{3}+x^{4}+x^{5}+x^{6}+. . . )^{3}[/latex] is ______.",
+      "options": [],
+      "correctAnswer": {
+        "min": 10,
+        "max": 10
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "[latex](x^3+x^4+\\cdots)^3=x^9(1+x+x^2+\\cdots)^3=x^9(1-x)^{-3}[/latex]<br><br>\nWe need the coefficient of [latex]x^3[/latex] in [latex](1-x)^{-3}[/latex]: [latex]\\binom{3+2}{2}=10[/latex].<br><br>\n<b>Answer: 10</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/39693/gate2016-1-26#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116101",
+      "sourceId": 1116101,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "NAT",
+      "question": "Let p,q, r, s represent the following propositions.<br><br>\np:  x[latex]\\in[/latex]{8,9,10,11,12} <br>\nq:  x is a composite number <br>\nr:  x is a perfect square <br>\ns:  x is a prime number <br><br>\nThe integer x[latex]\\geq[/latex]2 which satisfies [latex]\\neg((p\\Rightarrow q)\\wedge (\\neg r \\vee \\neg s))[/latex] is ________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 11,
+        "max": 11
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "[latex]\\neg((p\\Rightarrow q)\\wedge(\\neg r\\vee\\neg s))\\equiv(p\\wedge\\neg q)\\vee(r\\wedge s)[/latex]<br><br>\n- [latex]r\\wedge s[/latex] (perfect square and prime) is impossible.<br>\n- So we need [latex]p\\wedge\\neg q[/latex]: x in {8, 9, 10, 11, 12} and <b>not composite</b>. Only 11 qualifies.<br><br>\n<b>Answer: 11</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/39663/gate2016-1-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116102",
+      "sourceId": 1116102,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Recurrence",
+      "questionType": "MCQ",
+      "question": "Let [latex]a_{n}[/latex] be the number of n-bit strings that do NOT contain two consecutive 1s. Which one of the following is the recurrence relation for [latex]a_{n}[/latex]?",
+      "options": [
+        "[latex]a_{n}=a_{n-1}+2a_{n-2}[/latex]",
+        "[latex]a_{n}=a_{n-1}+a_{n-2}[/latex]",
+        "[latex]a_{n}=2a_{n-1}+a_{n-2}[/latex]",
+        "[latex]a_{n}=2a_{n-1}+2a_{n-2}[/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Look at the first bit of a valid n-bit string:<br>\n- starts with 0: the rest is any valid (n [latex]-[/latex] 1)-bit string [latex]\\rightarrow[/latex] [latex]a_{n-1}[/latex]<br>\n- starts with 1: the next bit must be 0, then any valid (n [latex]-[/latex] 2)-bit string [latex]\\rightarrow[/latex] [latex]a_{n-2}[/latex]<br><br>\n[latex]a_n=a_{n-1}+a_{n-2}[/latex]<br><br>\n<b>Answer: [latex]a_n=a_{n-1}+a_{n-2}[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/39636/gate2016-1-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116104",
+      "sourceId": 1116104,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "A probability density function on the interval [a,1] is given by 1/[latex]x^{2}[/latex]\n and outside this interval the value of the function is zero.The value of a is __________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.5,
+        "max": 0.5
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Total probability must be 1:<br>\n[latex]\\int_a^1\\frac{1}{x^2}dx=\\left[-\\frac1x\\right]_a^1=\\frac1a-1=1\\Rightarrow a=\\frac12[/latex]<br><br>\n<b>Answer: 0.5</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/39661/gate2016-1-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116111",
+      "sourceId": 1116111,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "NAT",
+      "question": "Consider the following directed graph: <br><img src=\"/pyq/images/GATE_CS_20161_q11.jpg\"/> <br>\nThe number of different topological orderings of the vertices of the graph is",
+      "options": [],
+      "correctAnswer": {
+        "min": 6,
+        "max": 6
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "a must come first and f last. In between, b must come before c, and d before e, but the two chains are independent.<br><br>\nNumber of ways to interleave b c with d e = [latex]\\binom42=6[/latex].<br><br>\n<b>Answer: 6</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/39669/gate2016-1-11#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116127",
+      "sourceId": 1116127,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Recurrence",
+      "questionType": "NAT",
+      "question": "Consider the recurrence relation [latex]a_{1}[/latex]=8, [latex]a_{n}=6n^{2}+2n+a_{n-1}[/latex]. Let [latex]a_{99}= K  \\times  10^{4}[/latex]. The value of K is .",
+      "options": [],
+      "correctAnswer": {
+        "min": 197.9,
+        "max": 198.1
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Since [latex]a_1=8=6+2[/latex], [latex]a_n=\\sum_{k=1}^{n}(6k^2+2k)=n(n+1)(2n+1)+n(n+1)=2n(n+1)^2[/latex].<br><br>\n[latex]a_{99}=2\\times99\\times100^2=1980000=198\\times10^4[/latex]<br><br>\n<b>Answer: 198</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/39714/gate2016-1-27#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116128",
+      "sourceId": 1116128,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "NAT",
+      "question": "A function [latex]f:\\mathbb{N}^{+}\\rightarrow \\mathbb{N}^{+}[/latex], defined on the set of positive integers [latex]\\mathbb{N}^{+}[/latex], satisfies the following properties:<br>\nf(n)=f(n/2)   if n  is even <br>\nf(n)=f(n+5)   if n is odd <br>\nLet R={[latex]i|\\exists j:f(j)=i[/latex]} be the set of distinct values that f takes. The maximum possible size of R is ____.",
+      "options": [],
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Both rules keep a number inside its class:<br>\n- If n is a multiple of 5, n/2 (when even) and n + 5 are still multiples of 5.<br>\n- If n is not a multiple of 5, neither are n/2 and n + 5.<br><br>\nWithin each class all values are linked (e.g. 1 [latex]\\rightarrow[/latex] 6 [latex]\\rightarrow[/latex] 3 [latex]\\rightarrow[/latex] 8 [latex]\\rightarrow[/latex] 4 [latex]\\rightarrow[/latex] 2 [latex]\\rightarrow[/latex] 1, and 5 [latex]\\rightarrow[/latex] 10 [latex]\\rightarrow[/latex] 5), so f can take at most one value per class: at most 2 values.<br><br>\n<b>Answer: 2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/39717/gate2016-1-28#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-1-1116129",
+      "sourceId": 1116129,
+      "year": 2016,
+      "set": "SET-1",
+      "exam": "GATE CSE 2016 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "Consider the following experiment. <br>\nStep 1. Flip a fair coin twice. <br>\nStep 2. If the outcomes are(TAILS, HEADS) then output Y and stop. <br>\nStep 3. If the outcomes are either(HEADS, HEADS) or(HEADS, TAILS), then output N and stop. <br>\nStep 4. If the out comes are(TAILS, TAILS), then go to Step1. <br>\nThe probability that the output of the experiment is Y is (up to two decimal places)_____.",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.33,
+        "max": 0.34
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "In each round of two flips: Y with probability 1/4 (TH), N with 1/2 (HH or HT), repeat with 1/4 (TT).<br><br>\n[latex]P(Y)=\\frac{1/4}{1/4+1/2}=\\frac13\\approx0.33[/latex]<br><br>\n<b>Answer: 0.33</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/39709/gate2016-1-29#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116256",
+      "sourceId": 1116256,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "The man who is now Municipal Commissioner worked as _____________",
+      "options": [
+        "the security guard at a university",
+        "a security guard at the university",
+        "a security guard at university",
+        "the security guard at the university"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "He was <b>a</b> security guard (one of several, not a specific one) at <b>the</b> university (the particular university in the context).<br><br>\n<b>Answer: a security guard at the university</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39529/gate-cse-2016-set-2-question-ga-01#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116257",
+      "sourceId": 1116257,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Nobody knows how the Indian cricket team is going <u>to cope</u> with the difficult and seamer-friendly wickets in Australia.\r\n<br><br>\r\nChoose the option which is closest in meaning to the underlined phrase in the above sentence.",
+      "options": [
+        "Put up with.",
+        "Put in with.",
+        "Put down to.",
+        "Put up against."
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "To <b>cope with</b> something means to manage or tolerate it, i.e. to <b>put up with</b> it.<br><br>\n<b>Answer: Put up with</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39531/gate-cse-2016-set-2-question-ga-02#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116258",
+      "sourceId": 1116258,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Find the odd one in the following group of words.\n<br><br>\nmock, deride, praise, jeer",
+      "options": [
+        "Mock",
+        "Deride",
+        "Praise",
+        "Jeer"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Mock, deride and jeer all mean to make fun of someone. <b>Praise</b> is the opposite.<br><br>\n<b>Answer: Praise</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39530/gate-cse-2016-set-2-question-ga-03#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116259",
+      "sourceId": 1116259,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Pick the odd one from the following options.",
+      "options": [
+        "CADBE",
+        "JHKIL",
+        "XVYWZ",
+        "ONPMQ"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Letter positions:<br>\n- CADBE = 3, 1, 4, 2, 5 (steps [latex]-[/latex]2, +3, [latex]-[/latex]2, +3)<br>\n- JHKIL = 10, 8, 11, 9, 12 (same steps)<br>\n- XVYWZ = 24, 22, 25, 23, 26 (same steps)<br>\n- ONPMQ = 15, 14, 16, 13, 17 (different steps)<br><br>\n<b>Answer: ONPMQ</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39528/gate-cse-2016-set-2-question-ga-04#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116260",
+      "sourceId": 1116260,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "In a quadratic function, the value of the product of the roots [latex](\\alpha ,\\beta )[/latex] is 4. Find the value of <br><br>[latex]\\frac{\\alpha^{n}+\\beta^{n}}{\\alpha^{-n}+\\beta^{-n}}[/latex]",
+      "options": [
+        "[latex]n^4[/latex]",
+        "[latex]4^n[/latex]",
+        "[latex]2^{2n-1}[/latex]",
+        "[latex]4^{n-1}[/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]\\alpha^{-n}+\\beta^{-n}=\\frac{\\alpha^n+\\beta^n}{(\\alpha\\beta)^n}[/latex], so the ratio is [latex](\\alpha\\beta)^n=4^n[/latex].<br><br>\n<b>Answer: [latex]4^n[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39532/gate-cse-2016-set-2-question-ga-05#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116261",
+      "sourceId": 1116261,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Among 150 faculty members in an institute, 55 are connected with each other through Facebook and 85 are connected through Whatsapp. 30 faculty members do not have Facebook or Whatsapp accounts. The numbers of faculty members connected only through Facebook accounts is _______.",
+      "options": [
+        "35",
+        "45",
+        "64",
+        "90"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Members with at least one account = 150 [latex]-[/latex] 30 = 120.<br>\nBoth = 55 + 85 [latex]-[/latex] 120 = 20.<br>\nOnly Facebook = 55 [latex]-[/latex] 20 = 35.<br><br>\n<b>Answer: 35</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39536/gate-cse-2016-set-2-question-ga-06#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116262",
+      "sourceId": 1116262,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Computers were invented for performing only high-end useful computations. However, it is no understatement that they have taken over our world today. The internet, for example, is ubiquitous. Many believe that the internet itself is an unintended consequence of the original invention. With the advent of mobile computing on our phones, a whole new dimension is now enabled. One is left wondering if all these developments are good or, more importantly, required.<br><br>\n\nWhich of the statement(s) below is/are logically valid and can be inferred from the above paragraph?<br>\n\n(i) The author believes that computers are not good for us.\n<br>\n(ii) Mobile computers and the internet are both intended inventions.",
+      "options": [
+        "(i) only",
+        "(ii) only",
+        "Both (i) and (ii)",
+        "Neither (i) nor (ii)"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Checking each statement:<br>- (i): the author only wonders whether these developments are good or needed; he does not say computers are bad False<br>\n- (ii): the passage calls the internet an <b>unintended</b> consequence False<br><br>\n<b>Answer: Neither (i) nor (ii)</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39533/gate-cse-2016-set-2-question-ga-07#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116263",
+      "sourceId": 1116263,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "All hill-stations have a lake. Ooty has two lakes.<br>\n<br>\nWhich of the statement(s) below is/are logically valid and can be inferred from the above sentences?\n<br><br>\n(i).   Ooty is not a hill-station.\n<br>(ii).  No hill-station can have more than one lake.",
+      "options": [
+        "(i) only.",
+        "(ii) only.",
+        "Both (i) and (ii)",
+        "Neither (i) nor (ii)"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "\"All hill-stations have a lake\" means at least one lake; having two lakes does not contradict it. So Ooty can still be a hill-station, and hill-stations can have more than one lake.<br><br>\n<b>Answer: Neither (i) nor (ii)</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39534/gate-cse-2016-set-2-question-ga-08#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116264",
+      "sourceId": 1116264,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "In a 2x4 rectangle grid shown below, each cell is rectangle. How many rectangles can be observed in the grid?<br><br>[latex]\\begin{array}{|c|c|c|c|c|}\\hline{\\;\\;\\;}&{\\;\\;\\;}&{\\;\\;\\;}&{\\;\\;\\;}\\\\\\hline{}&{}&{}&\\\\\\hline\\end{array}[/latex]",
+      "options": [
+        "21",
+        "27",
+        "30",
+        "36"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "A rectangle is fixed by choosing 2 of the 3 horizontal lines and 2 of the 5 vertical lines:<br>\n[latex]\\binom32\\times\\binom52=3\\times10=30[/latex]<br><br>\n<b>Answer: 30</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39537/gate-cse-2016-set-2-question-ga-09#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116265",
+      "sourceId": 1116265,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "<br><img src=\"/pyq/images/GATE_CS_20162_q65.jpg\" /><br>",
+      "options": [
+        "[latex]f(x) = 1 - |x - 1|[/latex]",
+        "[latex]f(x) = 1 + |x - 1|[/latex]",
+        "[latex]f(x) = 2 - |x - 1|[/latex]",
+        "[latex]f(x) = 2+ |x - 1|[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The graph is a \"tent\": maximum value 2 at x = 1, slope +1 on the left and [latex]-[/latex]1 on the right (f([latex]-[/latex]3) = [latex]-[/latex]2, f(3) = 0).<br><br>\nThat is [latex]f(x)=2-|x-1|[/latex] (check: f([latex]-[/latex]3) = 2 [latex]-[/latex] 4 = [latex]-[/latex]2, f(3) = 2 [latex]-[/latex] 2 = 0).<br><br>\n<b>Answer: [latex]f(x)=2-|x-1|[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/39535/gate-cse-2016-set-2-question-ga-10#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116202",
+      "sourceId": 1116202,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "NAT",
+      "question": "Let f(x) be a polynomial and g(x) = f'(x) be its derivative. If the degree of (f(x)+ f(-x)) is 10, then the degree of (g(x)-g(-x)) is ________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 9,
+        "max": 9
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "[latex]f(x)+f(-x)[/latex] keeps only the <b>even</b> powers of f (times 2). Its degree is 10, so f has an [latex]x^{10}[/latex] term (and no higher even power).<br><br>\n[latex]g(x)-g(-x)[/latex] keeps only the <b>odd</b> powers of g = f'. Even powers of f become odd powers of g: [latex]x^{10}\\rightarrow10x^9[/latex] is the highest.<br><br>\nDegree = 9<br><br>\n<b>Answer: 9</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/39571/gate2016-2-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116204",
+      "sourceId": 1116204,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Consider the systems,each consisting of m linear equations in n variables.<br>\nI. If m [latex]\\lt[/latex] n, then all such systems have a solution <br>\nII. If m [latex]\\gt[/latex] n, then none of these systems has a solution <br>\nIII. If m = n, then there exists a system which has a solution <br>\n Which one of the following is CORRECT?",
+      "options": [
+        "I, II and III are true",
+        "Only II and III are true",
+        "Only III is true",
+        "None of them is true"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Checking each statement:<br>- I: m [latex]\\lt[/latex] n does not guarantee a solution: x + y = 1 and x + y = 2 are inconsistent [latex]\\text{---}[/latex] FALSE.<br>\n- II: m [latex]\\gt[/latex] n systems can have solutions (e.g. the same equation repeated) [latex]\\text{---}[/latex] FALSE.<br>\n- III: with m = n, the homogeneous system Ax = 0 always has x = 0 as a solution [latex]\\text{---}[/latex] TRUE.<br><br>\n<b>Answer: Only III is true</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/39554/gate2016-2-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116206",
+      "sourceId": 1116206,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "NAT",
+      "question": "Suppose that the eigen values of matrix A are 1, 2, 4. The determinant of [latex](A^{-1})^{T}[/latex] is _________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.124,
+        "max": 0.126
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "[latex]\\det A=1\\times2\\times4=8[/latex]. Transpose does not change the determinant, and [latex]\\det(A^{-1})=\\frac{1}{\\det A}[/latex].<br><br>\n[latex]\\det(A^{-1})^T=\\frac18=0.125[/latex]<br><br>\n<b>Answer: 0.125</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/39549/gate2016-2-6#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116227",
+      "sourceId": 1116227,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "Which one of the following well-formed formulae in predicate calculus is NOT valid?",
+      "options": [
+        "[latex](\\forall x p(x)\\Rightarrow \\forall xq(x))\\Rightarrow (\\exists x\\neg p(x) \\vee \\forall xq(x))[/latex]",
+        "[latex](\\exists xp(x)\\vee \\exists xq(x))\\Rightarrow \\exists x(p(x)\\vee  q(x))[/latex]",
+        "[latex]\\exists x (p(x)\\wedge q(x)) \\Rightarrow (\\exists xp(x)\\wedge \\exists xq(x))[/latex]",
+        "[latex]\\forall x (p(x)\\vee q(x))\\Rightarrow (\\forall x p(x) \\vee \\forall x q(x)) [/latex]\n"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Option 4 is not valid: take a domain {1, 2} with p(1), q(2) true and p(2), q(1) false. Then every x satisfies p(x) [latex]\\vee[/latex] q(x), but neither \"all p\" nor \"all q\" holds.<br><br>\nOptions 1-3 are standard valid implications.<br><br>\n<b>Answer: Option 4</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/39618/gate2016-2-27#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116229",
+      "sourceId": 1116229,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "General",
+      "questionType": "NAT",
+      "question": "The value of the expression [latex]13^{99}[/latex](mod 17), in the range 0 to 16, is _________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "[latex]13\\equiv-4\\pmod{17}[/latex], so [latex]13^2\\equiv16\\equiv-1[/latex] and [latex]13^4\\equiv1[/latex].<br><br>\n[latex]99=4\\times24+3\\Rightarrow13^{99}\\equiv13^3=13^2\\cdot13\\equiv-13\\equiv4\\pmod{17}[/latex]<br><br>\n<b>Answer: 4</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/39588/gate2016-2-29#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116201",
+      "sourceId": 1116201,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "NAT",
+      "question": "Consider the following expressions:<br>\n(i) false <br>\n(ii) Q <br>\n(iii) true <br>\n(iv) [latex]P\\vee Q[/latex] <br>\n(v) [latex]\\neg Q \\vee P[/latex] <br>\nThe number of expressions given above that are logically implied by [latex]P \\wedge (P \\Rightarrow Q)[/latex] is ________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "[latex]P\\wedge(P\\Rightarrow Q)[/latex] means P is true and Q is true. Check each expression with P = Q = true:<br>\n- false False<br>\n- Q True, true True, [latex]P\\vee Q[/latex] True, [latex]\\neg Q\\vee P[/latex] True<br><br>\n4 expressions are implied.<br><br>\n<b>Answer: 4</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/39568/gate2016-2-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116203",
+      "sourceId": 1116203,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "NAT",
+      "question": "The minimum number of colours that is sufficient to vertex-colour any planar graph is _________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "By the <b>four colour theorem</b>, every planar graph can be properly coloured with 4 colours, and some (e.g. [latex]K_4[/latex]) need all 4.<br><br>\n<b>Answer: 4</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/39553/gate2016-2-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116205",
+      "sourceId": 1116205,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "Suppose that a shop has an equal number of LED bulbs of two different types. The probability of an LED bulb lasting more than 100 hours given that it is of Type 1 is 0.7, and given that it is of Type 2 is 0.4. The probability that an LED bulb chosen uniformly at random lasts more than 100 hours is _________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.55,
+        "max": 0.55
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Both types are equally likely (0.5 each). Total probability:<br>\n[latex]P=0.5\\times0.7+0.5\\times0.4=0.35+0.2=0.55[/latex]<br><br>\n<b>Answer: 0.55</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/39541/gate2016-2-5#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116211",
+      "sourceId": 1116211,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "NAT",
+      "question": "Breadth First Search(BFS) is started on a binary tree beginning from the root vertex. There is a vertex t at a distance four from the root. If t is the n-th vertex in this BFS traversal, then the maximum possible value of n is______ .",
+      "options": [],
+      "correctAnswer": {
+        "min": 31,
+        "max": 31
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "BFS visits level by level. To make t as late as possible, levels 0-3 are full (1 + 2 + 4 + 8 = 15 nodes) and t is the <b>last</b> of the 16 nodes at level 4.<br><br>\nn = 15 + 16 = 31<br><br>\n<b>Answer: 31</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/39563/gate2016-2-11#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116226",
+      "sourceId": 1116226,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Relation",
+      "questionType": "MCQ",
+      "question": "A binary relation R on [latex]\\mathbb{N}\\times \\mathbb{N}[/latex]  is defined as follows: (a,b)R(c,d) if   [latex]a \\leq c[/latex]\nor [latex]b \\leq d[/latex]. Consider the following propositions:<br>\nP: R is reflexive <br>\nQ: R is transitive <br>\nWhich one of the following statements is TRUE?",
+      "options": [
+        "Both P and Q are true",
+        "P is true and Q is false.",
+        "P is false and Q is true",
+        "Both P and Q are false"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Checking each statement:<br>- Reflexive: (a, b) R (a, b) since [latex]a\\le a[/latex] True<br>\n- Transitive fails: (3, 2) R (1, 3) because 2 [latex]\\le[/latex] 3, and (1, 3) R (2, 1) because 1 [latex]\\le[/latex] 2, but (3, 2) R (2, 1) needs 3 [latex]\\le[/latex] 2 or 2 [latex]\\le[/latex] 1 [latex]\\text{---}[/latex] both false.<br><br>\n<b>Answer: P is true and Q is false</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/39603/gate2016-2-26#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2016-set-2-1116228",
+      "sourceId": 1116228,
+      "year": 2016,
+      "set": "SET-2",
+      "exam": "GATE CSE 2016 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "MCQ",
+      "question": "Consider a set U of 23 different compounds in a Chemistry lab. There is a subset S of U of 9 compounds, each of which reacts with exactly 3 compounds of  U. Consider the following statements: <br><br>\nI. Each compound in U \\ S reacts with an odd number of compounds. <br>\nII. At least one compound in U \\ S reacts with an odd number of compounds. <br>\nIII. Each compound in U n S reacts with an even number of compounds. <br><br>\nWhich one of the above statements is ALWAYS TRUE?",
+      "options": [
+        "Only I",
+        "Only II",
+        "Only III",
+        "None"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Model compounds as vertices and reactions as edges. The sum of all degrees is even (handshake lemma).<br><br>\nThe 9 compounds in S have degree 3 each: total 27 (odd). So the degrees of U \\ S must add to an odd number, which needs <b>at least one</b> odd degree there. Nothing forces <i>every</i> one to be odd.<br><br>\n<b>Answer: Only II</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/39595/gate2016-2-28#a_list"
+      }
+    }
+  ]
+}

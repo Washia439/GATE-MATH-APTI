@@ -1,0 +1,1137 @@
+{
+  "year": 2017,
+  "status": "available",
+  "note": null,
+  "sets": [
+    "SET-1",
+    "SET-2"
+  ],
+  "totalQuestions": 42,
+  "totalMarks": 62,
+  "subjectCounts": {
+    "Engineering Mathematics": 9,
+    "Discrete Mathematics": 13,
+    "General Aptitude": 20
+  },
+  "typeCounts": {
+    "MCQ": 32,
+    "MSQ": 0,
+    "NAT": 10
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2017-set-1-1117156",
+      "sourceId": 1117156,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "After Rajendra Chola returned from his voyage to Indonesia, he ________ to visit the temple in Thanjavur.",
+      "options": [
+        "was wishing",
+        "is wishing",
+        "wished",
+        "had wished"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "The sentence describes completed actions in the past (\"returned\"), so the matching simple past is \"<b>wished</b>\".<br><br>\n<b>Answer: wished</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118403/gate-cse-2017-set-1-question-ga-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117157",
+      "sourceId": 1117157,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Research in the workplace reveals that people work for many reasons _______________ .",
+      "options": [
+        "money beside",
+        "beside money",
+        "money besides",
+        "besides money"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"<b>Besides</b>\" means \"in addition to\": people work for many reasons besides money. \"Beside\" means \"next to\".<br><br>\n<b>Answer: besides money</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118405/gate-cse-2017-set-1-question-ga-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117158",
+      "sourceId": 1117158,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Rahul, Murali, Srinivas and Arul are seated around a square table. Rahul is sitting to the left of Murali. Srinivas is sitting to the right of Arul. Which of the following pairs are seated opposite each other?",
+      "options": [
+        "Rahul and Murali",
+        "Srinivas and Arul",
+        "Srinvas and Murali",
+        "Srinivas and Rahul"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Seat everyone facing the centre. Put Murali at one side; Rahul on Murali's left takes the next seat. Of the two remaining seats, Srinivas must be on Arul's right, which works only with Srinivas directly opposite Murali (and Arul opposite Rahul).<br><br>\n<b>Answer: Srinivas and Murali</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118406/gate-cse-2017-set-1-question-ga-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117159",
+      "sourceId": 1117159,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Find the smallest number [latex]y[/latex] such that [latex]y  \\times 162[/latex] is a perfect cube.",
+      "options": [
+        "24",
+        "27",
+        "32",
+        "36"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]162=2\\times3^4[/latex]. For a cube every exponent must be a multiple of 3: we need [latex]2^2\\times3^2=36[/latex].<br>\n[latex]36\\times162=5832=18^3[/latex]<br><br>\n<b>Answer: 36</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118407/gate-cse-2017-set-1-question-ga-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117160",
+      "sourceId": 1117160,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The probability that a k-digit number does NOT contain the digits 0, 5, or 9 is",
+      "options": [
+        "[latex]0.3^k[/latex]",
+        "[latex]0.6^k[/latex]",
+        "[latex]0.7^k[/latex]",
+        "[latex]0.9^k[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Each digit avoids 3 of the 10 digits, so it has a 7/10 chance. For k independent digits: [latex]0.7^k[/latex].<br><br>\n<b>Answer: [latex]0.7^k[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118408/gate-cse-2017-set-1-question-ga-5#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117161",
+      "sourceId": 1117161,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "\"The hold of the nationalist imagination on our colonial past is such that anything inadequately or improperly nationalist is just not history.\"<br><br>\nWhich of the following statements best reflects the author's opinion?",
+      "options": [
+        "Nationalists are highly imaginative.",
+        "History is viewed through the filter of nationalism.",
+        "Our colonial past never happened.",
+        "Nationalism has to be both adequately and properly imagined."
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The author says anything not nationalist enough is not treated as history, i.e. history is judged through a nationalist filter.<br><br>\n<b>Answer: History is viewed through the filter of nationalism</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118409/gate-cse-2017-set-1-question-ga-6#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117162",
+      "sourceId": 1117162,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Six people are seated around a circular table. There are at least two men and two women. There are at least three right-handed persons. Every woman has a left-handed person to her immediate right. None of the women are right-handed. The number of women at the table is",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "Cannot be determined"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Women are not right-handed, so they are left-handed, and each woman has a left-handed person on her immediate right. With at least 3 right-handed people, at most 3 people are left-handed.<br><br>\nWith 2 women sitting together (W1, W2) and one left-handed man to W2's right, the other 3 men are right-handed True. With 3 or more women, the left-handed requirement forces at least 4 left-handed people, which is impossible.<br><br>\n<b>Answer: 2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118410/gate-cse-2017-set-1-question-ga-7#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117163",
+      "sourceId": 1117163,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The expression  [latex]\\frac{(x+y) - |x-y|}{2}[/latex]   is equal to :",
+      "options": [
+        "The maximum of x and y",
+        "The minimum of x and y",
+        "1",
+        "None of the above"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "If x [latex]\\ge[/latex] y: [latex]\\frac{x+y-(x-y)}{2}=y[/latex]. If x [latex]\\lt[/latex] y: [latex]\\frac{x+y-(y-x)}{2}=x[/latex]. Either way it gives the smaller value.<br><br>\n<b>Answer: The minimum of x and y</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118411/gate-cse-2017-set-1-question-ga-8#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117164",
+      "sourceId": 1117164,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Arun, Gulab, Neel and Shweta must choose one shirt each from a pile of four shirts coloured red, pink, blue and white respectively. Arun dislikes the colour red and Shweta dislikes the colour white. Gulab and Neel like all the colours. In how many different ways can they choose the shirts so that no one has a shirt with a colour he or she dislikes?",
+      "options": [
+        "21",
+        "18",
+        "16",
+        "14"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "All arrangements: 4! = 24. Arun gets red: 3! = 6. Shweta gets white: 6. Both: 2! = 2.<br><br>\nValid = 24 [latex]-[/latex] 6 [latex]-[/latex] 6 + 2 = 14<br><br>\n<b>Answer: 14</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118412/gate-cse-2017-set-1-question-ga-9#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117165",
+      "sourceId": 1117165,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A contour line joins locations having the same height above the mean sea level. The following is a contour plot of a geographical region. Contour lines are shown at 25 m intervals in this plot. If in a flood, the water level rises to 525 m, which of the villages P, Q, R, S, T get submerged? <br><img src=\"/pyq/images/GATE_CS_20171_q65.jpg\" /><br>",
+      "options": [
+        "P, Q",
+        "P, Q, T",
+        "R, S, T",
+        "Q, R, S"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "A village is flooded if its height is below 525 m. P and Q lie inside the 550 m contours (high ground), so they stay dry. R, S and T lie in lower areas (below the 525 m level), so they get submerged.<br><br>\n<b>Answer: R, S, T</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118413/gate-cse-2017-set-1-question-ga-10#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117103",
+      "sourceId": 1117103,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Let [latex]c_{1}....c_{n}[/latex]  be scalars, not all zero, such that [latex]\\sum_{i=1}^{n}c_{i}a_{i}=0[/latex]<br> where [latex]a_{i}[/latex] are column vectors in [latex]R^{n}[/latex]. Consider the set of linear equations Ax = b <br>\nwhere A=[latex]a_{1}....a_{n}[/latex] and b=[latex]\\sum_{i=1}^{n}a_{i}[/latex]. The set of equations has",
+      "options": [
+        "a unique solution at  [latex]x=J_{n}[/latex] where [latex]J_{n}[/latex] denotes a n-dimensional vector of all 1",
+        " no solution",
+        " infinitely many solutions",
+        "finitely many solutions"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]\\sum c_ia_i=0[/latex] with not all [latex]c_i[/latex] zero means the columns are dependent, so Ax = 0 has a non-zero solution c.<br><br>\n[latex]x=(1,\\ldots,1)[/latex] solves Ax = b, and so does [latex](1,\\ldots,1)+tc[/latex] for every t [latex]\\rightarrow[/latex] <b>infinitely many</b> solutions.<br><br>\n<b>Answer: infinitely many solutions</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/118282/gate2017-1-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117128",
+      "sourceId": 1117128,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "The value of [latex]\\lim_{x\\rightarrow 1}\\frac{x^{7}-2x^{5}+1}{x^{3}-3x^{2}+2}[/latex]",
+      "options": [
+        "is 0",
+        "is -1",
+        "is 1",
+        "does not exist"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "At x = 1: numerator 1 [latex]-[/latex] 2 + 1 = 0, denominator 1 [latex]-[/latex] 3 + 2 = 0. L'Hospital:<br>\n[latex]\\frac{7x^6-10x^4}{3x^2-6x}\\Big|_{x=1}=\\frac{-3}{-3}=1[/latex]<br><br>\n<b>Answer: is 1</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/118309/gate2017-1-28#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117130",
+      "sourceId": 1117130,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "Let u and v be two vectors in [latex]R^{2}[/latex] whose Euclidean norms satisfy ||u||=2|| v|| . What is the value of [latex]\\alpha[/latex] such that w=u+[latex]\\alpha[/latex]v bisects the angle between u and v ?",
+      "options": [
+        "2",
+        "[latex]1/2[/latex]",
+        "1",
+        "[latex]-1/2[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The bisector points along the sum of the <b>unit</b> vectors: [latex]\\frac{u}{\\|u\\|}+\\frac{v}{\\|v\\|}=\\frac{u}{2\\|v\\|}+\\frac{v}{\\|v\\|}=\\frac{1}{2\\|v\\|}(u+2v)[/latex].<br><br>\nSo w = u + 2v bisects the angle: [latex]\\alpha=2[/latex].<br><br>\n<b>Answer: 2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/118311/gate2017-1-30#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117131",
+      "sourceId": 1117131,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Let A be nxn real valued square symmetric matrix of rank 2 with [latex]\\sum_{i=1}^{n}\\sum_{j=1}^{n}A^{2}_{ij}=50[/latex]. Consider\nthe following statements. <br> <br>(I) One eigen value must be in [-5, 5]   <br>      (II) The eigen value with the largest magnitude must be strictly greater than 5. <br> <br>\nWhich of the above statements about eigen values of A is/are necessarily CORRECT?",
+      "options": [
+        "Both (I) and (II)",
+        "(I) only",
+        "(II) only",
+        "Neither (I) nor (II)"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "A is symmetric with rank 2, so it has two non-zero eigenvalues [latex]\\lambda_1,\\lambda_2[/latex] (the rest are 0), and [latex]\\sum A_{ij}^2=\\lambda_1^2+\\lambda_2^2=50[/latex].<br><br>\n- (I): [latex]\\lambda_1^2+\\lambda_2^2=50[/latex] forces one of them to have [latex]|\\lambda|\\le5[/latex] (and the zero eigenvalues are in [[latex]-[/latex]5, 5] anyway) True<br>\n- (II): [latex]\\lambda_1=\\lambda_2=5[/latex] gives 50, and the largest is not strictly greater than 5 False<br><br>\n<b>Answer: (I) only</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/118312/gate2017-1-31#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117101",
+      "sourceId": 1117101,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "The statement [latex](\\neg p)\\Rightarrow (\\neg q)[/latex] is logically equivalent to which of the statements below? <br>I. [latex] p\\Rightarrow q [/latex] <br>II. [latex]q \\Rightarrow p [/latex]<br>III. [latex](\\neg q)\\vee p[/latex] <br>IV. [latex](\\neg p)\\vee q[/latex]",
+      "options": [
+        "I only",
+        "I and IV only",
+        "II only",
+        "II and III only"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]\\neg p\\Rightarrow\\neg q[/latex] is the contrapositive of [latex]q\\Rightarrow p[/latex], so they are equivalent (II). Also [latex]a\\Rightarrow b\\equiv\\neg a\\vee b[/latex], so [latex]\\neg p\\Rightarrow\\neg q\\equiv p\\vee\\neg q[/latex] (III).<br><br>\nI ([latex]p\\Rightarrow q[/latex]) and IV ([latex]\\neg p\\vee q[/latex]) are the converse, which is different.<br><br>\n<b>Answer: II and III only</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/118698/gate2017-1-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117102",
+      "sourceId": 1117102,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Consider the first-order logic sentence [latex]F:\\forall x(\\exists yR(x,y))[/latex]. Assuming non-empty logical\ndomains, which of the sentences below are implied by F? <br>I. [latex]\\exists y(\\exists xR(x,y))[/latex]<br> II. [latex]\\exists y(\\forall xR(x,y)) [/latex]<br>III. [latex]\\forall y(\\exists xR(x,y))[/latex]<br> IV. [latex]\\neg \\exists x(\\forall y\\neg R(x,y))[/latex]",
+      "options": [
+        "IV only",
+        "I and IV only",
+        "II only",
+        "II and III only"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "F: every x has some y with R(x, y).<br>\n- I: [latex]\\exists y\\exists x R(x,y)[/latex] follows (the domain is non-empty) True<br>\n- IV: [latex]\\neg\\exists x\\forall y\\neg R(x,y)\\equiv\\forall x\\exists y R(x,y)[/latex], which is F itself True<br>\n- II (one y for all x) and III (every y is hit) do not follow.<br><br>\n<b>Answer: I and IV only</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/118701/gate2017-1-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117119",
+      "sourceId": 1117119,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "Let X be a Gaussian random variable mean 0 and variance [latex]\\sigma ^{2}[/latex]\n. Let Y=max(X, 0) where max\n(a,b) is the maximum of a and b. The median of Y is ____________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 0,
+        "max": 0
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "X is symmetric about 0, so P(X [latex]\\le[/latex] 0) = 0.5. Y = max(X, 0) equals 0 whenever X [latex]\\le[/latex] 0, so [latex]P(Y\\le0)=0.5[/latex] and [latex]P(Y\\ge0)=1[/latex]. The median of Y is 0.<br><br>\n<b>Answer: 0</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/118299/gate2017-1-19#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117120",
+      "sourceId": 1117120,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "NAT",
+      "question": "Let T be a tree with 10 vertices. The sum of the degrees of all the vertices in T is _________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 18,
+        "max": 18
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "A tree with 10 vertices has 9 edges. Sum of degrees = 2 [latex]\\times[/latex] edges = 18.<br><br>\n<b>Answer: 18</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/118300/gate2017-1-20#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117129",
+      "sourceId": 1117129,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Let p, q, and r be propositions and the expression (p[latex]\\rightarrow[/latex]q)[latex]\\rightarrow[/latex]r be a contradiction. Then, the\nexpression (r[latex]\\rightarrow[/latex]p)[latex]\\rightarrow[/latex]q is",
+      "options": [
+        "a tautology",
+        "a tautology",
+        "always TRUE when p is FALSE",
+        "always TRUE when q is TRUE"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "[latex](p\\rightarrow q)\\rightarrow r[/latex] is always false, so [latex]p\\rightarrow q[/latex] is always true and r is always false.<br><br>\nThen [latex]r\\rightarrow p[/latex] is true (r is false), so [latex](r\\rightarrow p)\\rightarrow q\\equiv q[/latex]. It is true exactly when q is true.<br><br>\n<b>Answer: always TRUE when q is TRUE</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/118310/gate2017-1-29#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-1-1117147",
+      "sourceId": 1117147,
+      "year": 2017,
+      "set": "SET-1",
+      "exam": "GATE CSE 2017 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Combination",
+      "questionType": "NAT",
+      "question": "The number of integers between 1 and 500 (both inclusive) that are divisible by 3 or 5 or 7 is\n______________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 271,
+        "max": 271
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Inclusion-exclusion for 1-500:<br>\n[latex]\\lfloor\\tfrac{500}{3}\\rfloor+\\lfloor\\tfrac{500}{5}\\rfloor+\\lfloor\\tfrac{500}{7}\\rfloor-\\lfloor\\tfrac{500}{15}\\rfloor-\\lfloor\\tfrac{500}{21}\\rfloor-\\lfloor\\tfrac{500}{35}\\rfloor+\\lfloor\\tfrac{500}{105}\\rfloor[/latex]<br>\n= 166 + 100 + 71 [latex]-[/latex] 33 [latex]-[/latex] 23 [latex]-[/latex] 14 + 4 = 271<br><br>\n<b>Answer: 271</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/118330/gate2017-1-47#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117256",
+      "sourceId": 1117256,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Choose the option with words that are not synonyms.",
+      "options": [
+        "aversion, dislike",
+        "luminous, radiant",
+        "plunder, loot",
+        "yielding, resistant"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Aversion/dislike, luminous/radiant and plunder/loot are synonyms. Yielding (giving way) and resistant are <b>opposites</b>.<br><br>\n<b>Answer: yielding, resistant</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118415/gate-cse-2017-set-2-question-ga-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117257",
+      "sourceId": 1117257,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Saturn is ___________ to be seen on a clear night with the naked eye.",
+      "options": [
+        "enough bright",
+        "bright enough",
+        "as enough bright",
+        "bright as enough"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"Enough\" goes <b>after</b> an adjective: bright enough to be seen.<br><br>\n<b>Answer: bright enough</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118416/gate-cse-2017-set-2-question-ga-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117258",
+      "sourceId": 1117258,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "There are five buildings called V, W, X, Y and Z in a row (not necessarily in that order). V is to the West of W. Z is to the East of X and the West of V. W is to the West of Y. Which is the building in the middle?",
+      "options": [
+        "V",
+        "W",
+        "X",
+        "Y"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "From west to east: X is west of Z, Z west of V, V west of W, W west of Y [latex]\\rightarrow[/latex] X, Z, V, W, Y.<br><br>\nThe middle building is V.<br><br>\n<b>Answer: V</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118417/gate-cse-2017-set-2-question-ga-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117259",
+      "sourceId": 1117259,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A test has twenty questions worth 100 marks in total. There are two types of questions. Multiple choice questions are worth 3 marks each and essay questions are worth 11 marks each. How many multiple choice questions does the exam have?",
+      "options": [
+        "12",
+        "15",
+        "18",
+        "19"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Let m MCQs and e essays: m + e = 20 and 3m + 11e = 100.<br>\n[latex]3m+11(20-m)=100\\Rightarrow8m=120\\Rightarrow m=15[/latex]<br><br>\n<b>Answer: 15</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118418/gate-cse-2017-set-2-question-ga-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117260",
+      "sourceId": 1117260,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "There are 3 red socks, 4 green socks and 3 blue socks.You choose 2 socks. The probability that they are of the same colour is",
+      "options": [
+        "[latex]\\frac{1}{5}[/latex]",
+        "[latex]\\frac{7}{30}[/latex]",
+        "[latex]\\frac{1}{4}[/latex]",
+        "[latex]\\frac{4}{15}[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Same-colour pairs: [latex]\\binom32+\\binom42+\\binom32=3+6+3=12[/latex] out of [latex]\\binom{10}{2}=45[/latex].<br><br>\n[latex]P=\\frac{12}{45}=\\frac4{15}[/latex]<br><br>\n<b>Answer: [latex]\\frac4{15}[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118419/gate-cse-2017-set-2-question-ga-5#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117261",
+      "sourceId": 1117261,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "\"We lived in a culture that denied any merit to literary works, considering them important only when they were handmaidens to something seemingly more urgent - namely ideology. This was a country where all gestures, even the most private, were interpreted in political terms.\"<br><br>\n\nThe author's belief that ideology is not as important as literature is revealed by the word:",
+      "options": [
+        "culture'",
+        "seemingly'",
+        "urgent'",
+        "political'"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Calling ideology only \"<b>seemingly</b> more urgent\" shows the author does not think it really is more important than literature.<br><br>\n<b>Answer: seemingly</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118420/gate-cse-2017-set-2-question-ga-6#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117262",
+      "sourceId": 1117262,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "There are three boxes. One contains apples, another contains oranges and the last one contains both apples and oranges. All three are known to be incorrectly labeled. If you are permitted to open just one box and then pull out and inspect only one fruit, which box would you open to determine the contents of all three boxes?",
+      "options": [
+        "The box labeled 'Apples'",
+        "The box labeled 'Apples and Oranges'",
+        "The box labeled 'Oranges'",
+        "Cannot be determined"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "All labels are wrong, so the box labelled \"Apples and Oranges\" contains only one kind of fruit. One fruit from it tells you which (say apples). Then the box labelled \"Oranges\" cannot be oranges (wrong label) or apples (already found), so it is the mixed box, and the last box is oranges.<br><br>\n<b>Answer: The box labeled 'Apples and Oranges'</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118421/gate-cse-2017-set-2-question-ga-7#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117263",
+      "sourceId": 1117263,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "[latex]X[/latex] is a 30 digit number starting with the digit 4 followed by the digit 7. Then the number [latex]X^3[/latex] will have",
+      "options": [
+        "90 digits",
+        "91 digits",
+        "92 digits",
+        "93 digits"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "X is between [latex]4.7\\times10^{29}[/latex] and [latex]4.8\\times10^{29}[/latex].<br>\n[latex]4.7^3\\approx103.8[/latex] and [latex]4.8^3\\approx110.6[/latex], so [latex]X^3[/latex] is between [latex]1.038\\times10^{89}[/latex] and [latex]1.106\\times10^{89}[/latex] [latex]\\rightarrow[/latex] 90 digits.<br><br>\n<b>Answer: 90 digits</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118422/gate-cse-2017-set-2-question-ga-8#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117264",
+      "sourceId": 1117264,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The number of roots of [latex]e^x+0.5x^2-2=0[/latex] in the range [-5,5] is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Let [latex]f(x)=e^x+0.5x^2-2[/latex]. [latex]f(-5)\\approx10.5 \\gt 0[/latex], [latex]f(0)=-1 \\lt 0[/latex], [latex]f(5) \\gt 0[/latex] [latex]\\rightarrow[/latex] at least two sign changes.<br><br>\n[latex]f''(x)=e^x+1 \\gt 0[/latex], so f is convex and has at most 2 roots. Exactly 2.<br><br>\n<b>Answer: 2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118423/gate-cse-2017-set-2-question-ga-9#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117265",
+      "sourceId": 1117265,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "An air pressure contour line joins locations in a region having the same atmospheric pressure. The following is an air pressure contour plot of a geographical region. Contour lines are shown at 0.05 bar intervals in this plot.<br><br>\nIf the possibility of a thunderstorm is given by how fast air pressure rises or drops over a region, which of the following regions is most likely to have a thunderstorm?<br><img src=\"/pyq/images/GATE_CS_20172_q65.jpg\" /><br>",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Fastest change of pressure means contour lines packed most closely together. Around R several contour lines are crowded close to each other, so the pressure changes fastest there.<br><br>\n<b>Answer: R</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/118424/gate-cse-2017-set-2-question-ga-10#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117210",
+      "sourceId": 1117210,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "If [latex]f(x)=R sin(\\frac{\\pi x}{2})+S,f'(\\frac{1}{2})=\\sqrt{2}[/latex] and [latex] \\int_{0}^{1}f(x)dx=\\frac{2R}{\\pi }[/latex], then the constants R and S are, respectively",
+      "options": [
+        "[latex]\\frac{2}{\\pi}[/latex] and [latex] \\frac{16}{\\pi}[/latex]",
+        "[latex]\\frac{2}{\\pi}[/latex] and 0",
+        "[latex]\\frac{4}{\\pi}[/latex] and 0",
+        "[latex]\\frac{4}{\\pi}[/latex] and [latex] \\frac{16}{\\pi}[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Checking each statement:<br>- [latex]f'(x)=\\frac{R\\pi}{2}\\cos\\frac{\\pi x}{2}[/latex], so [latex]f'(\\tfrac12)=\\frac{R\\pi}{2}\\cdot\\frac{1}{\\sqrt2}=\\sqrt2\\Rightarrow R=\\frac4\\pi[/latex]<br>\n- [latex]\\int_0^1f\\,dx=R\\cdot\\frac2\\pi+S[/latex]. This equals [latex]\\frac{2R}{\\pi}[/latex], so S = 0.<br><br>\n<b>Answer: [latex]\\frac4\\pi[/latex] and 0</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/118262/gate2017-2-10#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117222",
+      "sourceId": 1117222,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "NAT",
+      "question": "Let [latex]P=\\begin{bmatrix} 1 & 1&-1 \\\\ 2&-3 & 4\\\\ 3 &-2 & 3 \\end{bmatrix} [/latex] and [latex] Q=\\begin{bmatrix} -1 & -2&-1 \\\\ 6 & 12& 6\\\\ 5&10 & 5 \\end{bmatrix}[/latex] be two matrices.\nThen the rank of P +Q is _____________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "[latex]P+Q=\\begin{bmatrix}0&-1&-2\\\\8&9&10\\\\8&8&8\\end{bmatrix}[/latex]. Row 2 = Row 3 [latex]-[/latex] Row 1, so the rows are dependent; rows 1 and 3 are independent.<br><br>\nRank = 2<br><br>\n<b>Answer: 2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/118363/gate2017-2-22#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117224",
+      "sourceId": 1117224,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "NAT",
+      "question": "Consider a quadratic equation [latex]x^{2} -13x +36 = 0[/latex] with coefficients in a base b. The solutions of this equation in the same base b are x = 5 and x = 6. Then b = ___________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 8,
+        "max": 8
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "In base b: 13 = b + 3 and 36 = 3b + 6. Sum of roots: 5 + 6 = 11 = b + 3 [latex]\\rightarrow[/latex] b = 8. Check product: 30 = 3 [latex]\\times[/latex] 8 + 6 True<br><br>\n<b>Answer: 8</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/118185/gate2017-2-24#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117248",
+      "sourceId": 1117248,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "NAT",
+      "question": "If a random variable X has a Poisson distribution with mean 5, then the expectation [latex]E[(X+2)^{2}][/latex] equals ______________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 54,
+        "max": 54
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "For Poisson, mean = variance = 5, so [latex]E[X^2]=5+25=30[/latex].<br><br>\n[latex]E[(X+2)^2]=E[X^2]+4E[X]+4=30+20+4=54[/latex]<br><br>\n<b>Answer: 54</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/118513/gate2017-2-48#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117252",
+      "sourceId": 1117252,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "NAT",
+      "question": "If the characteristics polynomial of 3x3 matrix M over R ( the set of real numbers) is\n[latex]\\lambda ^{3}-4\\lambda ^{2}+a\\lambda +30,a\\in R[/latex], and one eigenvalue of M is 2, then the largest among the absolute values of the eigenvalues of M is ________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 5,
+        "max": 5
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "2 is a root: [latex]8-16+2a+30=0\\Rightarrow a=-11[/latex].<br>\n[latex]\\lambda^3-4\\lambda^2-11\\lambda+30=(\\lambda-2)(\\lambda-5)(\\lambda+3)[/latex] [latex]\\rightarrow[/latex] eigenvalues 2, 5, [latex]-[/latex]3.<br><br>\nLargest absolute value = 5<br><br>\n<b>Answer: 5</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/118618/gate2017-2-52#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117211",
+      "sourceId": 1117211,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Let p, q, r denote the statements \"It is raining ,\" It is cold\", and \" It is pleasant,\"\nrespectively. Then the statement \"It is not raining and it is pleasant, and it is not pleasant\nonly if it is raining and it is cold\" is represented by",
+      "options": [
+        "[latex](\\neg p\\wedge r)\\wedge (\\neg r\\rightarrow (p\\wedge q))[/latex]",
+        "[latex](\\neg p\\wedge r)\\wedge ((p\\wedge q)\\rightarrow \\neg r)[/latex]",
+        "[latex](\\neg p\\wedge r)\\vee ((p\\wedge q)\\rightarrow \\neg r)[/latex]",
+        "[latex](\\neg p\\wedge r)\\vee (r \\rightarrow (p\\wedge q))[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Checking each statement:<br>- \"It is not raining and it is pleasant\": [latex]\\neg p\\wedge r[/latex]<br>\n- \"It is not pleasant only if it is raining and cold\": \"A only if B\" means [latex]A\\rightarrow B[/latex], so [latex]\\neg r\\rightarrow(p\\wedge q)[/latex]<br><br>\nJoined by \"and\": [latex](\\neg p\\wedge r)\\wedge(\\neg r\\rightarrow(p\\wedge q))[/latex]<br><br>\n<b>Answer: Option 1</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/118151/gate2017-2-11#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117215",
+      "sourceId": 1117215,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "The Breadth First Search (BFS) algorithm has been implemented using the queue data\nstructure. Which one of the following is a possible order of visiting the nodes in the graph\nbelow? <br><img src=\"/pyq/images/GATE_CS_20172_q7.jpg\"/>",
+      "options": [
+        "MNOPQR",
+        "NQMPOR",
+        "QMNROP",
+        "POQNMR"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "BFS from P: neighbours O, Q; then O's new neighbour N, Q's new neighbour M; then M's new neighbour R [latex]\\rightarrow[/latex] P O Q N M R True<br><br>\nThe others break BFS order, e.g. MNOPQR visits O before Q and R, which are M's own neighbours.<br><br>\n<b>Answer: POQNMR</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/118196/gate2017-2-15#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117221",
+      "sourceId": 1117221,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Lattice",
+      "questionType": "NAT",
+      "question": "Consider the set X={a, b,c,d,e} under the partial ordering\nR={(a,a),(a,b),(a,c),(a,d),(a,e),(b,b),(b,c),(b,e),(c,c),(c,e),(d,d),(d,e),(e,e)}. <br>\nThe Hasse diagram of the partial order (X, R) is shown below. <br><img src=\"/pyq/images/GATE_CS_20172_q1.jpg\"/> <br> The minimum number of ordered pairs that need to be added to R to make (X, R) a lattice is\n_____.",
+      "options": [],
+      "correctAnswer": {
+        "min": -0.01,
+        "max": 0.01
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Check the Hasse diagram: a is the bottom, e is the top, with chains a [latex]\\lt[/latex] b [latex]\\lt[/latex] c [latex]\\lt[/latex] e and a [latex]\\lt[/latex] d [latex]\\lt[/latex] e. Every pair has a least upper bound and a greatest lower bound (e.g. join(c, d) = e, meet(c, d) = a). So it is already a lattice: 0 pairs needed.<br><br>\n<b>Answer: 0</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/118278/gate2017-2-21#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117223",
+      "sourceId": 1117223,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "NAT",
+      "question": "G is undirected graph with n vertices and 25 edges such that each vertex of G has degree at\nleast 3. Then the maximum possible value of n is ___________.",
+      "options": [],
+      "correctAnswer": {
+        "min": 16,
+        "max": 16
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Sum of degrees = 2 [latex]\\times[/latex] 25 = 50. Each vertex has degree [latex]\\ge3[/latex], so [latex]3n\\le50\\Rightarrow n\\le16[/latex].<br><br>\n<b>Answer: 16</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/118594/gate2017-2-23#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117226",
+      "sourceId": 1117226,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "P and Q are considering to apply for a job. The probability that P applies for the job is 1/4.\nThe probability that P applies for the job given that Q applies for the job is 1/2\n, and the probability that Q applies for the job given that P applies for the job 1/3.\nThen the probability that P does not apply for the job given that Q does not apply for the job is",
+      "options": [
+        "[latex]\\frac{4}{5}[/latex]",
+        "[latex]\\frac{5}{6}[/latex]",
+        "[latex]\\frac{7}{8}[/latex]",
+        "[latex]\\frac{11}{12}[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "[latex]P(P\\cap Q)=P(P)\\,P(Q|P)=\\frac14\\cdot\\frac13=\\frac1{12}[/latex], and [latex]P(Q)=\\frac{P(P\\cap Q)}{P(P|Q)}=\\frac16[/latex].<br><br>\n[latex]P(\\bar P\\cap\\bar Q)=1-\\left(\\frac14+\\frac16-\\frac1{12}\\right)=\\frac23[/latex], [latex]P(\\bar Q)=\\frac56[/latex]<br><br>\n[latex]P(\\bar P|\\bar Q)=\\frac{2/3}{5/6}=\\frac45[/latex]<br><br>\n<b>Answer: [latex]\\frac45[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/118368/gate2017-2-26#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117231",
+      "sourceId": 1117231,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "For any discrete random variable X, with probability mass function <br>[latex]P(X=j)=p_{j}, p_{j}\\geq 0, j \\in \\{0,....N\\}[/latex] and [latex] \\sum_{j=0}^{N}p_{j}=1[/latex], define the polynomial function [latex]g_{x}(z)=\\sum_{j=0}^{N}p_{j}z^{j}[/latex]. For a certain discrete random variable Y, there exists a scalar [latex]\\beta \\in [/latex][0,1] such that [latex]g_{Y}(z)=(1-\\beta +\\beta  z)^{N}[/latex]. The expectation of Y is",
+      "options": [
+        "[latex]N\\beta (1-\\beta )[/latex]",
+        "[latex]N\\beta[/latex]",
+        "[latex]N(1-\\beta )[/latex]",
+        "Not expressible in terms of N and [latex]\\beta[/latex] alone"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "For a pgf, [latex]E[Y]=g_Y'(1)[/latex]:<br>\n[latex]g_Y'(z)=N\\beta(1-\\beta+\\beta z)^{N-1}\\Rightarrow g_Y'(1)=N\\beta[/latex]<br><br>\n(Y is Binomial(N, [latex]\\beta[/latex]).)<br><br>\n<b>Answer: [latex]N\\beta[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/118373/gate2017-2-31#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2017-set-2-1117247",
+      "sourceId": 1117247,
+      "year": 2017,
+      "set": "SET-2",
+      "exam": "GATE CSE 2017 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Functions",
+      "questionType": "NAT",
+      "question": "If the ordinary generating function of a sequence [latex]\\{a_{n}\\}_{n=0}^{\\infty} \\;  is \\;  \\frac{1+z}{(1-z)^{3}}[/latex] then [latex]a_{3}-a_{0}[/latex] is equal to ______.",
+      "options": [],
+      "correctAnswer": {
+        "min": 15,
+        "max": 15
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "[latex](1-z)^{-3}=\\sum\\binom{n+2}{2}z^n[/latex], so [latex]a_n=\\binom{n+2}{2}+\\binom{n+1}{2}[/latex].<br><br>\n[latex]a_3=10+6=16[/latex], [latex]a_0=1[/latex] [latex]\\rightarrow[/latex] [latex]a_3-a_0=15[/latex]<br><br>\n<b>Answer: 15</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/118392/gate2017-2-47#a_list"
+      }
+    }
+  ]
+}

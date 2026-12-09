@@ -1,0 +1,570 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": {
+    "name": "PracticePaper",
+    "url": "https://practicepaper.in/gate-cse/topic-wise-practice-of-gate-cse-previous-year-papers",
+    "shareLink": "https://share.google/1DxJYa2PH6T4jaBt8",
+    "extractedAt": "2026-12-09"
+  },
+  "yearRange": {
+    "start": 2000,
+    "end": 2026
+  },
+  "subjects": [
+    "Engineering Mathematics",
+    "Discrete Mathematics",
+    "General Aptitude"
+  ],
+  "totalQuestions": 705,
+  "subjectTotals": {
+    "Engineering Mathematics": 135,
+    "Discrete Mathematics": 300,
+    "General Aptitude": 270
+  },
+  "typeTotals": {
+    "MCQ": 550,
+    "MSQ": 33,
+    "NAT": 122
+  },
+  "years": [
+    {
+      "year": 2000,
+      "status": "available",
+      "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+      "sets": [],
+      "totalQuestions": 11,
+      "totalMarks": 11,
+      "subjectCounts": {
+        "Engineering Mathematics": 4,
+        "Discrete Mathematics": 7,
+        "General Aptitude": 0
+      },
+      "typeCounts": {
+        "MCQ": 11,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2000.json"
+    },
+    {
+      "year": 2001,
+      "status": "available",
+      "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+      "sets": [],
+      "totalQuestions": 9,
+      "totalMarks": 9,
+      "subjectCounts": {
+        "Engineering Mathematics": 1,
+        "Discrete Mathematics": 8,
+        "General Aptitude": 0
+      },
+      "typeCounts": {
+        "MCQ": 9,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2001.json"
+    },
+    {
+      "year": 2002,
+      "status": "available",
+      "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+      "sets": [],
+      "totalQuestions": 9,
+      "totalMarks": 9,
+      "subjectCounts": {
+        "Engineering Mathematics": 3,
+        "Discrete Mathematics": 6,
+        "General Aptitude": 0
+      },
+      "typeCounts": {
+        "MCQ": 9,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2002.json"
+    },
+    {
+      "year": 2003,
+      "status": "available",
+      "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+      "sets": [],
+      "totalQuestions": 21,
+      "totalMarks": 21,
+      "subjectCounts": {
+        "Engineering Mathematics": 2,
+        "Discrete Mathematics": 19,
+        "General Aptitude": 0
+      },
+      "typeCounts": {
+        "MCQ": 21,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2003.json"
+    },
+    {
+      "year": 2004,
+      "status": "available",
+      "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+      "sets": [],
+      "totalQuestions": 17,
+      "totalMarks": 17,
+      "subjectCounts": {
+        "Engineering Mathematics": 5,
+        "Discrete Mathematics": 12,
+        "General Aptitude": 0
+      },
+      "typeCounts": {
+        "MCQ": 17,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2004.json"
+    },
+    {
+      "year": 2005,
+      "status": "available",
+      "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+      "sets": [],
+      "totalQuestions": 18,
+      "totalMarks": 18,
+      "subjectCounts": {
+        "Engineering Mathematics": 3,
+        "Discrete Mathematics": 15,
+        "General Aptitude": 0
+      },
+      "typeCounts": {
+        "MCQ": 18,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2005.json"
+    },
+    {
+      "year": 2006,
+      "status": "available",
+      "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+      "sets": [],
+      "totalQuestions": 18,
+      "totalMarks": 18,
+      "subjectCounts": {
+        "Engineering Mathematics": 2,
+        "Discrete Mathematics": 16,
+        "General Aptitude": 0
+      },
+      "typeCounts": {
+        "MCQ": 18,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2006.json"
+    },
+    {
+      "year": 2007,
+      "status": "available",
+      "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+      "sets": [],
+      "totalQuestions": 13,
+      "totalMarks": 13,
+      "subjectCounts": {
+        "Engineering Mathematics": 4,
+        "Discrete Mathematics": 9,
+        "General Aptitude": 0
+      },
+      "typeCounts": {
+        "MCQ": 13,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2007.json"
+    },
+    {
+      "year": 2008,
+      "status": "available",
+      "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+      "sets": [],
+      "totalQuestions": 15,
+      "totalMarks": 25,
+      "subjectCounts": {
+        "Engineering Mathematics": 8,
+        "Discrete Mathematics": 7,
+        "General Aptitude": 0
+      },
+      "typeCounts": {
+        "MCQ": 15,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2008.json"
+    },
+    {
+      "year": 2009,
+      "status": "available",
+      "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+      "sets": [],
+      "totalQuestions": 9,
+      "totalMarks": 14,
+      "subjectCounts": {
+        "Engineering Mathematics": 1,
+        "Discrete Mathematics": 8,
+        "General Aptitude": 0
+      },
+      "typeCounts": {
+        "MCQ": 9,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2009.json"
+    },
+    {
+      "year": 2010,
+      "status": "available",
+      "note": null,
+      "sets": [],
+      "totalQuestions": 21,
+      "totalMarks": 32,
+      "subjectCounts": {
+        "Engineering Mathematics": 4,
+        "Discrete Mathematics": 7,
+        "General Aptitude": 10
+      },
+      "typeCounts": {
+        "MCQ": 21,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2010.json"
+    },
+    {
+      "year": 2011,
+      "status": "available",
+      "note": null,
+      "sets": [],
+      "totalQuestions": 18,
+      "totalMarks": 28,
+      "subjectCounts": {
+        "Engineering Mathematics": 2,
+        "Discrete Mathematics": 6,
+        "General Aptitude": 10
+      },
+      "typeCounts": {
+        "MCQ": 18,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2011.json"
+    },
+    {
+      "year": 2012,
+      "status": "available",
+      "note": null,
+      "sets": [],
+      "totalQuestions": 21,
+      "totalMarks": 31,
+      "subjectCounts": {
+        "Engineering Mathematics": 3,
+        "Discrete Mathematics": 8,
+        "General Aptitude": 10
+      },
+      "typeCounts": {
+        "MCQ": 21,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2012.json"
+    },
+    {
+      "year": 2013,
+      "status": "available",
+      "note": null,
+      "sets": [],
+      "totalQuestions": 20,
+      "totalMarks": 28,
+      "subjectCounts": {
+        "Engineering Mathematics": 3,
+        "Discrete Mathematics": 7,
+        "General Aptitude": 10
+      },
+      "typeCounts": {
+        "MCQ": 20,
+        "MSQ": 0,
+        "NAT": 0
+      },
+      "file": "/pyq/years/2013.json"
+    },
+    {
+      "year": 2014,
+      "status": "available",
+      "note": null,
+      "sets": [
+        "SET-1",
+        "SET-2",
+        "SET-3"
+      ],
+      "totalQuestions": 75,
+      "totalMarks": 114,
+      "subjectCounts": {
+        "Engineering Mathematics": 15,
+        "Discrete Mathematics": 30,
+        "General Aptitude": 30
+      },
+      "typeCounts": {
+        "MCQ": 47,
+        "MSQ": 0,
+        "NAT": 28
+      },
+      "file": "/pyq/years/2014.json"
+    },
+    {
+      "year": 2015,
+      "status": "available",
+      "note": null,
+      "sets": [
+        "SET-1",
+        "SET-2",
+        "SET-3"
+      ],
+      "totalQuestions": 66,
+      "totalMarks": 102,
+      "subjectCounts": {
+        "Engineering Mathematics": 14,
+        "Discrete Mathematics": 22,
+        "General Aptitude": 30
+      },
+      "typeCounts": {
+        "MCQ": 50,
+        "MSQ": 0,
+        "NAT": 16
+      },
+      "file": "/pyq/years/2015.json"
+    },
+    {
+      "year": 2016,
+      "status": "available",
+      "note": null,
+      "sets": [
+        "SET-1",
+        "SET-2"
+      ],
+      "totalQuestions": 41,
+      "totalMarks": 59,
+      "subjectCounts": {
+        "Engineering Mathematics": 8,
+        "Discrete Mathematics": 13,
+        "General Aptitude": 20
+      },
+      "typeCounts": {
+        "MCQ": 25,
+        "MSQ": 0,
+        "NAT": 16
+      },
+      "file": "/pyq/years/2016.json"
+    },
+    {
+      "year": 2017,
+      "status": "available",
+      "note": null,
+      "sets": [
+        "SET-1",
+        "SET-2"
+      ],
+      "totalQuestions": 42,
+      "totalMarks": 62,
+      "subjectCounts": {
+        "Engineering Mathematics": 9,
+        "Discrete Mathematics": 13,
+        "General Aptitude": 20
+      },
+      "typeCounts": {
+        "MCQ": 32,
+        "MSQ": 0,
+        "NAT": 10
+      },
+      "file": "/pyq/years/2017.json"
+    },
+    {
+      "year": 2018,
+      "status": "available",
+      "note": null,
+      "sets": [],
+      "totalQuestions": 22,
+      "totalMarks": 33,
+      "subjectCounts": {
+        "Engineering Mathematics": 4,
+        "Discrete Mathematics": 8,
+        "General Aptitude": 10
+      },
+      "typeCounts": {
+        "MCQ": 15,
+        "MSQ": 0,
+        "NAT": 7
+      },
+      "file": "/pyq/years/2018.json"
+    },
+    {
+      "year": 2019,
+      "status": "available",
+      "note": null,
+      "sets": [],
+      "totalQuestions": 20,
+      "totalMarks": 28,
+      "subjectCounts": {
+        "Engineering Mathematics": 4,
+        "Discrete Mathematics": 6,
+        "General Aptitude": 10
+      },
+      "typeCounts": {
+        "MCQ": 16,
+        "MSQ": 0,
+        "NAT": 4
+      },
+      "file": "/pyq/years/2019.json"
+    },
+    {
+      "year": 2020,
+      "status": "available",
+      "note": null,
+      "sets": [],
+      "totalQuestions": 18,
+      "totalMarks": 28,
+      "subjectCounts": {
+        "Engineering Mathematics": 2,
+        "Discrete Mathematics": 6,
+        "General Aptitude": 10
+      },
+      "typeCounts": {
+        "MCQ": 13,
+        "MSQ": 0,
+        "NAT": 5
+      },
+      "file": "/pyq/years/2020.json"
+    },
+    {
+      "year": 2021,
+      "status": "available",
+      "note": null,
+      "sets": [
+        "SET-1",
+        "SET-2"
+      ],
+      "totalQuestions": 42,
+      "totalMarks": 64,
+      "subjectCounts": {
+        "Engineering Mathematics": 5,
+        "Discrete Mathematics": 17,
+        "General Aptitude": 20
+      },
+      "typeCounts": {
+        "MCQ": 26,
+        "MSQ": 5,
+        "NAT": 11
+      },
+      "file": "/pyq/years/2021.json"
+    },
+    {
+      "year": 2022,
+      "status": "available",
+      "note": null,
+      "sets": [],
+      "totalQuestions": 22,
+      "totalMarks": 34,
+      "subjectCounts": {
+        "Engineering Mathematics": 4,
+        "Discrete Mathematics": 8,
+        "General Aptitude": 10
+      },
+      "typeCounts": {
+        "MCQ": 14,
+        "MSQ": 5,
+        "NAT": 3
+      },
+      "file": "/pyq/years/2022.json"
+    },
+    {
+      "year": 2023,
+      "status": "available",
+      "note": null,
+      "sets": [],
+      "totalQuestions": 21,
+      "totalMarks": 31,
+      "subjectCounts": {
+        "Engineering Mathematics": 4,
+        "Discrete Mathematics": 7,
+        "General Aptitude": 10
+      },
+      "typeCounts": {
+        "MCQ": 13,
+        "MSQ": 6,
+        "NAT": 2
+      },
+      "file": "/pyq/years/2023.json"
+    },
+    {
+      "year": 2024,
+      "status": "available",
+      "note": null,
+      "sets": [
+        "SET-1",
+        "SET-2"
+      ],
+      "totalQuestions": 40,
+      "totalMarks": 60,
+      "subjectCounts": {
+        "Engineering Mathematics": 5,
+        "Discrete Mathematics": 15,
+        "General Aptitude": 20
+      },
+      "typeCounts": {
+        "MCQ": 28,
+        "MSQ": 6,
+        "NAT": 6
+      },
+      "file": "/pyq/years/2024.json"
+    },
+    {
+      "year": 2025,
+      "status": "available",
+      "note": null,
+      "sets": [
+        "SET-1",
+        "SET-2"
+      ],
+      "totalQuestions": 38,
+      "totalMarks": 57,
+      "subjectCounts": {
+        "Engineering Mathematics": 7,
+        "Discrete Mathematics": 11,
+        "General Aptitude": 20
+      },
+      "typeCounts": {
+        "MCQ": 26,
+        "MSQ": 5,
+        "NAT": 7
+      },
+      "file": "/pyq/years/2025.json"
+    },
+    {
+      "year": 2026,
+      "status": "available",
+      "note": null,
+      "sets": [
+        "SET-1",
+        "SET-2"
+      ],
+      "totalQuestions": 38,
+      "totalMarks": 56,
+      "subjectCounts": {
+        "Engineering Mathematics": 9,
+        "Discrete Mathematics": 9,
+        "General Aptitude": 20
+      },
+      "typeCounts": {
+        "MCQ": 25,
+        "MSQ": 6,
+        "NAT": 7
+      },
+      "file": "/pyq/years/2026.json"
+    }
+  ]
+}

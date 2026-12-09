@@ -1,0 +1,626 @@
+{
+  "year": 2022,
+  "status": "available",
+  "note": null,
+  "sets": [],
+  "totalQuestions": 22,
+  "totalMarks": 34,
+  "subjectCounts": {
+    "Engineering Mathematics": 4,
+    "Discrete Mathematics": 8,
+    "General Aptitude": 10
+  },
+  "typeCounts": {
+    "MCQ": 14,
+    "MSQ": 5,
+    "NAT": 3
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2022-1122156",
+      "sourceId": 1122156,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "The _____ is too high for it to be considered ______",
+      "options": [
+        "fair / fare",
+        "faer / fair",
+        "fare / fare",
+        "fare / fair"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "<b>Fare</b> = price of a ticket/journey; <b>fair</b> = reasonable / just.<br><br>\n\"The <b>fare</b> is too high for it to be considered <b>fair</b>.\"<br><br>\n<b>Answer: fare / fair</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/371505/Gate-cse-2022-ga-question-1#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122157",
+      "sourceId": 1122157,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A function [latex]y(x)[/latex] is defined in the interval [0, 1] on the [latex]x-[/latex]axis as<br>[latex]y(x)= \\left \\{ \\begin{matrix}\n2 &if  & 0 \\leq x \\leq  \\frac{1}{3} \\\\ \n 3&  if&  \\frac{1}{3} \\leq x \\leq  \\frac{3}{4} \\\\ \n 1&  if&  \\frac{3}{4} \\leq x \\leq 1\n \\end{matrix} \\right.[/latex]<br>Which one of the following is the area under the curve for the interval [0, 1] on the [latex]x-[/latex]axis?",
+      "options": [
+        "[latex]\\frac{5}{6}[/latex]",
+        "[latex]\\frac{6}{5}[/latex]",
+        "[latex]\\frac{13}{6}[/latex]",
+        "[latex]\\frac{6}{13}[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Area = sum of (height [latex]\\times[/latex] width) of each piece:<br>\n[latex]2\\times\\frac13+3\\times\\left(\\frac34-\\frac13\\right)+1\\times\\frac14=\\frac{8}{12}+\\frac{15}{12}+\\frac{3}{12}=\\frac{26}{12}=\\frac{13}{6}[/latex]<br><br>\n<b>Answer: [latex]\\frac{13}{6}[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/371504/Gate-cse-2022-question-2#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122158",
+      "sourceId": 1122158,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Let [latex]r[/latex] be a root of the equation [latex]x^2+2x+6=0[/latex]<br>\nThen the value of the expression  [latex](r+2)(r+3)(r+4)(r+5)[/latex] is",
+      "options": [
+        "[latex]51[/latex]",
+        "[latex]-51[/latex]",
+        "[latex]126[/latex]",
+        "[latex]-126[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Pair the factors: [latex](r+2)(r+5)=r^2+7r+10[/latex] and [latex](r+3)(r+4)=r^2+7r+12[/latex].<br><br>\nFrom [latex]r^2=-2r-6[/latex]: these become [latex]5r+4[/latex] and [latex]5r+6[/latex].<br><br>\n[latex](5r+4)(5r+6)=25r^2+50r+24=25(r^2+2r)+24=25(-6)+24=-126[/latex]<br><br>\n<b>Answer: -126</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/371503/Gate-cse-2022-question-3#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122159",
+      "sourceId": 1122159,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Given below are four statements. <br><br>Statement 1: All students are inquisitive. <br>Statement 2: Some students are inquisitive. <br>Statement 3: No student is inquisitive.\n<br>Statement 4: Some students are not inquisitive.\n<br><br>\nFrom the given four statements, find the two statements that CANNOT BE TRUE simultaneously, assuming that there is at least one student in the class.",
+      "options": [
+        "Statement 1 and Statement 3",
+        "Statement 1 and Statement 2",
+        "Statement 2 and Statement 4",
+        "Statement 3 and Statement 4"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"All students are inquisitive\" and \"No student is inquisitive\" directly contradict each other (there is at least one student), so they can never both be true.<br><br>\nEvery other pair can hold together (e.g. statements 2 and 4 hold when some are and some are not inquisitive).<br><br>\n<b>Answer: Statement 1 and Statement 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/371502/Gate-cse-2022-question-4#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122160",
+      "sourceId": 1122160,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A palindrome is a word that reads the same forwards and backwards. In a game of words, a player has the following two plates painted with letters.<br><img src=\"/pyq/images/GATE_CS_20221_q60.jpg\" /><br>From the additional plates given in the options, which one of the combinations of additional plates would allow the player to construct a five-letter palindrome. The player should use all the five plates exactly once. The plates can be rotated in their plane.<br><img src=\"/pyq/images/GATE_CS_20221_q60a.jpg\" /><br>",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "A 5-letter palindrome has the form X Y Z Y X, so letters must pair up around a middle letter. We already have A and D.<br><br>\nOption B gives R, an upside-down A and a mirrored R. Rotating the plates gives R, A, R, which makes <b>R A D A R</b> [latex]\\text{---}[/latex] a palindrome using all 5 plates.<br><br>\nThe other options cannot form matching pairs around a middle letter.<br><br>\n<b>Answer: B</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/371501/Gate-cse-2022-question-5#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122161",
+      "sourceId": 1122161,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Some people believe that \"what gets measured, improves\". Some others believe that \"what gets measured, gets gamed\". One possible reason for the difference in the beliefs is the work culture in organizations. In organizations with good work culture, metrics help improve outcomes. However, the same metrics are counterproductive in organizations with poor work culture.\n<br>\nWhich one of the following is the CORRECT logical inference based on the information in the above passage?",
+      "options": [
+        "Metrics are useful in organizations with poor work culture",
+        "Metrics are useful in organizations with good work culture",
+        "Metrics are always counterproductive in organizations with good work culture",
+        "Metrics are never useful in organizations with good work culture"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The passage says: in organizations with good work culture, metrics help improve outcomes; with poor culture they are counterproductive.<br><br>\nSo the direct inference is that metrics are useful in organizations with good work culture. Options 1, 3 and 4 contradict the passage.<br><br>\n<b>Answer: Metrics are useful in organizations with good work culture</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/371500/Gate-cse-2022-question-6#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122162",
+      "sourceId": 1122162,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "In a recently conducted national entrance test, boys constituted 65% of those who appeared for the test. Girls constituted the remaining candidates and they accounted for 60% of the qualified candidates.\n<br>\nWhich one of the following is the correct logical inference based on the information provided in the above passage?",
+      "options": [
+        "Equal number of boys and girls qualified",
+        "Equal number of boys and girls appeared for the test",
+        "The number of boys who appeared for the test is less than the number of girls who appeared",
+        "The number of boys who qualified the test is less than the number of girls who qualified"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Girls are 60% of the qualified candidates, so boys are only 40% of them. Hence fewer boys than girls qualified.<br><br>\n(Boys were 65% of those who appeared, so the options about who appeared are wrong, and the qualified numbers are not equal.)<br><br>\n<b>Answer: The number of boys who qualified the test is less than the number of girls who qualified</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/371499/Gate-cse-2022-question-7#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122163",
+      "sourceId": 1122163,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A box contains five balls of same size and shape. Three of them are green coloured balls and two of them are orange coloured balls. Balls are drawn from the box one at a time. If a green ball is drawn, it is not replaced. If an orange ball is drawn, it is replaced with another orange ball.\n<br>\nFirst ball is drawn. What is the probability of getting an orange ball in the next draw?",
+      "options": [
+        "[latex]\\frac{1}{2}[/latex]",
+        "[latex]\\frac{8}{25}[/latex]",
+        "[latex]\\frac{19}{50}[/latex]",
+        "[latex]\\frac{23}{50}[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Start: 3 green, 2 orange.<br>\n- First green ([latex]\\frac35[/latex]): it is not replaced [latex]\\rightarrow[/latex] 2G, 2O [latex]\\rightarrow[/latex] P(orange) = [latex]\\frac24[/latex]<br>\n- First orange ([latex]\\frac25[/latex]): replaced [latex]\\rightarrow[/latex] 3G, 2O [latex]\\rightarrow[/latex] P(orange) = [latex]\\frac25[/latex]<br><br>\n[latex]P=\\frac35\\cdot\\frac12+\\frac25\\cdot\\frac25=\\frac{15}{50}+\\frac{8}{50}=\\frac{23}{50}[/latex]<br><br>\n<b>Answer: [latex]\\frac{23}{50}[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/371498/Gate-cse-2022-question-8#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122164",
+      "sourceId": 1122164,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "The corners and mid-points of the sides of a triangle are named using the distinct letters P, Q, R, S, T and U, but not necessarily in the same order. Consider the following statements:\n<br><br>\nThe line joining P and R is parallel to the line joining Q and S.<br> P is placed on the side opposite to the corner T.\n<br> S and U cannot be placed on the same side.\n<br><br>\nWhich one of the following statements is correct based on the above information?",
+      "options": [
+        "P cannot be placed at a corner",
+        "S cannot be placed at a corner",
+        "U cannot be placed at a mid-point",
+        "R cannot be placed at a corner"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "In a triangle, two such lines can be parallel only if one joins <b>two midpoints</b> and the other lies along the opposite side.<br><br>\n- If Q and S are the two midpoints, S is a midpoint.<br>\n- Otherwise P and R are the midpoints, and Q, S lie on the parallel side (its two corners and its midpoint). P sits on the side opposite T, so T is also a point of that side, and U is the remaining corner. S cannot share a side with U, and both corners of that side share a side with U. So S must be the <b>midpoint</b>.<br><br>\nIn every case S is a midpoint.<br><br>\n<b>Answer: S cannot be placed at a corner</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/371497/Gate-cse-2022-question-9#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122165",
+      "sourceId": 1122165,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A plot of land must be divided between four families. They want their individual plots to be similar in shape, not necessarily equal in area. The land has equally spaced poles, marked as dots in the below figure. Two ropes, R1 and R2, are already present and cannot be moved.\nWhat is the least number of additional straight ropes needed to create the desired plots? A single rope can pass through three poles that are aligned in a straight line.\n<br><img src=\"/pyq/images/GATE_CS_20221_q65.jpg\" /><br>",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "3"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Take the poles as a 7 [latex]\\times[/latex] 7 grid (0-6). R1 runs from the left edge (0, 2) to (2, 2), R2 from the top edge (4, 6) to (4, 4). The land is symmetric about both diagonals, and R1, R2 are mirror images.<br><br>\nAdd 3 ropes:<br>\n1. (2, 0) to (2, 2) [latex]\\text{---}[/latex] mirror of R1<br>\n2. (6, 4) to (4, 4) [latex]\\text{---}[/latex] mirror of R2<br>\n3. (2, 2) to (4, 4) [latex]\\text{---}[/latex] diagonal through the centre pole (3, 3)<br><br>\nThis gives two small plots (a 2[latex]\\times[/latex]2 square with one corner cut) and two large plots (a 4[latex]\\times[/latex]4 square with one corner cut). The large ones are exactly the small ones scaled by 2, so all four are similar. Two ropes cannot do this.<br><br>\n<b>Answer: 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/371496/Gate-cse-2022-question-10#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122110",
+      "sourceId": 1122110,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Consider the following two statements with respect to the matrices [latex]A_{m  \\times n},B_{n  \\times m},C_{n  \\times n}  \\text{ and }D_{n  \\times n},[/latex]<br><br> Statement 1: [latex]tr(AB) = tr(BA)[/latex]  <br> Statement 2: [latex]tr(CD) = tr(DC)[/latex]  <br><br>where[latex]tr()[/latex] represents the trace of a matrix. Which one of the following holds?",
+      "options": [
+        "Statement 1 is correct and Statement 2 is wrong.",
+        "Statement 1 is wrong and Statement 2 is correct.",
+        "Both Statement 1 and Statement 2 are correct.",
+        "Both Statement 1 and Statement 2 are wrong."
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]tr(AB)=\\sum_i\\sum_k a_{ik}b_{ki}=\\sum_k\\sum_i b_{ki}a_{ik}=tr(BA)[/latex]. This holds for any [latex]A_{m\\times n}[/latex], [latex]B_{n\\times m}[/latex] (AB is [latex]m\\times m[/latex], BA is [latex]n\\times n[/latex]).<br><br>\nStatement 2 is the special case of square matrices, so it is also true.<br><br>\n<b>Answer: Both Statement 1 and Statement 2 are correct</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/371926/Gate-cse-2022-question-10#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122124",
+      "sourceId": 1122124,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "NAT",
+      "question": "The value of the following limit is _____<br>[latex] \\lim_{x  \\to 0+} \\frac{ \\sqrt{x}}{1-e^{2 \\sqrt{x}}}[/latex]",
+      "options": [],
+      "correctAnswer": {
+        "min": -0.5,
+        "max": -0.5
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Let [latex]t=\\sqrt x\\to0^+[/latex]: the limit is [latex]\\lim_{t\\to0}\\frac{t}{1-e^{2t}}[/latex] (form 0/0).<br><br>\nSince [latex]e^{2t}\\approx1+2t[/latex]: [latex]\\frac{t}{1-e^{2t}}\\approx\\frac{t}{-2t}=-\\frac12[/latex] (same by L'Hospital: [latex]\\frac{1}{-2e^{2t}}\\to-\\frac12[/latex]).<br><br>\n<b>Answer: -0.5</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/371912/Gate-cse-2022-question-24#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122135",
+      "sourceId": 1122135,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Consider solving the following system of simultaneous equations using LU decomposition.<br>[latex] \\begin{aligned}\nx_1+x_2-2x_3&=4 \\\\\nx_1+3x_2-x_3&=7 \\\\\n 2x_1+x_2-5x_3&=7 \n \\end{aligned}[/latex]<br>where L and U are denoted as<br>[latex]L= \\begin{bmatrix}\nL_{11} & 0 & 0 \\\\ \n L_{21}& L_{22} & 0 \\\\ \nL_{31} & L_{32} & L_{33}\n \\end{bmatrix}, U= \\begin{bmatrix}\nU_{11} & U_{12} & U_{13} \\\\ \n 0& U_{22} & U_{23} \\\\ \n0 & 0 & U_{33}\n \\end{bmatrix}[/latex]<br>Which one of the following is the correct combination of values for [latex]L32, U33,[/latex] and [latex]x_1[/latex]?",
+      "options": [
+        "[latex]L_{32}=2,U_{33}=-\\frac{1}{2},x_1=-1[/latex]",
+        "[latex]L_{32}=2,U_{33}=2,x_1=-1[/latex]",
+        "[latex]L_{32}=-\\frac{1}{2},U_{33}=2,x_1=0[/latex]",
+        "[latex]L_{32}=-\\frac{1}{2},U_{33}=-\\frac{1}{2},x_1=0[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Using Doolittle LU (unit diagonal in L):<br>\n- Row 1 of U = [1, 1, [latex]-[/latex]2]; [latex]L_{21}=1,\\ L_{31}=2[/latex]<br>\n- [latex]U_{22}=3-1=2,\\ U_{23}=-1-(-2)=1[/latex]<br>\n- [latex]L_{32}=\\frac{1-2\\cdot1}{2}=-\\frac12[/latex]<br>\n- [latex]U_{33}=-5-2(-2)-(-\\frac12)(1)=-\\frac12[/latex]<br><br>\nSolving the system: eq2 [latex]-[/latex] eq1 gives [latex]2x_2+x_3=3[/latex]; eq3 [latex]-[/latex] 2[latex]\\cdot[/latex]eq1 gives [latex]x_2+x_3=1[/latex]. So [latex]x_2=2,\\ x_3=-1,\\ x_1=4-2-2=0[/latex].<br><br>\n<b>Answer: [latex]L_{32}=-\\frac12,\\ U_{33}=-\\frac12,\\ x_1=0[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/371901/Gate-cse-2022-question-35#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122143",
+      "sourceId": 1122143,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MSQ",
+      "question": "Which of the following is/are the eigenvector(s) for the matrix given below?<br>[latex] \\begin{pmatrix}\n-9 &-6  &-2  &-4  \\\\ \n -8& -6 & -3 & -1 \\\\ \n20 & 15 & 8 & 5 \\\\ \n 32&  21&  7&12 \n \\end{pmatrix}[/latex]",
+      "options": [
+        "[latex]\\begin{pmatrix}\n-1\\\\ \n1\\\\ \n0\\\\\n1\n\\end{pmatrix}[/latex]",
+        "[latex]\\begin{pmatrix}\n1\\\\ \n0\\\\ \n-1\\\\\n0\n\\end{pmatrix}[/latex]",
+        "[latex]\\begin{pmatrix}\r\n-1\\\\ \r\n0\\\\ \r\n2\\\\\r\n2\r\n\\end{pmatrix}[/latex]",
+        "[latex]\\begin{pmatrix}\n0\\\\ \n1\\\\ \n-3\\\\\n0\n\\end{pmatrix}[/latex]"
+      ],
+      "correctAnswer": [
+        0,
+        2,
+        3
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Multiply the matrix by each vector and check if the result is a multiple of it:<br>\n- [latex](-1,1,0,1)\\rightarrow(-1,1,0,1)[/latex] = 1[latex]\\cdot[/latex]v True<br>\n- [latex](1,0,-1,0)\\rightarrow(-7,-5,12,25)[/latex] [latex]\\text{---}[/latex] not a multiple False<br>\n- [latex](-1,0,2,2)\\rightarrow(-3,0,6,6)[/latex] = 3[latex]\\cdot[/latex]v True<br>\n- [latex](0,1,-3,0)\\rightarrow(0,3,-9,0)[/latex] = 3[latex]\\cdot[/latex]v True<br><br>\n<b>Answer: Options 1, 3 and 4</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/371893/Gate-cse-2022-question-43#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122117",
+      "sourceId": 1122117,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "Discrete Mathematics",
+      "topic": "Group Theory",
+      "questionType": "MSQ",
+      "question": "Which of the following statements is/are TRUE for a group [latex]G[/latex]?",
+      "options": [
+        "If for all [latex]x,y \\in G, (xy)^2=x^2y^2[/latex], then [latex]G[/latex] is commutative.",
+        "If for all [latex]x \\in G, x^2=1[/latex], then [latex]G[/latex] is commutative. Here, 1 is the identity element of [latex]G[/latex].",
+        "If the order of [latex]G[/latex] is 2 , then [latex]G[/latex] is commutative.",
+        "If [latex]G[/latex] is commutative, then a subgroup of [latex]G[/latex] need not be commutative."
+      ],
+      "correctAnswer": [
+        0,
+        1,
+        2
+      ],
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Checking each statement:<br>- [latex](xy)^2=x^2y^2[/latex] means [latex]xyxy=xxyy[/latex]. Cancel x on the left and y on the right: [latex]yx=xy[/latex] [latex]\\text{---}[/latex] TRUE.<br>\n- [latex]x^2=1[/latex] means every element is its own inverse. Then [latex]xy=(xy)^{-1}=y^{-1}x^{-1}=yx[/latex] [latex]\\text{---}[/latex] TRUE.<br>\n- A group of order 2 is [latex]\\{1,a\\}[/latex], which is cyclic, hence commutative [latex]\\text{---}[/latex] TRUE.<br>\n- Every subgroup of a commutative group is commutative (same operation) [latex]\\text{---}[/latex] FALSE.<br><br>\n<b>Answer: Options 1, 2 and 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/371919/Gate-cse-2022-question-17#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122120",
+      "sourceId": 1122120,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "NAT",
+      "question": "Consider a simple undirected graph of 10 vertices. If the graph is disconnected, then the maximum number of edges it can have is .",
+      "options": [],
+      "correctAnswer": {
+        "min": 36,
+        "max": 36
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "A disconnected graph has at least two components. To keep as many edges as possible, make one component [latex]K_9[/latex] and leave 1 vertex isolated.<br><br>\nEdges [latex]=\\binom{9}{2}=36[/latex] (in general [latex]\\binom{n-1}{2}[/latex]).<br><br>\n<b>Answer: 36</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/371916/Gate-cse-2022-question-20#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122122",
+      "sourceId": 1122122,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "Discrete Mathematics",
+      "topic": "Combination",
+      "questionType": "NAT",
+      "question": "The number of arrangements of six identical balls in three identical bins is ____.",
+      "options": [],
+      "correctAnswer": {
+        "min": 7,
+        "max": 7
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Balls and bins are both identical, so we count partitions of 6 into at most 3 parts:<br>\n6, 5+1, 4+2, 3+3, 4+1+1, 3+2+1, 2+2+2<br><br>\n<b>Answer: 7</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/371914/Gate-cse-2022-question-22#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122126",
+      "sourceId": 1122126,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "Discrete Mathematics",
+      "topic": "Functions",
+      "questionType": "MCQ",
+      "question": "Which one of the following is the closed form for the generating function of the sequence [latex] \\{a_n \\}_{n \\geq 0}[/latex] defined below?<br>[latex]a_n= \\left \\{ \\begin{matrix}\nn+1, &n  \\text{ is odd}  \\\\ \n 1,&  \\text{otherwise}\n \\end{matrix} \\right.[/latex]",
+      "options": [
+        "[latex]\\frac{x(1+x^2)}{(1-x^2)^2}+\\frac{1}{1-x}[/latex]",
+        "[latex]\\frac{x(3-x^2)}{(1-x^2)^2}+\\frac{1}{1-x}[/latex]",
+        "[latex]\\frac{2x}{(1-x^2)^2}+\\frac{1}{1-x}[/latex]",
+        "[latex]\\frac{x}{(1-x^2)^2}+\\frac{1}{1-x}[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Write [latex]a_n=1+b_n[/latex], where [latex]b_n=n[/latex] for odd n and 0 otherwise.<br><br>\n- [latex]\\sum x^n=\\frac{1}{1-x}[/latex]<br>\n- [latex]\\sum_{n\\text{ odd}}x^n=\\frac{x}{1-x^2}[/latex], so [latex]\\sum_{n\\text{ odd}}nx^n=x\\frac{d}{dx}\\left(\\frac{x}{1-x^2}\\right)=x\\cdot\\frac{1+x^2}{(1-x^2)^2}[/latex]<br><br>\n[latex]G(x)=\\frac{x(1+x^2)}{(1-x^2)^2}+\\frac{1}{1-x}[/latex]<br><br>\n<b>Answer: Option 1</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/371910/Gate-cse-2022-question-26#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122127",
+      "sourceId": 1122127,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "Consider a simple undirected unweighted graph with at least three vertices. If [latex]A[/latex] is the adjacency matrix of the graph, then the number of 3-cycles in the graph is given by the trace of",
+      "options": [
+        "[latex]A^3[/latex]",
+        "[latex]A^3[/latex] divided by 2",
+        "[latex]A^3[/latex] divided by 3",
+        "[latex]A^3[/latex] divided by 6"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "[latex](A^3)_{ii}[/latex] = number of closed walks of length 3 starting at vertex i, i.e. triangles through i, each counted twice (two directions).<br><br>\nIn the trace, every triangle appears at each of its 3 vertices [latex]\\times[/latex] 2 directions = 6 times.<br><br>\nNumber of triangles [latex]=\\frac{tr(A^3)}{6}[/latex]<br><br>\n<b>Answer: [latex]A^3[/latex] divided by 6</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/371909/Gate-cse-2022-question-27#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122140",
+      "sourceId": 1122140,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MSQ",
+      "question": "The following simple undirected graph is referred to as the Peterson graph.<br><img src=\"/pyq/images/GATE_CS_20221_q40.jpg\" /><br>Which of the following statements is/are TRUE?",
+      "options": [
+        "The chromatic number of the graph is 3.",
+        "The graph has a Hamiltonian path.",
+        "The following graph is isomorphic to the Peterson graph.<br><img src=\"/pyq/images/GATE_CS_20221_a40.jpg\" /><br>",
+        "The size of the largest independent set of the given graph is 3. (A subset of vertices of a graph form an independent set if no two vertices of the subset are adjacent.)"
+      ],
+      "correctAnswer": [
+        0,
+        1,
+        2
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Petersen graph: 10 vertices, 3-regular, no triangles or 4-cycles.<br><br>\n- Odd cycles (5-cycles) need 3 colours, and 3 are enough [latex]\\rightarrow[/latex] chromatic number 3 [latex]\\text{---}[/latex] TRUE.<br>\n- It has no Hamiltonian cycle, but it does have a Hamiltonian path (outer cycle 4 vertices, then into the star) [latex]\\text{---}[/latex] TRUE.<br>\n- The given graph is also 3-regular on 10 vertices with girth 5, and is a known drawing of the Petersen graph [latex]\\text{---}[/latex] TRUE.<br>\n- The largest independent set has size <b>4</b>, not 3 [latex]\\text{---}[/latex] FALSE.<br><br>\n<b>Answer: Options 1, 2 and 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/371896/Gate-cse-2022-question-40#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122141",
+      "sourceId": 1122141,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "Discrete Mathematics",
+      "topic": "Recurrence",
+      "questionType": "MSQ",
+      "question": "Consider the following recurrence:<br>[latex] \\begin{aligned}\nf(1)&=1; \\\\\nf(2n)&=2f(n)-1, & \\text{for }n \\geq 1; \\\\\nf(2n+1)&=2f(n)+1, & \\text{for }n \\geq 1.\n \\end{aligned}[/latex]<br>Then, which of the following statements is/are TRUE?",
+      "options": [
+        "[latex]f(2^n-1)=2^n-1[/latex]",
+        "[latex]f(2^n)=1[/latex]",
+        "[latex]f(5 * 2^n)=2^{n+1}+1[/latex]",
+        "[latex]f(2^n+1)=2^n+1[/latex]"
+      ],
+      "correctAnswer": [
+        0,
+        1,
+        2
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Compute some values: f(1)=1, f(2)=1, f(3)=3, f(4)=1, f(5)=3, f(6)=5, f(7)=7, f(8)=1, f(10)=5, f(20)=9.<br><br>\n- [latex]f(2^n-1)=2^n-1[/latex]: f(1)=1, f(3)=3, f(7)=7 True (by induction [latex]f(2m+1)=2f(m)+1[/latex])<br>\n- [latex]f(2^n)=1[/latex]: [latex]f(2^n)=2f(2^{n-1})-1=2-1=1[/latex] True<br>\n- [latex]f(5\\cdot2^n)=2^{n+1}+1[/latex]: f(5)=3, f(10)=5, f(20)=9 True<br>\n- [latex]f(2^n+1)=2^n+1[/latex]: f(5)=3 [latex]\\ne[/latex] 5 False<br><br>\n<b>Answer: Options 1, 2 and 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/371895/Gate-cse-2022-question-41#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2022-1122142",
+      "sourceId": 1122142,
+      "year": 2022,
+      "set": null,
+      "exam": "GATE CSE 2022",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MSQ",
+      "question": "Which of the properties hold for the adjacency matrix [latex]A[/latex] of a simple undirected unweighted graph having [latex]n[/latex] vertices?",
+      "options": [
+        "The diagonal entries of [latex]A^2[/latex] are the degrees of the vertices of the graph.",
+        "If the graph is connected, then none of the entries of [latex]A^{n-1}+I_n[/latex]can be zero.",
+        "If the sum of all the elements of [latex]A[/latex] is at most 2(n-1), then the graph must be acyclic.",
+        "If there is at least a 1 in each of A's rows and columns, then the graph must be connected."
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Checking each statement:<br>- [latex](A^2)_{ii}=\\sum_k a_{ik}a_{ki}[/latex] = number of neighbours of i = degree [latex]\\text{---}[/latex] TRUE.<br>\n- Path 1-2-3 (n = 3): [latex]A^2+I[/latex] has entry (1, 2) = 0, since there is no walk of length exactly 2 from 1 to 2 [latex]\\text{---}[/latex] FALSE.<br>\n- Sum of entries [latex]\\le2(n-1)[/latex] means at most [latex]n-1[/latex] edges. A triangle plus an isolated vertex (n = 4, 3 edges) still has a cycle [latex]\\text{---}[/latex] FALSE.<br>\n- Two disjoint edges on 4 vertices: every row has a 1, but the graph is disconnected [latex]\\text{---}[/latex] FALSE.<br><br>\n<b>Answer: The diagonal entries of [latex]A^2[/latex] are the degrees of the vertices</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2022",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/371894/Gate-cse-2022-question-42#a_list_title"
+      }
+    }
+  ]
+}

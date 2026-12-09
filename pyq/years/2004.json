@@ -1,0 +1,479 @@
+{
+  "year": 2004,
+  "status": "available",
+  "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+  "sets": [],
+  "totalQuestions": 17,
+  "totalMarks": 17,
+  "subjectCounts": {
+    "Engineering Mathematics": 5,
+    "Discrete Mathematics": 12,
+    "General Aptitude": 0
+  },
+  "typeCounts": {
+    "MCQ": 17,
+    "MSQ": 0,
+    "NAT": 0
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2004-1104126",
+      "sourceId": 1104126,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "The number of different n x n symmetric matrices with each element being either 0 or 1 is : (Note:\npower (2,x) is same as [latex]2^{x}[/latex])",
+      "options": [
+        "power (2,n)",
+        "power (2,[latex]n^{2}[/latex])",
+        "power (2,[latex](n^{2}+n)/2[/latex])",
+        "power (2,[latex](n^{2}-n)/2[/latex])"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/1023/gate2004-26#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104127",
+      "sourceId": 1104127,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Let A,B,C,D be n x n matrices, each with non-zero determinant. If ABCD=I, then [latex]B^{-1}[/latex] is",
+      "options": [
+        "[latex]D^{-1}C^{-1}A^{-1}[/latex]",
+        "CDA",
+        "ADC",
+        "Does not necessarily exist"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/1024/gate2004-27#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104171",
+      "sourceId": 1104171,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "How many solutions does the following system of linear equations have?<br><br>\n-x + 5y = -1 <br>\nx - y = 2 <br>\nx + 3y = 3 <br>",
+      "options": [
+        "infinitely many",
+        "two distinct solutions",
+        "unique",
+        "none"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/1065/gate2004-71#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104176",
+      "sourceId": 1104176,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "In an M x N matrix such that all non-zero entries are covered in a rows and b columns. Then the\nmaximum number of non-zero entries, such that no two are on the same row or column, is",
+      "options": [
+        "[latex]\\leq[/latex] a+b",
+        "[latex]\\leq[/latex] max{a,b}",
+        "[latex]\\leq[/latex] min{M-a,N-b}",
+        "[latex]\\leq[/latex] min{a,b}"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/1070/gate2004-76#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104180",
+      "sourceId": 1104180,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "A point is randomly selected with uniform probability in the X-Y plane within the rectangle with corners at (0,0), (1,0), (1,2) and (0,2). If p is the length of the position vector of the point, the expected value of [latex]p^{2}[/latex] is",
+      "options": [
+        "2/3",
+        "1",
+        "4/3",
+        "5/3"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/1074/gate2004-80#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104123",
+      "sourceId": 1104123,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Identify the correct translation into logical notation of the following assertion. <br><br> Some boys in the class\nare taller than all the girls <br><br>\nNote: taller (x, y) is true if x is taller than y.",
+      "options": [
+        "[latex](\\exists x)(boy(x)\\rightarrow \\forall (y)(girl(y)\\wedge taller(x,y)))[/latex]",
+        "[latex](\\exists x)(boy(x)\\wedge \\forall (y)(girl(y)\\wedge taller(x,y)))[/latex]",
+        "[latex](\\exists x)(boy(x)\\rightarrow \\forall (y)(girl(y)\\rightarrow taller(x,y)))[/latex]",
+        "[latex](\\exists x)(boy(x)\\wedge \\forall (y)(girl(y)\\rightarrow taller(x,y)))[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1020/gate2004-23#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104124",
+      "sourceId": 1104124,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Discrete Mathematics",
+      "topic": "Relation",
+      "questionType": "MCQ",
+      "question": "Consider the binary relation: <br><br>\nS = {(x, y)|y = x + 1 and x, y [latex]\\in[/latex] {0, 1, 2,...}} <br><br>\nThe reflexive transitive closure of S is",
+      "options": [
+        "{(x, y)|y [latex]\\gt[/latex] x and x, y [latex]\\in[/latex] {0, 1, 2,...}}",
+        "{(x, y)|y [latex]\\geq[/latex] x and x, y [latex]\\in[/latex] {0, 1, 2,...}}",
+        "{(x, y)|y [latex]\\lt[/latex] x and x, y [latex]\\in[/latex] {0, 1, 2,...}}",
+        "{(x, y)|y [latex]\\leq[/latex] x and x, y [latex]\\in[/latex] {0, 1, 2,...}}"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1021/gate2004-24#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104125",
+      "sourceId": 1104125,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "If a fair coin is tossed four times. What is the probability that two heads and two tails will result?",
+      "options": [
+        "3/8",
+        "1/2",
+        "5/8",
+        "2/4"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1022/gate2004-25#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104170",
+      "sourceId": 1104170,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "The following propositional statement is [latex](P\\rightarrow (Q\\vee R))\\rightarrow ((P\\vee Q)\\rightarrow R)[/latex]",
+      "options": [
+        "satisfiable but not valid",
+        "valid",
+        "a contradiction",
+        "none of the above"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1064/gate2004-70#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104172",
+      "sourceId": 1104172,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Discrete Mathematics",
+      "topic": "Group Theory",
+      "questionType": "MCQ",
+      "question": "The following is the incomplete operation table of a 4-element group.  <br><img src=\"/pyq/images/GATE_CS_20041_q72.jpg\"/> <br> The last row of the table is",
+      "options": [
+        "caeb",
+        "cbae",
+        "cbea",
+        "ceab"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1066/gate2004-72#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104173",
+      "sourceId": 1104173,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Discrete Mathematics",
+      "topic": "Lattice",
+      "questionType": "MCQ",
+      "question": "The inclusion of which of the following sets into <br><br>\nS = {{1, 2}, {1, 2, 3}, {1, 3, 5}, {1, 2, 4}, {1, 2, 3, 4, 5}} <br><br>\nis necessary and sufficient to make S a complete lattice under the partial order defined by set\ncontainment?",
+      "options": [
+        "{1}",
+        "{1}, {2, 3}",
+        "{1}, {1, 3}",
+        "{1}, {1, 3}, {1, 2, 3, 4}, {1, 2, 3, 5}"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1067/gate2004-73#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104174",
+      "sourceId": 1104174,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "An examination paper has 150 multiple choice questions of one mark each, with each question having\nfour choices. Each incorrect answer fetches -0.25 marks. Suppose 1000 students choose all their\nanswers randomly with uniform probability. The sum total of the expected marks obtained by all\nthese students is",
+      "options": [
+        "0",
+        "2550",
+        "7525",
+        "9375"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1068/gate2004-74#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104175",
+      "sourceId": 1104175,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Discrete Mathematics",
+      "topic": "Combination",
+      "questionType": "MCQ",
+      "question": "Mala has a colouring book in which each English letter is drawn two times. She wants to paint each of\nthese 52 prints with one of k colours, such that he colour pairs used to colour any two letters are\ndifferent. Both prints of a letter can also be coloured with the same colour. What is the minimum\nvalue of k that satisfies this requirement?",
+      "options": [
+        "9",
+        "8",
+        "7",
+        "6"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1069/gate2004-75#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104177",
+      "sourceId": 1104177,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "The minimum number of colours required to colour the following graph, such that no two adjacent\nvertices are assigned the same colour, is <br><img src=\"/pyq/images/GATE_CS_20041_q77.jpg\"/>",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1071/gate2004-77#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104178",
+      "sourceId": 1104178,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "Two n bit binary strings, S1 and S2, are chosen randomly with uniform probability. The probability that the Hamming distance between these strings (the number of bit positions where the two strings differ) is equal to d is",
+      "options": [
+        "[latex]^nC_d/2^{n}[/latex]",
+        "[latex]^nC_d/2^{d}[/latex]",
+        "[latex]d/2^{n}[/latex]",
+        "[latex]1/2^{d}[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1072/gate2004-78#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104179",
+      "sourceId": 1104179,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "How many graphs on n labeled vertices exist which have at least [latex]\\frac{(n^{2}-3n)}{2}[/latex] edges ?",
+      "options": [
+        "[latex]^{(n^{2}-n)/2}C_{(n^{2}-3n)/2}[/latex]",
+        "[latex]\\sum_{k=0}^{(n^{2}-3n)/2}(n^{2}-3n)/2[/latex]",
+        "[latex]^{(n^{2}-n)/2}C_{n}[/latex]",
+        "[latex]\\sum_{k=0}^{n} {^{(n^{2}-n)/2}C_{k}}[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1073/gate2004-79#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2004-1104181",
+      "sourceId": 1104181,
+      "year": 2004,
+      "set": null,
+      "exam": "GATE CSE 2004",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "Let G1=(V, E1) and G2=(V, E2) be connected graphs on the same vertex set V with more than two vertices. If G1[latex]\\cap[/latex]G2 = (V, E1[latex]\\cap[/latex]E2) is not a connected graph, then the graph G1[latex]\\cup[/latex]G2 = (V, E1[latex]\\cup[/latex]E2)",
+      "options": [
+        "cannot have a cut vertex",
+        "must have a cycle",
+        "must have a cut-edge (bridge)",
+        "has chromatic number strictly greater than those of G1 and G2"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2004",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1075/gate2004-81#a_list"
+      }
+    }
+  ]
+}

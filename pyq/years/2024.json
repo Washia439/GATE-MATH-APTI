@@ -1,0 +1,1107 @@
+{
+  "year": 2024,
+  "status": "available",
+  "note": null,
+  "sets": [
+    "SET-1",
+    "SET-2"
+  ],
+  "totalQuestions": 40,
+  "totalMarks": 60,
+  "subjectCounts": {
+    "Engineering Mathematics": 5,
+    "Discrete Mathematics": 15,
+    "General Aptitude": 20
+  },
+  "typeCounts": {
+    "MCQ": 28,
+    "MSQ": 6,
+    "NAT": 6
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2024-set-1-1124156",
+      "sourceId": 1124156,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "If '[latex] \\rightarrow [/latex]' denotes increasing order of intensity, then the meaning of the words\n[dry [latex] \\rightarrow [/latex] arid [latex] \\rightarrow [/latex] parched] is analogous to [diet [latex] \\rightarrow [/latex] fast [latex] \\rightarrow [/latex] _____].\n<br>\nWhich one of the given options is appropriate to fill the blank?",
+      "options": [
+        "starve",
+        "reject",
+        "feast",
+        "deny"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "dry [latex]\\rightarrow[/latex] arid [latex]\\rightarrow[/latex] parched: increasing degree of lack of water.<br>\ndiet [latex]\\rightarrow[/latex] fast [latex]\\rightarrow[/latex] ___ : increasing degree of not eating. Next stronger level is <b>starve</b>.<br><br>\n(reject, feast, deny do not fit the scale.)<br><br>\n<b>Answer: starve</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422786/gate-cse-2024-set-1-ga-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124157",
+      "sourceId": 1124157,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "If two distinct non-zero real variables [latex] x [/latex] and [latex] y [/latex] are such that [latex] (x+y) [/latex] is proportional to [latex] (x-y) [/latex] then the value of [latex] \\frac{x}{y} [/latex]",
+      "options": [
+        "depends on [latex] x y [/latex]",
+        "depends only on [latex] x [/latex] and not on [latex] y [/latex]",
+        "depends only on [latex] y [/latex] and not on [latex] x [/latex]",
+        "is a constant"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]x+y=k(x-y)[/latex] for a constant [latex]k[/latex].<br><br>\n[latex]x+y=kx-ky\\Rightarrow y(1+k)=x(k-1)\\Rightarrow\\dfrac{x}{y}=\\dfrac{k+1}{k-1}[/latex]<br><br>\nThis depends only on [latex]k[/latex], so it is a constant.<br><br>\n<b>Answer: is a constant</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422785/gate-cse-2024-set-1-ga-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124158",
+      "sourceId": 1124158,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Consider the following sample of numbers:<br><br>\n9, 18, 11, 14, 15, 17, 10, 69, 11, 13<br><br>\nThe median of the sample is",
+      "options": [
+        "13.5",
+        "14",
+        "11",
+        "18.7"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Sorted: 9, 10, 11, 11, 13, 14, 15, 17, 18, 69 (10 numbers).<br><br>\nMedian = average of the 5th and 6th values [latex]=\\dfrac{13+14}{2}=13.5[/latex]<br><br>\n<b>Answer: 13.5</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422784/gate-cse-2024-set-1-ga-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124159",
+      "sourceId": 1124159,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The number of coins of Rs. 1, Rs. 5, and Rs. 10 denominations that a person has are in the\nratio 5:3:13. Of the total amount, the percentage of money in Rs. 5 coins is",
+      "options": [
+        "[latex] 21\\%[/latex]",
+        "[latex]14 \\frac{2}{7} \\% [/latex]",
+        "[latex] 10\\%[/latex]",
+        "[latex] 30\\%[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Let coins be [latex]5k,3k,13k[/latex].<br>\nMoney: Rs.1 [latex]\\rightarrow[/latex] [latex]5k[/latex], Rs.5 [latex]\\rightarrow[/latex] [latex]15k[/latex], Rs.10 [latex]\\rightarrow[/latex] [latex]130k[/latex]. Total [latex]=150k[/latex].<br><br>\nShare of Rs.5 coins [latex]=\\dfrac{15k}{150k}\\times100=10\\%[/latex]<br><br>\n<b>Answer: 10%</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422783/gate-cse-2024-set-1-ga-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124160",
+      "sourceId": 1124160,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "For positive non-zero real variables [latex] p [/latex] and [latex] q [/latex], if\n<br> [latex]\n\\log \\left(p^2+q^2\\right)=\\log p+\\log q+2 \\log 3 \\text {, }\n [/latex] <br>\nthen, the value of [latex] \\frac{p^4+q^4}{p^2 q^2} [/latex] is",
+      "options": [
+        "79",
+        "81",
+        "9",
+        "83"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]\\log(p^2+q^2)=\\log(9pq)\\Rightarrow p^2+q^2=9pq[/latex]<br><br>\nSquaring: [latex]p^4+q^4+2p^2q^2=81p^2q^2\\Rightarrow p^4+q^4=79p^2q^2[/latex]<br><br>\n[latex]\\dfrac{p^4+q^4}{p^2q^2}=79[/latex]<br><br>\n<b>Answer: 79</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422782/gate-cse-2024-set-1-ga-5#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124161",
+      "sourceId": 1124161,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "In the given text, the blanks are numbered (i)-(iv). Select the best match for all the\nblanks.  <br>\nSteve was advised to keep his head ___(i)___ before heading __(ii)__ to bat;\nfor, while he had a head __(iii)__ batting, he could only do so with a cool head\ns __(iv)__ his shoulders",
+      "options": [
+        "(i) down (ii) down (iii) on (iv) for",
+        "(i) on (ii) down (iii) for (iv) on",
+        "(i) down (ii) out (iii) for (iv) on",
+        "(i) on (ii) out (iii) on (iv) for"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Meaning of each phrase:<br>- keep his head <b>down</b> [latex]\\text{---}[/latex] stay low-profile / focused<br>\n- heading <b>out</b> to bat [latex]\\text{---}[/latex] going out to the pitch<br>\n- a head <b>for</b> batting [latex]\\text{---}[/latex] natural talent for it<br>\n- a cool head <b>on</b> his shoulders [latex]\\text{---}[/latex] sensible and calm<br><br>\n<b>Answer: (i) down (ii) out (iii) for (iv) on</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422781/gate-cse-2024-set-1-ga-6#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124162",
+      "sourceId": 1124162,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A rectangular paper sheet of dimensions 54cm x 4cm is taken. The two longer\nedges of the sheet are joined together to create a cylindrical tube. A cube whose\nsurface area is equal to the area of the sheet is also taken.<br>\nThen, the ratio of the volume of the cylindrical tube to the volume of the cube is",
+      "options": [
+        "[latex]1/\\pi[/latex]",
+        "[latex]2/\\pi[/latex]",
+        "[latex]3/\\pi[/latex]",
+        "[latex]4/\\pi[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Joining the longer (54 cm) edges gives a tube of height 54 and circumference 4.<br>\n[latex]2\\pi r=4\\Rightarrow r=\\dfrac{2}{\\pi}[/latex], [latex]V_{cyl}=\\pi r^2h=\\pi\\cdot\\dfrac{4}{\\pi^2}\\cdot54=\\dfrac{216}{\\pi}[/latex]<br><br>\nCube: [latex]6a^2=54\\times4=216\\Rightarrow a=6[/latex], [latex]V_{cube}=216[/latex]<br><br>\nRatio [latex]=\\dfrac{216/\\pi}{216}=\\dfrac{1}{\\pi}[/latex]<br><br>\n<b>Answer: [latex]1/\\pi[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422780/gate-cse-2024-set-1-ga-7#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124163",
+      "sourceId": 1124163,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The pie chart presents the percentage contribution of different macronutrients to a\ntypical 2,000 kcal diet of a person.<br><img src=\"/pyq/images/GATE_CS_20241_q63.webp\" /><br>\nThe typical energy density (kcal/g) of these macronutrients is given in the table.\n<br>[latex]\n\\begin{array}{|l|c|}\n\\hline Macronutrient & Energy density (kcal/g) \\\\\n\\hline Carbohydrates &4\\\\\n\\hline Proteins &4 \\\\\n\\hline Unsaturated fat &9 \\\\\n\\hline Saturated fat &9 \\\\\n\\hline Trans fat &9 \\\\\n\\hline\n\\end{array}[/latex]<br>\n\nThe total fat (all three types), in grams, this person consumes is",
+      "options": [
+        "44.4",
+        "77.8",
+        "100",
+        "3600"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "From the pie chart, fats = unsaturated 20% + saturated 20% + trans 5% = 45%.<br><br>\nEnergy from fat [latex]=0.45\\times2000=900[/latex] kcal.<br>\nAll fats give 9 kcal/g, so fat [latex]=900/9=100[/latex] g.<br><br>\n<b>Answer: 100</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422779/gate-cse-2024-set-1-ga-8#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124164",
+      "sourceId": 1124164,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A rectangular paper of 20cm x 8cm is folded 3 times. Each fold is made along the\nline of symmetry, which is perpendicular to its long edge. The perimeter of the final\nfolded sheet (in cm) is",
+      "options": [
+        "18",
+        "24",
+        "20",
+        "21"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Each fold halves the current <b>longer</b> side.<br><br>\n- 20 [latex]\\times[/latex] 8 [latex]\\rightarrow[/latex] fold [latex]\\rightarrow[/latex] 10 [latex]\\times[/latex] 8<br>\n- 10 [latex]\\times[/latex] 8 [latex]\\rightarrow[/latex] fold [latex]\\rightarrow[/latex] 5 [latex]\\times[/latex] 8 (now 8 is the longer side)<br>\n- 5 [latex]\\times[/latex] 8 [latex]\\rightarrow[/latex] fold [latex]\\rightarrow[/latex] 5 [latex]\\times[/latex] 4<br><br>\nPerimeter [latex]=2(5+4)=18[/latex] cm.<br><br>\n<b>Answer: 18</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422778/gate-cse-2024-set-1-ga-9#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124165",
+      "sourceId": 1124165,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The least number of squares to be added in the figure to make AB a line of\nsymmetry is <br><img src=\"/pyq/images/GATE_CS_20241_q65.webp\" /><br>",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "For AB to be a line of symmetry, every square must have its mirror image on the other side of AB.<br><br>\n- Left figure: 1 square above AB and 2 squares below (one just below the line on the left, one two rows down on the right). None of them has its mirror image [latex]\\rightarrow[/latex] add 3.<br>\n- Right figure: 3 squares, all below AB [latex]\\rightarrow[/latex] add their 3 mirror images above.<br><br>\nTotal [latex]=3+3=6[/latex]<br><br>\n<b>Answer: 6</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422777/gate-cse-2024-set-1-ga-10#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124102",
+      "sourceId": 1124102,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "The product of all eigenvalues of the matrix [latex]\\begin{bmatrix}\n1 & 2 & 3\\\\ \n4 & 5 &6 \\\\ \n7 &8  & 9\n\\end{bmatrix}[/latex] is",
+      "options": [
+        "[latex]-1[/latex]",
+        "[latex]0[/latex]",
+        "[latex]1[/latex]",
+        "[latex]2[/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Product of all eigenvalues [latex]=\\det(A)[/latex].<br><br>\n[latex]\\det(A)=1(45-48)-2(36-42)+3(32-35)=-3+12-9=0[/latex]<br><br>\n(Quick check: [latex]R_1+R_3=2R_2[/latex], so the rows are dependent and the matrix is singular.)<br><br>\n<b>Answer: 0</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/422840/gate-cse-2024-set-1-question-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124139",
+      "sourceId": 1124139,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MSQ",
+      "question": "Let [latex] A [/latex] be any [latex] n \\times m [/latex] matrix, where [latex] m > n [/latex]. Which of the following statements is/are TRUE about the system of linear equations [latex] A x=0 [/latex] ?",
+      "options": [
+        "There exist at least [latex] m-n [/latex] linearly independent solutions to this system",
+        "There exist [latex] m-n [/latex] linearly independent vectors such that every solution is a linear combination of these vectors",
+        "There exists a non-zero solution in which at least [latex] m-n [/latex] variables are 0",
+        "There exists a solution in which at least [latex] n [/latex] variables are non-zero"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "[latex]rank(A)\\le n \\lt m[/latex], so the solution space has dimension [latex]m-rank(A)\\ge m-n[/latex].<br><br>\n- At least [latex]m-n[/latex] linearly independent solutions [latex]\\text{---}[/latex] TRUE.<br>\n- \"[latex]m-n[/latex] vectors span every solution\" fails when the dimension is larger, e.g. A = zero matrix (dimension m) [latex]\\text{---}[/latex] FALSE.<br>\n- [latex]A=[1\\;\\;1][/latex] ([latex]n=1,m=2[/latex]): solutions are [latex]t(1,-1)[/latex]; no non-zero solution has a zero entry, though [latex]m-n=1[/latex] [latex]\\text{---}[/latex] FALSE.<br>\n- [latex]A=\\begin{bmatrix}1&0&0\\\\0&1&0\\end{bmatrix}[/latex]: solutions [latex](0,0,t)[/latex] have only 1 non-zero variable [latex]\\lt n=2[/latex] [latex]\\text{---}[/latex] FALSE.<br><br>\n<b>Answer: There exist at least [latex]m-n[/latex] linearly independent solutions</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/422803/gate-cse-2024-set-1-question-39#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124101",
+      "sourceId": 1124101,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Functions",
+      "questionType": "MCQ",
+      "question": "Let [latex]f: \\mathbb{R} \\rightarrow \\mathbb{R} [/latex] be a function such that [latex]f(x)=\\max \\left\\{x, x^3\\right\\}, x \\in \\mathbb{R} [/latex], where [latex]\\mathbb{R} [/latex] is the set of all real numbers. The set of all points where [latex]f(x) [/latex] is NOT differentiable is",
+      "options": [
+        "[latex]-1,1,2 [/latex]",
+        "[latex]-2,-1,1 [/latex]",
+        "[latex]0,1 [/latex]",
+        "[latex]-1,0,1[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Compare [latex]x[/latex] and [latex]x^3[/latex]: they are equal at [latex]x=-1,0,1[/latex]. So\n[latex]f(x)=x[/latex] for [latex]x\\le -1[/latex], [latex]x^3[/latex] on [latex][-1,0][/latex], [latex]x[/latex] on [latex][0,1][/latex], [latex]x^3[/latex] for [latex]x\\ge1[/latex].<br><br>\nAt every switching point the two pieces have different slopes ([latex]\\frac{d}{dx}x=1[/latex], [latex]\\frac{d}{dx}x^3=3x^2[/latex]):<br>\n- [latex]x=-1[/latex]: slopes [latex]1[/latex] and [latex]3[/latex] [latex]\\rightarrow[/latex] corner<br>\n- [latex]x=0[/latex]: slopes [latex]0[/latex] and [latex]1[/latex] [latex]\\rightarrow[/latex] corner<br>\n- [latex]x=1[/latex]: slopes [latex]1[/latex] and [latex]3[/latex] [latex]\\rightarrow[/latex] corner<br><br>\nEverywhere else [latex]f[/latex] is a polynomial, hence differentiable.<br><br>\n<b>Answer: [latex]\\{-1,0,1\\}[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422841/gate-cse-2024-set-1-question-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124104",
+      "sourceId": 1124104,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "Consider a permutation sampled uniformly at random from the set of all permutations of [latex]\\{1,2,3, \\cdots, n\\} [/latex] for some [latex]n \\geq 4 [/latex]. Let [latex]X [/latex] be the event that 1 occurs before 2 in the permutation, and [latex]Y [/latex] the event that 3 occurs before 4 . Which one of the following statements is TRUE?",
+      "options": [
+        "The events [latex]X [/latex] and [latex]Y [/latex] are mutually exclusive",
+        "The events [latex]X [/latex] and [latex]Y [/latex] are independent",
+        "Either event [latex]X [/latex] or [latex]Y [/latex] must occur",
+        "Event [latex]X [/latex] is more likely than event [latex]Y [/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "By symmetry, 1 is before 2 in half of all permutations, so [latex]P(X)=\\frac12[/latex]; similarly [latex]P(Y)=\\frac12[/latex].<br><br>\nThe relative order of {1,2} and the relative order of {3,4} involve different elements, and all 4 combinations (12/21 with 34/43) are equally likely, so [latex]P(X\\cap Y)=\\frac14=P(X)P(Y)[/latex] [latex]\\rightarrow[/latex] <b>independent</b>.<br><br>\n- Not mutually exclusive: 1 2 3 4 [latex]\\ldots[/latex] satisfies both.<br>\n- Neither must occur: 2 1 4 3 [latex]\\ldots[/latex] satisfies none.<br>\n- Equally likely, so X is not more likely than Y.<br><br>\n<b>Answer: X and Y are independent</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422838/gate-cse-2024-set-1-question-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124117",
+      "sourceId": 1124117,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MSQ",
+      "question": "Let [latex]A [/latex] and [latex]B [/latex] be two events in a probability space with [latex]P(A)=0.3, P(B)=0.5 [/latex], and [latex]P(A \\cap B)=0.1 [/latex]. Which of the following statements is/are TRUE?",
+      "options": [
+        "The two events [latex]A [/latex] and [latex]B [/latex] are independent",
+        "[latex]P(A \\cup B)=0.7[/latex]",
+        "[latex]P\\left(A \\cap B^c\\right)=0.2 [/latex], where [latex]B^c [/latex] is the complement of the event [latex]B [/latex]",
+        "[latex]P\\left(A^c \\cap B^c\\right)=0.4 [/latex], where [latex]A^c [/latex] and [latex]B^c [/latex] are the complements of the events [latex]A [/latex] and [latex]B [/latex], respectively"
+      ],
+      "correctAnswer": [
+        1,
+        2
+      ],
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Checking each statement:<br>- Independence: [latex]P(A)P(B)=0.15\\ne0.1[/latex] [latex]\\text{---}[/latex] FALSE.<br>\n- [latex]P(A\\cup B)=0.3+0.5-0.1=0.7[/latex] [latex]\\text{---}[/latex] TRUE.<br>\n- [latex]P(A\\cap B^c)=P(A)-P(A\\cap B)=0.3-0.1=0.2[/latex] [latex]\\text{---}[/latex] TRUE.<br>\n- [latex]P(A^c\\cap B^c)=1-P(A\\cup B)=0.3\\ne0.4[/latex] [latex]\\text{---}[/latex] FALSE.<br><br>\n<b>Answer: [latex]P(A\\cup B)=0.7[/latex] and [latex]P(A\\cap B^c)=0.2[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422825/gate-cse-2024-set-1-question-17#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124122",
+      "sourceId": 1124122,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Functions",
+      "questionType": "NAT",
+      "question": "Let [latex]A [/latex] and [latex]B [/latex] be non-empty finite sets such that there exist one-to-one and onto functions (i) from [latex]A [/latex] to [latex]B [/latex] and (ii) from [latex]A \\times A [/latex] to [latex]A \\cup B [/latex]. The number of possible values of [latex]|A| [/latex] is ___",
+      "options": [],
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Bijection [latex]A\\to B[/latex] [latex]\\Rightarrow[/latex] [latex]|A|=|B|=n[/latex].<br>\nBijection [latex]A\\times A\\to A\\cup B[/latex] [latex]\\Rightarrow[/latex] [latex]n^2=|A\\cup B|[/latex].<br><br>\nBut [latex]n\\le|A\\cup B|\\le 2n[/latex], so [latex]n\\le n^2\\le 2n[/latex] [latex]\\Rightarrow[/latex] [latex]n\\le2[/latex].<br><br>\n- [latex]n=1[/latex]: [latex]A=B[/latex], [latex]|A\\cup B|=1=1^2[/latex] True<br>\n- [latex]n=2[/latex]: take A and B disjoint, [latex]|A\\cup B|=4=2^2[/latex] True<br><br>\nSo [latex]|A|\\in\\{1,2\\}[/latex].<br><br>\n<b>Answer: 2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422820/gate-cse-2024-set-1-question-22#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124135",
+      "sourceId": 1124135,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MSQ",
+      "question": "Let [latex] G [/latex] be a directed graph and [latex] T [/latex] a depth first search (DFS) spanning tree in [latex] G [/latex] that is rooted at a vertex [latex] v [/latex]. Suppose [latex] T [/latex] is also a breadth first search (BFS) tree in [latex] G [/latex], rooted at [latex] v [/latex]. Which of the following statements is/are TRUE for every such graph [latex] G [/latex] and tree [latex] T [/latex] ?",
+      "options": [
+        "There are no back-edges in [latex] G [/latex] with respect to the tree [latex] T [/latex]",
+        "There are no cross-edges in [latex] G [/latex] with respect to the tree [latex] T [/latex]",
+        "There are no forward-edges in [latex] G [/latex] with respect to the tree [latex] T [/latex]",
+        "The only edges in [latex] G [/latex] are the edges in [latex] T [/latex]"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "In a BFS tree, every edge [latex]u\\rightarrow w[/latex] of G satisfies [latex]level(w)\\le level(u)+1[/latex].<br><br>\nA <b>forward edge</b> goes from [latex]u[/latex] to a non-child descendant [latex]w[/latex], so [latex]level(w)\\ge level(u)+2[/latex] [latex]\\text{---}[/latex] this contradicts BFS. Hence there are no forward edges [latex]\\text{---}[/latex] TRUE.<br><br>\nThe others can fail:<br>\n- Back edge: G = {v[latex]\\rightarrow[/latex]a, a[latex]\\rightarrow[/latex]v}. Tree {v[latex]\\rightarrow[/latex]a} is both DFS and BFS tree; a[latex]\\rightarrow[/latex]v is a back edge.<br>\n- Cross edge: G = {v[latex]\\rightarrow[/latex]a, v[latex]\\rightarrow[/latex]b, b[latex]\\rightarrow[/latex]a}. DFS visits a then b; b[latex]\\rightarrow[/latex]a is a cross edge, and the tree is also the BFS tree.<br>\n- So G can also have edges outside T.<br><br>\n<b>Answer: There are no forward-edges in G with respect to T</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422807/gate-cse-2024-set-1-question-35#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124141",
+      "sourceId": 1124141,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MSQ",
+      "question": "The chromatic number of a graph is the minimum number of colours used in a proper colouring of the graph. Let [latex] G [/latex] be any graph with [latex] n [/latex] vertices and chromatic number [latex] k [/latex]. Which of the following statements is/are always TRUE?",
+      "options": [
+        "[latex]G[/latex] contains a complete subgraph with [latex]k[/latex] vertices",
+        "[latex]G[/latex] contains an independent set of size at least [latex]n/k[/latex]",
+        "[latex]G[/latex] contains at least [latex]k(k - 1)/2[/latex] edges",
+        "[latex]G[/latex] contains a vertex of degree at least [latex]k[/latex]"
+      ],
+      "correctAnswer": [
+        1,
+        2
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Checking each statement:<br>- Complete subgraph of size k: FALSE. The 5-cycle [latex]C_5[/latex] has [latex]\\chi=3[/latex] but no triangle.<br>\n- Independent set of size [latex]\\ge n/k[/latex]: TRUE. The k colour classes are independent sets covering n vertices, so the largest has at least [latex]n/k[/latex] vertices.<br>\n- At least [latex]k(k-1)/2[/latex] edges: TRUE. In a minimum colouring, every pair of colour classes must have an edge between them (otherwise merge the two classes and use [latex]k-1[/latex] colours). That gives [latex]\\binom{k}{2}[/latex] edges.<br>\n- Vertex of degree [latex]\\ge k[/latex]: FALSE. [latex]K_k[/latex] has [latex]\\chi=k[/latex] but every degree is [latex]k-1[/latex].<br><br>\n<b>Answer: Options 2 and 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422801/gate-cse-2024-set-1-question-41#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124142",
+      "sourceId": 1124142,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Group Theory",
+      "questionType": "MSQ",
+      "question": "Consider the operators [latex] \\diamond [/latex] and [latex] \\square [/latex] defined by [latex] a \\diamond b=a+2 b, a \\square b=a b [/latex], for positive integers. Which of the following statements is/are TRUE?",
+      "options": [
+        "Operator [latex] \\diamond [/latex] obeys the associative law",
+        "Operator [latex] \\square [/latex] obeys the associative law",
+        "Operator [latex] \\diamond [/latex] over the operator [latex] \\square [/latex] obeys the distributive law",
+        "Operator [latex] \\square [/latex] over the operator [latex] \\diamond [/latex] obeys the distributive law"
+      ],
+      "correctAnswer": [
+        1,
+        3
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Checking each statement:<br>- [latex]\\diamond[/latex] associative? [latex](a\\diamond b)\\diamond c=a+2b+2c[/latex], [latex]a\\diamond(b\\diamond c)=a+2b+4c[/latex] [latex]\\rightarrow[/latex] NO.<br>\n- [latex]\\square[/latex] is ordinary multiplication [latex]\\rightarrow[/latex] associative, YES.<br>\n- [latex]\\diamond[/latex] over [latex]\\square[/latex]: [latex]a\\diamond(b\\square c)=a+2bc[/latex], but [latex](a\\diamond b)\\square(a\\diamond c)=(a+2b)(a+2c)[/latex]. For [latex]a=b=c=1[/latex]: 3 vs 9 [latex]\\rightarrow[/latex] NO.<br>\n- [latex]\\square[/latex] over [latex]\\diamond[/latex]: [latex]a\\square(b\\diamond c)=a(b+2c)=ab+2ac=(a\\square b)\\diamond(a\\square c)[/latex] [latex]\\rightarrow[/latex] YES.<br><br>\n<b>Answer: [latex]\\square[/latex] is associative; [latex]\\square[/latex] distributes over [latex]\\diamond[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422800/gate-cse-2024-set-1-question-42#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124150",
+      "sourceId": 1124150,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "NAT",
+      "question": "The number of edges present in the forest generated by the DFS traversal of an undirected graph [latex] G [/latex] with 100 vertices is 40 . The number of connected components in [latex] G [/latex] is ____",
+      "options": [],
+      "correctAnswer": {
+        "min": 60,
+        "max": 60
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "DFS produces one tree per connected component. A tree with [latex]k[/latex] vertices has [latex]k-1[/latex] edges, so a forest with [latex]n[/latex] vertices and [latex]c[/latex] trees has [latex]n-c[/latex] edges.<br><br>\n[latex]100-c=40\\Rightarrow c=60[/latex]<br><br>\n<b>Answer: 60</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422792/gate-cse-2024-set-1-question-50#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-1-1124153",
+      "sourceId": 1124153,
+      "year": 2024,
+      "set": "SET-1",
+      "exam": "GATE CSE 2024 SET-1",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "A bag contains 10 red balls and 15 blue balls. Two balls are drawn randomly without replacement. Given that the first ball drawn is red, the probability (rounded off to 3 decimal places) that both balls drawn are red is ____",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.37,
+        "max": 0.38
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Given the first ball is red, 9 red and 15 blue (24 balls) remain. Both are red iff the second is red:<br><br>\n[latex]P=\\dfrac{P(\\text{both red})}{P(\\text{first red})}=\\dfrac{\\frac{10}{25}\\cdot\\frac{9}{24}}{\\frac{10}{25}}=\\dfrac{9}{24}=0.375[/latex]<br><br>\n<b>Answer: 0.375</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-1",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422789/gate-cse-2024-set-1-question-53#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124256",
+      "sourceId": 1124256,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "If '[latex] \\rightarrow [/latex]' denotes increasing order of intensity, then the meaning of the words\n[walk [latex] \\rightarrow [/latex] jog [latex] \\rightarrow [/latex] sprint] is analogous to [bothered [latex] \\rightarrow [/latex] ________ [latex] \\rightarrow [/latex] daunted].<br>\nWhich one of the given options is appropriate to fill the blank?",
+      "options": [
+        "phased",
+        "phrased",
+        "fazed",
+        "fused"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "walk [latex]\\rightarrow[/latex] jog [latex]\\rightarrow[/latex] sprint: increasing speed.<br>\nbothered [latex]\\rightarrow[/latex] ___ [latex]\\rightarrow[/latex] daunted: increasing level of being disturbed / discouraged. <b>Fazed</b> (disturbed, unsettled) fits between them.<br><br>\nphased (done in stages), phrased (worded), fused (joined) have unrelated meanings.<br><br>\n<b>Answer: fazed</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422906/gate-cse-2024-set-2-ga-question-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124257",
+      "sourceId": 1124257,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Two wizards try to create a spell using all the four elements, water, air, fire, and earth. For this, they decide to mix all these elements in all possible orders. They also  decide  to  work  independently.  After  trying  all  possible  combination  of elements, they conclude that the spell does not work.<br>\nHow  many  attempts  does  each  wizard  make  before  coming  to  this  conclusion, independently?",
+      "options": [
+        "24",
+        "48",
+        "16",
+        "12"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Each attempt is one order of the 4 different elements: [latex]4!=24[/latex] orders.<br><br>\nThe wizards work independently, so each of them tries all 24.<br><br>\n<b>Answer: 24</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422905/gate-cse-2024-set-2-ga-question-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124258",
+      "sourceId": 1124258,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "In an engineering college of 10,000 students, 1,500 like neither their core branches\nnor other branches. The number of students who like their core branches is 1/4th of\nthe number of students who like other branches. The number of students who like\nboth their core and other branches is 500.<br>\nThe number of students who like their core branches is",
+      "options": [
+        "1,800",
+        "3,500",
+        "1,600",
+        "1,500"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Students liking at least one [latex]=10000-1500=8500[/latex].<br>\nLet core = C, other = O with [latex]C=O/4[/latex], i.e. [latex]O=4C[/latex].<br><br>\n[latex]C+O-\\text{both}=8500\\Rightarrow C+4C-500=8500\\Rightarrow C=1800[/latex]<br><br>\n<b>Answer: 1,800</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422904/gate-cse-2024-set-2-ga-question-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124259",
+      "sourceId": 1124259,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "For positive non-zero real variables [latex]x [/latex] and  [latex]y [/latex], if\n<br><br> [latex]\n\\ln \\left(\\frac{x+y}{2}\\right)=\\frac{1}{2}[\\ln (x)+\\ln (y)]\n [/latex] <br><br>\nthen, the value of  [latex]\\frac{x}{y}+\\frac{y}{x} [/latex] is",
+      "options": [
+        "1",
+        "1/2 ",
+        "2",
+        "4"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]\\ln\\frac{x+y}{2}=\\ln\\sqrt{xy}\\Rightarrow\\frac{x+y}{2}=\\sqrt{xy}[/latex]<br><br>\nAM = GM holds only when [latex]x=y[/latex] (equivalently [latex](\\sqrt x-\\sqrt y)^2=0[/latex]).<br><br>\n[latex]\\frac xy+\\frac yx=1+1=2[/latex]<br><br>\n<b>Answer: 2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422903/gate-cse-2024-set-2-ga-question-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124260",
+      "sourceId": 1124260,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "In the sequence 6, 9, 14, x, 30, 41, a possible value of x is",
+      "options": [
+        "25",
+        "21",
+        "18",
+        "20"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Differences: 9[latex]-[/latex]6 = 3, 14[latex]-[/latex]9 = 5, then 7, 9, 11 (odd numbers).<br><br>\n[latex]x=14+7=21[/latex]; check [latex]21+9=30[/latex], [latex]30+11=41[/latex] True<br><br>\n<b>Answer: 21</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422902/gate-cse-2024-set-2-ga-question-5#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124261",
+      "sourceId": 1124261,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Sequence the following sentences in a coherent passage.<br><br>\nP:    This fortuitous geological event generated a colossal amount of energy and heat that resulted in the rocks rising to an average height of 4 km across the contact zone.\n<br>Q:    Thus, the geophysicists tend to think of the Himalayas as an active geological event rather than as a static geological feature.\n<br>R:    The natural  process  of  the  cooling  of  this massive  edifice  absorbed  large quantities of atmospheric carbon dioxide, altering the earth?s atmosphere and making it better suited for life.\n<br>S:    Many millennia ago, a breakaway chunk of bedrock from the Antarctic Plate collided with the massive Eurasian Plate.",
+      "options": [
+        "QPSR",
+        "QSPR",
+        "SPRQ",
+        "SRPQ"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Follow the references between sentences:<br>- <b>S</b> starts the story: the plates collided.<br>\n- <b>P</b> \"This fortuitous geological event\" refers to the collision, which raised the rocks.<br>\n- <b>R</b> \"this massive edifice\" refers to the raised rocks and their cooling.<br>\n- <b>Q</b> \"Thus[latex]\\ldots[/latex]\" gives the conclusion.<br><br>\n<b>Answer: SPRQ</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422901/gate-cse-2024-set-2-ga-question-6#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124262",
+      "sourceId": 1124262,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A person sold two different items at the same price. He made 10% profit in one\nitem, and 10% loss in the other item. In selling these two items, the person made a\ntotal of",
+      "options": [
+        "1% profit",
+        "2% profit",
+        "1% loss",
+        "2% loss"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Let each selling price be S.<br>\nCost prices: [latex]\\frac{S}{1.1}=\\frac{10S}{11}[/latex] and [latex]\\frac{S}{0.9}=\\frac{10S}{9}[/latex]. Total CP [latex]=\\frac{200S}{99}[/latex], total SP [latex]=2S=\\frac{198S}{99}[/latex].<br><br>\nLoss [latex]=\\frac{2S}{99}[/latex], loss % [latex]=\\frac{2}{200}\\times100=1\\%[/latex]<br><br>\n(Shortcut: same SP with x% profit and x% loss always gives a loss of [latex]\\frac{x^2}{100}\\%[/latex].)<br><br>\n<b>Answer: 1% loss</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422900/gate-cse-2024-set-2-ga-question-7#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124263",
+      "sourceId": 1124263,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The pie charts depict the shares of various power generation technologies in the\ntotal electricity generation of a country for the years 2007 and 2023.<br><img src=\"/pyq/images/GATE_CS_20242_q63.webp\" /><br>\nThe renewable sources of electricity generation consist of Hydro, Solar and Wind.\nAssuming that the total electricity generated remains the same from 2007 to 2023,\nwhat is the percentage increase in the share of the renewable sources of electricity\ngeneration over this period?",
+      "options": [
+        "25%",
+        "50%",
+        "77.50%",
+        "62.50%"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Renewables = Hydro + Solar + Wind.<br>\n- 2007: [latex]30+5+5=40\\%[/latex]<br>\n- 2023: [latex]35+20+10=65\\%[/latex]<br><br>\nPercentage increase [latex]=\\frac{65-40}{40}\\times100=62.5\\%[/latex]<br><br>\n<b>Answer: 62.5%</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422899/gate-cse-2024-set-2-ga-question-8#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124264",
+      "sourceId": 1124264,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A cube is to be cut into 8 pieces of equal size and shape. Here, each cut should be\nstraight and it should not stop till it reaches the other end of the cube.<br>\nThe minimum number of such cuts required is",
+      "options": [
+        "3",
+        "4",
+        "7",
+        "8"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Make three cuts through the centre, one perpendicular to each axis (length, width, height). Each cut doubles the pieces: [latex]2\\times2\\times2=8[/latex] equal cubes.<br><br>\nTwo straight cuts can give at most 4 such equal pieces, so 3 is the minimum.<br><br>\n<b>Answer: 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422898/gate-cse-2024-set-2-ga-question-9#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124265",
+      "sourceId": 1124265,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "In the 4 x 4 array shown below, each cell of the first three rows has either a\ncross (X) or a number.<br><img src=\"/pyq/images/GATE_CS_20242_q65.webp\" /><br>\nThe number in a cell represents the count of the immediate neighboring cells\n(left, right, top, bottom, diagonals) NOT having a cross (X). Given that the last row\nhas no crosses (X), the sum of the four numbers to be filled in the last row is",
+      "options": [
+        "11",
+        "10",
+        "12",
+        "9"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Row 3 is: 3, X, 6, X. The last row has no crosses. Count neighbours without X for each cell of row 4:<br>\n- Cell 1: (3,1), (4,2) [(3,2) is X] [latex]\\rightarrow[/latex] 2<br>\n- Cell 2: (3,1), (3,3), (4,1), (4,3) [(3,2) is X] [latex]\\rightarrow[/latex] 4<br>\n- Cell 3: (3,3), (4,2), (4,4) [(3,2), (3,4) are X] [latex]\\rightarrow[/latex] 3<br>\n- Cell 4: (3,3), (4,3) [(3,4) is X] [latex]\\rightarrow[/latex] 2<br><br>\nSum [latex]=2+4+3+2=11[/latex]<br><br>\n<b>Answer: 11</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/422897/gate-cse-2024-set-2-ga-question-10#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124206",
+      "sourceId": 1124206,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "Let [latex] f(x) [/latex] be a continuous function from [latex] \\mathbb{R} [/latex] to [latex] \\mathbb{R} [/latex] such that\n<br> [latex]\nf(x)=1-f(2-x)\n [/latex] <br>\nWhich one of the following options is the CORRECT value of [latex] \\int_0^2 f(x) d x [/latex] ?",
+      "options": [
+        "[latex] 0  [/latex]",
+        "[latex] 1  [/latex]",
+        "[latex] 2  [/latex]",
+        "[latex] -1  [/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Let [latex]I=\\int_0^2 f(x)\\,dx[/latex]. Substituting [latex]x\\to2-x[/latex] gives [latex]I=\\int_0^2 f(2-x)\\,dx[/latex].<br><br>\nAdding both: [latex]2I=\\int_0^2\\big(f(x)+f(2-x)\\big)dx=\\int_0^2 1\\,dx=2[/latex]<br><br>\n[latex]I=1[/latex]<br><br>\n<b>Answer: 1</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/422891/gate-cse-2024-set-2-question-6#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124234",
+      "sourceId": 1124234,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Let [latex] x [/latex] and [latex] y [/latex] be random variables, not necessarily independent, that take real values in the interval [latex] [0,1] [/latex]. Let [latex] z=x y [/latex] and let the mean values of [latex] x, y, z [/latex] be [latex] \\bar{x}, \\bar{y}, \\bar{z} [/latex], respectively. Which one of the following statements is TRUE?",
+      "options": [
+        "[latex] \\bar{z}=\\bar{x} \\bar{y} [/latex]",
+        "[latex]  \\bar{z} \\leq \\bar{x} \\bar{y} [/latex]",
+        "[latex] \\bar{z} \\geq \\bar{x} \\bar{y} [/latex]",
+        "[latex] \\bar{z} \\leq \\bar{x} [/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Since [latex]0\\le y\\le1[/latex], we always have [latex]z=xy\\le x[/latex]. Taking means: [latex]\\bar z\\le\\bar x[/latex] [latex]\\text{---}[/latex] always TRUE.<br><br>\nOthers depend on how x and y are related:<br>\n- [latex]y=x[/latex] uniform on [0, 1]: [latex]\\bar z=E[x^2]=\\frac13 \\gt \\frac14=\\bar x\\bar y[/latex] (so = and [latex]\\le[/latex] fail).<br>\n- [latex]y=1-x[/latex]: [latex]\\bar z=\\frac12-\\frac13=\\frac16 \\lt \\frac14[/latex] (so [latex]\\ge[/latex] fails).<br><br>\n<b>Answer: [latex]\\bar z\\le\\bar x[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/422863/gate-cse-2024-set-2-question-34#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124237",
+      "sourceId": 1124237,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MSQ",
+      "question": "Let [latex]A[/latex]  be an [latex] n \\times n[/latex]  matrix over the set of all real numbers [latex]R[/latex]. Let [latex]B[/latex]  be a matrix obtained from [latex]A[/latex] by swapping two rows. Which of the following statements is/are TRUE?",
+      "options": [
+        "The determinant of [latex]B[/latex] is the negative of the determinant of [latex]A[/latex]",
+        "If [latex]A[/latex] is invertible, then [latex]B[/latex] is also invertible",
+        "If [latex]A[/latex] is symmetric, then [latex]B[/latex] is also symmetric",
+        "If the trace of [latex]A[/latex] is zero, then the trace of [latex]B[/latex] is also zero"
+      ],
+      "correctAnswer": [
+        0,
+        1
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Checking each statement:<br>- Swapping two rows changes the sign of the determinant: [latex]\\det B=-\\det A[/latex] [latex]\\text{---}[/latex] TRUE.<br>\n- So [latex]\\det A\\ne0\\Rightarrow\\det B\\ne0[/latex]: B is invertible [latex]\\text{---}[/latex] TRUE.<br>\n- [latex]A=\\begin{bmatrix}1&2\\\\2&3\\end{bmatrix}[/latex] is symmetric, but [latex]B=\\begin{bmatrix}2&3\\\\1&2\\end{bmatrix}[/latex] is not [latex]\\text{---}[/latex] FALSE.<br>\n- [latex]A=\\begin{bmatrix}0&1\\\\0&0\\end{bmatrix}[/latex] has trace 0, but [latex]B=\\begin{bmatrix}0&0\\\\0&1\\end{bmatrix}[/latex] has trace 1 [latex]\\text{---}[/latex] FALSE.<br><br>\n<b>Answer: Options 1 and 2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/422860/gate-cse-2024-set-2-question-37#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124202",
+      "sourceId": 1124202,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Let [latex] p [/latex] and [latex] q [/latex] be the following propositions:<br><br>\n[latex] p [/latex] : Fail grade can be given.<br>\n[latex] q [/latex] : Student scores more than [latex] 50 \\% [/latex] marks.\n<br><br>\nConsider the statement: \"Fail grade cannot be given when student scores more than [latex] 50 \\% [/latex] marks.\"\n<br>\nWhich one of the following is the CORRECT representation of the above statement in propositional logic?",
+      "options": [
+        "[latex]  q \\rightarrow \\neg p [/latex]",
+        "[latex]  q \\rightarrow p [/latex]",
+        "[latex]  p \\rightarrow q [/latex]",
+        "[latex] \\neg p \\rightarrow q [/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"Fail grade cannot be given <b>when</b> student scores more than 50%\" means: if [latex]q[/latex] (scores [latex]\\gt[/latex] 50%) then not [latex]p[/latex] (fail cannot be given).<br><br>\n[latex]q\\rightarrow\\neg p[/latex]<br><br>\n<b>Answer: [latex]q\\rightarrow\\neg p[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422895/gate-cse-2024-set-2-question-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124207",
+      "sourceId": 1124207,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "Let [latex] A  [/latex] be the adjacency matrix of a simple undirected graph [latex]G[/latex]. Suppose [latex]A[/latex] is its own inverse. Which one of the following statements is always TRUE?",
+      "options": [
+        "[latex]G[/latex] is a cycle",
+        "[latex]G[/latex] is a perfect matching",
+        "[latex]G[/latex] is a complete graph",
+        "There is no such graph [latex]G[/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]A=A^{-1}\\Rightarrow A^2=I[/latex].<br><br>\n- [latex](A^2)_{ii}[/latex] = degree of vertex [latex]i[/latex] = 1 [latex]\\rightarrow[/latex] every vertex has exactly one neighbour.<br>\n- [latex](A^2)_{ij}=0[/latex] for [latex]i\\ne j[/latex] [latex]\\rightarrow[/latex] consistent with that.<br><br>\nA graph where every vertex has degree exactly 1 is a set of disjoint edges covering all vertices [latex]\\text{---}[/latex] a <b>perfect matching</b>.<br><br>\n<b>Answer: G is a perfect matching</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422890/gate-cse-2024-set-2-question-7#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124208",
+      "sourceId": 1124208,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "When six unbiased dice are rolled simultaneously, the probability of getting all\ndistinct numbers (i.e., 1, 2, 3, 4, 5, and 6) is",
+      "options": [
+        "[latex]\\frac{1}{324}[/latex] ",
+        "[latex]\\frac{5}{324}[/latex] ",
+        "[latex]\\frac{7}{324}[/latex] ",
+        "[latex]\\frac{11}{324}[/latex] "
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Total outcomes [latex]=6^6=46656[/latex].<br>\nAll distinct means the six dice show 1-6 in some order: [latex]6!=720[/latex] outcomes.<br><br>\n[latex]P=\\dfrac{720}{46656}=\\dfrac{5}{324}[/latex]<br><br>\n<b>Answer: [latex]\\frac{5}{324}[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422889/gate-cse-2024-set-2-question-8#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124224",
+      "sourceId": 1124224,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "NAT",
+      "question": "Let [latex] P [/latex] be the partial order defined on the set [latex] \\{1,2,3,4\\} [/latex] as follows\n<br> [latex]\nP=\\{(x, x) \\mid x \\in\\{1,2,3,4\\}\\} \\cup\\{(1,2),(3,2),(3,4)\\}\n [/latex] <br>\nThe number of total orders on [latex] \\{1,2,3,4\\} [/latex] that contain [latex] P [/latex] is ______",
+      "options": [],
+      "correctAnswer": {
+        "min": 5,
+        "max": 5
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "A total order containing P must keep [latex]1 \\lt 2,\\ 3 \\lt 2,\\ 3 \\lt 4[/latex]. Count such orderings (linear extensions).<br><br>\nThe first element must be 1 or 3 (nothing must come before them).<br>\n- Start with 1: next must be 3 (both 2 and 4 need 3 first), then 2, 4 in any order [latex]\\rightarrow[/latex] 1324, 1342 (2 orders).<br>\n- Start with 3: arrange 1, 2, 4 with 1 before 2 [latex]\\rightarrow[/latex] 3124, 3142, 3412 (3 orders).<br><br>\nTotal = 5<br><br>\n<b>Answer: 5</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422873/gate-cse-2024-set-2-question-24#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124250",
+      "sourceId": 1124250,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "NAT",
+      "question": "The chromatic number of a graph is the minimum number of colours used in a\nproper colouring of the graph. The chromatic number of the following graph\nis _______<br><img src=\"/pyq/images/GATE_CS_20242_q50.webp\" /><br>",
+      "options": [],
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Number the 8 vertices 1 to 8 around the octagon.<br><br>\n- The 8 outer sides join consecutive vertices (odd-even).<br>\n- Every inner line (the 2 vertical, 2 horizontal and 4 slanted lines) joins two vertices 3 steps apart around the octagon, which is again one odd and one even vertex.<br><br>\nSo colour odd vertices with colour 1 and even vertices with colour 2: no edge has both ends the same colour. The graph is bipartite, and it has edges, so it needs at least 2 colours.<br><br>\n<b>Answer: 2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422847/gate-cse-2024-set-2-question-50#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2024-set-2-1124253",
+      "sourceId": 1124253,
+      "year": 2024,
+      "set": "SET-2",
+      "exam": "GATE CSE 2024 SET-2",
+      "subject": "Discrete Mathematics",
+      "topic": "Group Theory",
+      "questionType": "NAT",
+      "question": "Let [latex] Z_n [/latex] be the group of integers [latex] \\{0,1,2, \\ldots, n-1\\} [/latex] with addition modulo [latex] n [/latex] as the group operation. The number of elements in the group [latex] Z_2 \\times Z_3 \\times Z_4 [/latex] that are their own inverses is",
+      "options": [],
+      "correctAnswer": {
+        "min": 4,
+        "max": 4
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "[latex](a,b,c)[/latex] is its own inverse iff [latex]2a\\equiv0\\ (\\text{mod }2)[/latex], [latex]2b\\equiv0\\ (\\text{mod }3)[/latex], [latex]2c\\equiv0\\ (\\text{mod }4)[/latex].<br><br>\n- [latex]Z_2[/latex]: a = 0, 1 [latex]\\rightarrow[/latex] 2 choices<br>\n- [latex]Z_3[/latex]: b = 0 only [latex]\\rightarrow[/latex] 1 choice<br>\n- [latex]Z_4[/latex]: c = 0, 2 [latex]\\rightarrow[/latex] 2 choices<br><br>\nTotal [latex]=2\\times1\\times2=4[/latex]<br><br>\n<b>Answer: 4</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2024-set-2",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/422844/gate-cse-2024-set-2-question-53#a_list"
+      }
+    }
+  ]
+}

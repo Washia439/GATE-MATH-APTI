@@ -1,0 +1,602 @@
+{
+  "year": 2023,
+  "status": "available",
+  "note": null,
+  "sets": [],
+  "totalQuestions": 21,
+  "totalMarks": 31,
+  "subjectCounts": {
+    "Engineering Mathematics": 4,
+    "Discrete Mathematics": 7,
+    "General Aptitude": 10
+  },
+  "typeCounts": {
+    "MCQ": 13,
+    "MSQ": 6,
+    "NAT": 2
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2023-1123156",
+      "sourceId": 1123156,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "We reached the station late, and _______ missed the train.",
+      "options": [
+        "near",
+        "nearly",
+        "utterly ",
+        "mostly"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"Nearly missed the train\" means almost missed it (but caught it). Near is not an adverb here, and \"utterly / mostly missed\" do not make sense.<br><br>\n<b>Answer: nearly</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/399255/gate-cse-2023-ga-question1#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123157",
+      "sourceId": 1123157,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Kind : _______ : : Often : Frequently<br>\n(By word meaning)",
+      "options": [
+        "Mean",
+        "Type",
+        "Cruel",
+        "Kindly"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Often and frequently are synonyms. As a noun, <b>kind</b> means sort or <b>type</b>, so kind : type is the matching synonym pair.<br><br>\n<b>Answer: Type</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/399254/gate-cse-2023-ga-question2#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123158",
+      "sourceId": 1123158,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A series of natural numbers [latex]F_1,F_2,F_3,F_4,F_5,F_6,F_7,... [/latex]  obeys [latex]F_{n+1}=F_n+F_{n-1} [/latex]  for all integers [latex]n \\geq 2[/latex].<br>\nIf [latex]F_6=37[/latex], and [latex]F_7=60[/latex], then what is [latex]F_1[/latex]?",
+      "options": [
+        "4",
+        "5",
+        "8",
+        "9"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Work backwards using [latex]F_{n-1}=F_{n+1}-F_n[/latex]:<br>\n- [latex]F_5=60-37=23[/latex]<br>\n- [latex]F_4=37-23=14[/latex]<br>\n- [latex]F_3=23-14=9[/latex]<br>\n- [latex]F_2=14-9=5[/latex]<br>\n- [latex]F_1=9-5=4[/latex]<br><br>\n<b>Answer: 4</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/399253/gate-cse-2023-ga-question3#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123159",
+      "sourceId": 1123159,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A survey for a certain year found that 90% of pregnant women received medical\ncare at least once before giving birth. Of these women, 60% received medical care\nfrom doctors, while 40% received medical care from other healthcare providers.<br>\nGiven this information, which one of the following statements can be inferred with\ncertainty?",
+      "options": [
+        "More than half of the pregnant women received medical care at least once from a\ndoctor.",
+        "Less than half of the pregnant women received medical care at least once from a\ndoctor.",
+        "More than half of the pregnant women received medical care at most once from a\ndoctor.",
+        "Less than half of the pregnant women received medical care at most once from a\ndoctor."
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Women who received care from doctors = 60% of 90% = <b>54%</b> of all pregnant women.<br><br>\n54% is more than half, so more than half received care at least once from a doctor. The data says nothing about \"at most once\".<br><br>\n<b>Answer: More than half of the pregnant women received medical care at least once from a doctor</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/399252/gate-cse-2023-ga-question4#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123160",
+      "sourceId": 1123160,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Looking at the surface of a smooth 3-dimensional object from the outside, which\none of the following options is TRUE?",
+      "options": [
+        "The surface of the object must be concave everywhere.",
+        "The surface of the object must be convex everywhere.",
+        "The surface of the object may be concave in some places and convex in other places.",
+        "The object can have edges, but no corners."
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "A smooth 3D object (e.g. a peanut or a bowl-shaped surface) can bulge outward in some places and curve inward in others. Nothing forces it to be convex or concave everywhere, and \"smooth\" rules out edges.<br><br>\n<b>Answer: The surface may be concave in some places and convex in other places</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/399251/gate-cse-2023-ga-question5#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123161",
+      "sourceId": 1123161,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The country of Zombieland is in distress since more than 75% of its working\npopulation is suffering from serious health issues. Studies conducted by competent\nhealth experts concluded that a complete lack of physical exercise among its\nworking population was one of the leading causes of their health issues. As one of\nthe measures to address the problem, the Government of Zombieland has decided\nto provide monetary incentives to those who ride bicycles to work.<br>\nBased only on the information provided above, which one of the following\nstatements can be logically inferred with certainty?",
+      "options": [
+        "All the working population of Zombieland will henceforth ride bicycles to work.",
+        "Riding bicycles will ensure that all of the working population of Zombieland is free\nof health issues.",
+        "The health experts suggested to the Government of Zombieland to declare riding\nbicycles as mandatory.",
+        "The Government of Zombieland believes that riding bicycles is a form of physical\nexercise."
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The government gives incentives for cycling <i>because</i> lack of exercise is a cause of the health issues. This only makes sense if it believes cycling is a form of physical exercise.<br><br>\nThe other options claim things the passage does not support (everyone will cycle, all will be healthy, experts asked for it to be mandatory).<br><br>\n<b>Answer: The Government of Zombieland believes that riding bicycles is a form of physical exercise</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/399250/gate-cse-2023-ga-question6#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123162",
+      "sourceId": 1123162,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Consider two functions of time [latex](t)[/latex], <br>[latex]f(t)=0.01t^2[/latex]<br>[latex]g(t)=4t[/latex]<br>where <br>[latex]0 \\lt t \\lt \\infty[/latex]<br> Now consider the following two statements:<br><br>\n(i) For some [latex] t \\gt 0, g(t) \\gt f(t)[/latex].\n<br>(ii) There exists a [latex]T[/latex], such that   [latex]f(t) \\gt g(t)[/latex] for all [latex]t \\gt T[/latex] .\n<br><br>Which one of the following options is TRUE?",
+      "options": [
+        "only (i) is correct",
+        "only (ii) is correct",
+        "both (i) and (ii) are correct",
+        "neither (i) nor (ii) is correct"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "[latex]g(t) \\gt f(t)\\iff4t \\gt 0.01t^2\\iff t \\lt 400[/latex] (for t [latex]\\gt[/latex] 0).<br><br>\n- (i) For any t between 0 and 400, g(t) [latex]\\gt[/latex] f(t) [latex]\\rightarrow[/latex] correct.<br>\n- (ii) Take T = 400: for all t [latex]\\gt[/latex] 400, f(t) [latex]\\gt[/latex] g(t) [latex]\\rightarrow[/latex] correct.<br><br>\n<b>Answer: both (i) and (ii) are correct</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/399249/gate-cse-2023-ga-question7#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123163",
+      "sourceId": 1123163,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Which one of the following sentence sequences creates a coherent narrative?<br>\n<br>(i) Once on the terrace, on her way to her small room in the corner, she\nnotices the man right away.\n<br>(ii) She begins to pant by the time she has climbed all the stairs.\n<br>(iii) Mina has bought vegetables and rice at the market, so her bags are\nheavy.\n<br>(iv) He was leaning against the parapet, watching the traffic below.",
+      "options": [
+        "(i), (ii), (iv), (iii)",
+        "(ii), (iii), (i), (iv)",
+        "(iv), (ii), (i), (iii)",
+        "(iii), (ii), (i), (iv)"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Follow the story:<br>- (iii) introduces Mina and her heavy bags.<br>\n- (ii) explains that she pants after climbing the stairs (because of the bags).<br>\n- (i) she reaches the terrace and notices \"the man\".<br>\n- (iv) describes him (\"He was leaning[latex]\\ldots[/latex]\").<br><br>\n<b>Answer: (iii), (ii), (i), (iv)</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/399248/gate-cse-2023-ga-question8#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123164",
+      "sourceId": 1123164,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "[latex]f(x)[/latex] and [latex]g(y)[/latex] are functions of [latex]x[/latex] and [latex]y[/latex], respectively, and\n [latex]f(x)=g(y)[/latex] for all real\nvalues of [latex]x[/latex] and [latex]y[/latex]. Which one of the following options is necessarily TRUE for all\n [latex]x[/latex] and [latex]y[/latex]?",
+      "options": [
+        "[latex] f(x)=0 \\; and \\; g(y)=0[/latex]",
+        "[latex] f(x)= g(y)= constant[/latex]",
+        "[latex] f(x)\\neq constant \\; and \\; g(y)\\neq constant[/latex]",
+        "[latex] f(x)+ g(y)=f(x)- g(y)[/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Fix y = [latex]y_0[/latex]: then [latex]f(x)=g(y_0)[/latex] for every x, so f is constant. In the same way g is constant, and the two constants are equal.<br><br>\nThey need not be 0, and option 4 would force [latex]g(y)=0[/latex].<br><br>\n<b>Answer: f(x) = g(y) = constant</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/399247/gate-cse-2023-ga-question9#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123165",
+      "sourceId": 1123165,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Which one of the options best describes the transformation of the 2-dimensional\nfigure P to Q, and then to R, as shown?<br><img src=\"/pyq/images/GATE_CS_20231_q65.jpg\" /><br>",
+      "options": [
+        "Operation 1: A clockwise rotation by [latex]90^{\\circ} [/latex] about an axis perpendicular to the plane\nof the figure<br>\nOperation 2: A reflection along a horizontal line",
+        "Operation 1: A counter clockwise rotation by [latex]90^{\\circ} [/latex] about an axis perpendicular to\nthe plane of the figure<br>\nOperation 2: A reflection along a horizontal line ",
+        "Operation 1: A clockwise rotation by [latex]90^{\\circ} [/latex] about an axis perpendicular to the plane\nof the figure<br>\nOperation 2: A reflection along a vertical line ",
+        "Operation 1: A counter clockwise rotation by [latex]180^{\\circ} [/latex] about an axis perpendicular to\nthe plane of the figure<br>\nOperation 2: A reflection along a vertical line "
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Track the long spike of the star:<br>\n- P [latex]\\rightarrow[/latex] Q: the spike turns from pointing right to pointing down [latex]\\rightarrow[/latex] a <b>90[latex]^\\circ[/latex] clockwise rotation</b>.<br>\n- Q [latex]\\rightarrow[/latex] R: the spike flips from pointing down to pointing up, with left and right unchanged [latex]\\rightarrow[/latex] <b>reflection along a horizontal line</b>.<br><br>\n<b>Answer: Clockwise rotation by 90[latex]^\\circ[/latex], then reflection along a horizontal line</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/399246/gate-cse-2023-ga-question10#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123108",
+      "sourceId": 1123108,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Let [latex] A=\\begin{bmatrix}\n1 & 2 & 3 &4 \\\\ \n 4&  1& 2 &3 \\\\ \n 3& 4 & 1 &2 \\\\ \n2 &3  &4  &1 \n\\end{bmatrix}[/latex] and [latex] B=\\begin{bmatrix}\n 3& 4 & 1 &2 \\\\\n 4&  1& 2 &3 \\\\ \n 1 & 2 & 3 &4 \\\\ \n2 &3  &4  &1 \n\\end{bmatrix}[/latex]<br>Let det(A) and det(B) denote the determinants of the matrices A and B,\nrespectively.<br>\nWhich one of the options given below is TRUE?",
+      "options": [
+        "det(A) = det(B)",
+        "det(B) = - det(A)",
+        "det(A)=0",
+        "det(AB) = det(A) + det(B)"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Rows of B are rows of A in the order [latex]R_3,R_2,R_1,R_4[/latex], i.e. B is A with rows 1 and 3 swapped.<br><br>\nOne row swap changes the sign of the determinant: [latex]\\det(B)=-\\det(A)[/latex].<br><br>\n<b>Answer: det(B) = [latex]-[/latex]det(A)</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/399304/gate-cse-2023-question-8#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123118",
+      "sourceId": 1123118,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MSQ",
+      "question": "Let [latex]f(x)=x^3+15x^2-33x-36 [/latex] be a real-valued function.<br>\nWhich of the following statements is/are TRUE?",
+      "options": [
+        "[latex]f(x)[/latex] does not have a local maximum.\n",
+        "[latex]f(x)[/latex]  has a local maximum.",
+        "[latex]f(x)[/latex] does not have a local minimum.",
+        "[latex]f(x)[/latex]  has a local minimum."
+      ],
+      "correctAnswer": [
+        1,
+        3
+      ],
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "[latex]f'(x)=3x^2+30x-33=3(x^2+10x-11)=3(x+11)(x-1)[/latex] [latex]\\rightarrow[/latex] critical points [latex]x=-11[/latex] and [latex]x=1[/latex].<br><br>\n[latex]f''(x)=6x+30[/latex]:<br>\n- [latex]f''(-11)=-36 \\lt 0[/latex] [latex]\\rightarrow[/latex] local <b>maximum</b><br>\n- [latex]f''(1)=36 \\gt 0[/latex] [latex]\\rightarrow[/latex] local <b>minimum</b><br><br>\n<b>Answer: f(x) has a local maximum and has a local minimum</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/399293/gate-cse-2023-question-18#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123120",
+      "sourceId": 1123120,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "NAT",
+      "question": "Let A be the adjacency matrix of the graph with vertices {1, 2, 3, 4, 5}.<br><img src=\"/pyq/images/GATE_CS_20231_q20.jpg\" /><br>Let [latex]\\lambda _1,\\lambda _2,\\lambda _3,\\lambda _4,\\; and \\; \\lambda _5[/latex] be the five eigenvalues of A. Note that these eigenvalues\nneed not be distinct.<br>The value of [latex]\\lambda _1+\\lambda _2+\\lambda _3+ \\lambda _4+  \\lambda _5 \n =[/latex] _____",
+      "options": [],
+      "correctAnswer": {
+        "min": 2,
+        "max": 2
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Sum of eigenvalues = trace of A = sum of the diagonal entries.<br><br>\nA diagonal entry [latex]a_{ii}[/latex] is 1 only if vertex i has a <b>self-loop</b>. In the graph, vertices 3 and 4 have self-loops, so trace [latex]=1+1=2[/latex].<br><br>\n<b>Answer: 2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/399291/gate-cse-2023-question-20#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123121",
+      "sourceId": 1123121,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "NAT",
+      "question": "The value of the definite integral [latex] \\int_{-3}^{3}  \\int_{-2}^{2}  \\int_{-1}^{1} (4x^2y-z^3)dzdydx[/latex] is _____. (Rounded off to the nearest integer)",
+      "options": [],
+      "correctAnswer": {
+        "min": 0,
+        "max": 0
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Split the integrand:<br>\n- [latex]4x^2y[/latex]: odd in y, integrated over the symmetric range [latex][-2,2][/latex] [latex]\\rightarrow[/latex] 0<br>\n- [latex]z^3[/latex]: odd in z, integrated over [latex][-1,1][/latex] [latex]\\rightarrow[/latex] 0<br><br>\nTotal = 0<br><br>\n<b>Answer: 0</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/399290/gate-cse-2023-question-21#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123105",
+      "sourceId": 1123105,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "Discrete Mathematics",
+      "topic": "Recurrence",
+      "questionType": "MCQ",
+      "question": "The Lucas sequence [latex] L_n [/latex] is defined by the recurrence relation: <br> [latex] L_n=L_{n-1}+L_{n-2}, \\; for \\; n\\geq 3, [/latex]<br> with [latex] L_1=1 \\; and \\; L_2=3 [/latex] <br>Which one of the options given is TRUE?",
+      "options": [
+        "[latex] L_n=\\left ( \\frac{1+\\sqrt{5}}{2} \\right )^n+\\left ( \\frac{1-\\sqrt{5}}{2} \\right )^n [/latex]",
+        "[latex] L_n=\\left ( \\frac{1+\\sqrt{5}}{2} \\right )^n - \\left ( \\frac{1-\\sqrt{5}}{3} \\right )^n [/latex]",
+        "[latex] L_n=\\left ( \\frac{1+\\sqrt{5}}{2} \\right )^n+\\left ( \\frac{1-\\sqrt{5}}{3} \\right )^n [/latex]",
+        "[latex] L_n=\\left ( \\frac{1+\\sqrt{5}}{2} \\right )^n- \\left ( \\frac{1-\\sqrt{5}}{2} \\right )^n [/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Let [latex]\\varphi=\\frac{1+\\sqrt5}{2}[/latex] and [latex]\\psi=\\frac{1-\\sqrt5}{2}[/latex]. They satisfy [latex]x^2=x+1[/latex], [latex]\\varphi+\\psi=1[/latex], [latex]\\varphi\\psi=-1[/latex].<br><br>\nCheck [latex]L_n=\\varphi^n+\\psi^n[/latex]:<br>\n- [latex]L_1=\\varphi+\\psi=1[/latex] True<br>\n- [latex]L_2=(\\varphi+\\psi)^2-2\\varphi\\psi=1+2=3[/latex] True<br>\n- It satisfies [latex]L_n=L_{n-1}+L_{n-2}[/latex] because both [latex]\\varphi,\\psi[/latex] satisfy [latex]x^2=x+1[/latex].<br><br>\n<b>Answer: [latex]L_n=\\left(\\frac{1+\\sqrt5}{2}\\right)^n+\\left(\\frac{1-\\sqrt5}{2}\\right)^n[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/399307/gate-cse-2023-question-5#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123116",
+      "sourceId": 1123116,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MSQ",
+      "question": "Geetha has a conjecture about integers, which is of the form<br>[latex]\\forall x\\left [P(x)\\Rightarrow \\exists yQ(x,y)  \\right ]  [/latex]<br>where [latex]P[/latex] is a statement about integers, and [latex]Q[/latex] is a statement about pairs of integers.\nWhich of the following (one or more) option(s) would imply Geetha's conjecture?",
+      "options": [
+        "[latex]\\exists  x\\left [P(x)\\wedge  \\forall yQ(x,y)  \\right ]  [/latex]",
+        "[latex]\\forall x  \\forall y  Q(x,y)    [/latex]",
+        "[latex]\\exists  y \\forall x \\left [P(x) \\Rightarrow   Q(x,y)  \\right ]  [/latex]",
+        "[latex]\\exists   x \\left [P(x) \\wedge  \\exists y  Q(x,y)  \\right ]  [/latex]"
+      ],
+      "correctAnswer": [
+        1,
+        2
+      ],
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "Conjecture: for every x with P(x), some y makes Q(x, y) true.<br><br>\n- Option 1 talks about only one x [latex]\\text{---}[/latex] does not imply it.<br>\n- Option 2: Q holds for all x and y, so for any x any y works [latex]\\text{---}[/latex] implies it.<br>\n- Option 3: one fixed y works for every x with P(x), so such a y exists for each x [latex]\\text{---}[/latex] implies it.<br>\n- Option 4 again talks about only one x [latex]\\text{---}[/latex] does not imply it.<br><br>\n<b>Answer: Options 2 and 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/399295/gate-cse-2023-question-16#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123138",
+      "sourceId": 1123138,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "Discrete Mathematics",
+      "topic": "Combination",
+      "questionType": "MCQ",
+      "question": "Let U = {1, 2,...,n}, where n is a large positive integer greater than 1000. Let\nk be a positive integer less than n. Let A, B be subsets of U with |A| = |B| = k\nand [latex] A\\cap B=\\phi [/latex]. We say that a permutation of U separates A from B if one of the\nfollowing is true. <br><br>\n- All members of A appear in the permutation before any of the members of B.<br>\n- All members of B appear in the permutation before any of the members of A.<br><br>\nHow many permutations of U separate A from B?",
+      "options": [
+        "[latex] n![/latex] ",
+        "[latex]\\binom{n}{2k} (n-2k)![/latex] ",
+        "[latex]\\binom{n}{2k} (n-2k)!  (k!)^2[/latex] ",
+        "[latex]2 \\binom{n}{2k} (n-2k)!  (k!)^2[/latex] "
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Count the permutations step by step:<br>- Choose the 2k positions that A [latex]\\cup[/latex] B will occupy: [latex]\\binom{n}{2k}[/latex]<br>\n- Arrange the other [latex]n-2k[/latex] elements in the rest: [latex](n-2k)![/latex]<br>\n- In the chosen positions, put all of A first and then B, or B first and then A: 2 ways<br>\n- Arrange A among its k places and B among its k places: [latex](k!)^2[/latex]<br><br>\nTotal [latex]=2\\binom{n}{2k}(n-2k)!(k!)^2[/latex]<br><br>\n<b>Answer: [latex]2\\binom{n}{2k}(n-2k)!(k!)^2[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/399273/gate-cse-2023-question-38#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123139",
+      "sourceId": 1123139,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "Discrete Mathematics",
+      "topic": "Functions",
+      "questionType": "MSQ",
+      "question": "Let [latex] f:A\\rightarrow B[/latex] be an onto (or surjective) function, where [latex]A[/latex]  and [latex]B[/latex] are nonempty\nsets. Define an equivalence relation [latex] \\sim [/latex]  on the set [latex]A[/latex] as<br> [latex] a_1\\sim a_2 \\text{ if } f(a_1)=f(a_2),[/latex]  <br> where [latex] a_1, a_2  \\in A[/latex] . Let [latex] \\varepsilon =\\{[x]:x \\in A\\}[/latex]  be the set of all the equivalence classes\nunder [latex] \\sim [/latex]. Define a new mapping [latex] F: \\varepsilon \\rightarrow B[/latex]  as  <br>[latex]F([x]) = f(x),[/latex] for all the equivalence classes [latex][x][/latex] in [latex]  \\varepsilon[/latex]<br>Which of the following statements is/are TRUE?",
+      "options": [
+        "F is NOT well-defined.",
+        "F is an onto (or surjective) function.",
+        "F is a one-to-one (or injective) function.",
+        "F is a bijective function."
+      ],
+      "correctAnswer": [
+        1,
+        2,
+        3
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Check each property of F:<br>- <b>Well-defined</b>: if [x] = [y], then f(x) = f(y), so F gives the same value for every representative (option 1 FALSE).<br>\n- <b>Onto</b>: for any b in B, f is onto, so f(a) = b for some a, and F([a]) = b.<br>\n- <b>One-to-one</b>: F([x]) = F([y]) means f(x) = f(y), so [latex]x\\sim y[/latex] and [x] = [y].<br>\n- Onto and one-to-one [latex]\\rightarrow[/latex] <b>bijective</b>.<br><br>\n<b>Answer: Options 2, 3 and 4</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/399272/gate-cse-2023-question-39#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123141",
+      "sourceId": 1123141,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "MSQ",
+      "question": "Let [latex]X[/latex] be a set and [latex]2^X[/latex] denote the powerset of [latex]X[/latex].<br>\nDefine a binary operation [latex] \\Delta [/latex] on [latex]2^X[/latex] as follows:<br>[latex]A  \\Delta B=(A-B) \\cup (B-A)[/latex] <br>Let [latex] H=(2^X,\\Delta ) [/latex]. Which of the following statements about [latex]H[/latex] is/are correct?",
+      "options": [
+        "[latex]H[/latex] is a group.",
+        "Every element in [latex]H[/latex] has an inverse, but [latex]H[/latex] is NOT a group.",
+        "For every [latex]A \\in 2^X[/latex], the inverse of [latex]A[/latex] is the complement of [latex]A[/latex].",
+        "For every [latex]A \\in 2^X[/latex], the inverse of [latex]A[/latex] is [latex]A[/latex]."
+      ],
+      "correctAnswer": [
+        0,
+        3
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Check the group properties of symmetric difference on [latex]2^X[/latex]:<br>\n- Closed: [latex]A\\Delta B\\subseteq X[/latex]<br>\n- Associative: yes (it behaves like XOR on membership)<br>\n- Identity: [latex]\\phi[/latex], since [latex]A\\Delta\\phi=A[/latex]<br>\n- Inverse: [latex]A\\Delta A=\\phi[/latex], so every A is <b>its own inverse</b> (not its complement: [latex]A\\Delta A^c=X[/latex])<br><br>\n<b>Answer: H is a group; the inverse of A is A</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/399270/gate-cse-2023-question-41#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123143",
+      "sourceId": 1123143,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MSQ",
+      "question": "Consider a random experiment where two fair coins are tossed. Let A be the event\nthat denotes HEAD on both the throws, B be the event that denotes HEAD on\nthe first throw, and C be the event that denotes HEAD on the second throw.\nWhich of the following statements is/are TRUE?",
+      "options": [
+        "A and B are independent.",
+        "A and C are independent.",
+        "B and C are independent.",
+        "Prob(B|C) = Prob(B)"
+      ],
+      "correctAnswer": [
+        2,
+        3
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "[latex]P(A)=\\frac14,\\ P(B)=P(C)=\\frac12[/latex].<br><br>\n- A and B: [latex]P(A\\cap B)=P(A)=\\frac14\\ne P(A)P(B)=\\frac18[/latex] [latex]\\rightarrow[/latex] not independent (same for A and C).<br>\n- B and C: [latex]P(B\\cap C)=\\frac14=\\frac12\\cdot\\frac12[/latex] [latex]\\rightarrow[/latex] independent.<br>\n- So [latex]P(B|C)=P(B)[/latex] [latex]\\text{---}[/latex] TRUE.<br><br>\n<b>Answer: B and C are independent; Prob(B|C) = Prob(B)</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/399268/gate-cse-2023-question-43#a_list_title"
+      }
+    },
+    {
+      "id": "gate-cse-2023-1123145",
+      "sourceId": 1123145,
+      "year": 2023,
+      "set": null,
+      "exam": "GATE CSE 2023",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MSQ",
+      "question": "Let [latex]G[/latex] be a simple, finite, undirected graph with vertex set [latex] \\{v_1,...,v_n\\}[/latex]. Let [latex] \\Delta (G)[/latex]  \ndenote the maximum degree of  [latex]G[/latex] and let [latex] N=\\{1,2,...\\} [/latex]  denote the set of all possible\ncolors. Color the vertices of  [latex]G[/latex] using the following greedy strategy:\nfor [latex]i = 1,...,n[/latex]<br> [latex]color(v_i)\\leftarrow min\\{ j \\in N: \\text{  no neighbour of } v_i \\text{ is colored } j\\}[/latex]    <br>Which of the following statements is/are TRUE?",
+      "options": [
+        "This procedure results in a proper vertex coloring of [latex]G[/latex].",
+        "The number of colors used is at most [latex] \\Delta (G)+1[/latex].",
+        "The number of colors used is at most[latex] \\Delta (G)[/latex].",
+        "The number of colors used is equal to the chromatic number of [latex]G[/latex]."
+      ],
+      "correctAnswer": [
+        0,
+        1
+      ],
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Checking each statement:<br>- Each vertex gets the smallest colour not used by any neighbour, so no edge joins equal colours [latex]\\rightarrow[/latex] proper colouring [latex]\\text{---}[/latex] TRUE.<br>\n- A vertex has at most [latex]\\Delta(G)[/latex] neighbours, so among colours [latex]1\\ldots\\Delta+1[/latex] one is always free [latex]\\rightarrow[/latex] at most [latex]\\Delta(G)+1[/latex] colours [latex]\\text{---}[/latex] TRUE.<br>\n- [latex]K_n[/latex] needs n = [latex]\\Delta+1[/latex] colours, so \"at most [latex]\\Delta(G)[/latex]\" is FALSE.<br>\n- A bad vertex order can use more colours than the chromatic number (e.g. on some bipartite graphs) [latex]\\text{---}[/latex] FALSE.<br><br>\n<b>Answer: Options 1 and 2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2023",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/399266/gate-cse-2023-question-45#a_list_title"
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  :root {
+    --bg-canvas: #fff9fa;
+    --bg-card: #ffffff;
+    --bg-blush: #fdf2f8;
+    --border-rose: #fce7f3;
+    --text-plum: #3b2430;
+    --text-muted: #7a5b6b;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-plum);
+  }
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Soft pink scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #fff5f8;
+}
+::-webkit-scrollbar-thumb {
+  background: #f9a8d4;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f472b6;
+}
+
+/* Rendered PYQ rich content styling */
+.pyq-rich-content {
+  line-height: 1.7;
+  word-break: break-word;
+}
+.pyq-rich-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0.85rem auto;
+  border-radius: 0.75rem;
+  border: 1px solid #fce7f3;
+  background: #ffffff;
+  padding: 0.35rem;
+}
+.pyq-rich-content table {
+  width: auto;
+  max-width: 100%;
+  margin: 0.85rem 0;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  overflow-x: auto;
+  display: block;
+}
+.pyq-rich-content th,
+.pyq-rich-content td {
+  border: 1px solid #fbcfe8;
+  padding: 0.45rem 0.75rem;
+  text-align: left;
+}
+.pyq-rich-content th {
+  background-color: #fdf2f8;
+  font-weight: 600;
+}
+.pyq-rich-content pre,
+.pyq-rich-content code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.88em;
+  background-color: #fdf2f8;
+  border-radius: 0.375rem;
+}
+.pyq-rich-content pre {
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  border: 1px solid #fce7f3;
+  margin: 0.65rem 0;
+}
+.pyq-rich-content code {
+  padding: 0.12rem 0.35rem;
+}
+.pyq-rich-content .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.35rem 0;
+  margin: 0.5rem 0;
+}
+.pyq-rich-content .katex {
+  font-size: 1.04em;
+}

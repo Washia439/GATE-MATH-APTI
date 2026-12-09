@@ -1,0 +1,506 @@
+{
+  "year": 2006,
+  "status": "available",
+  "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+  "sets": [],
+  "totalQuestions": 18,
+  "totalMarks": 18,
+  "subjectCounts": {
+    "Engineering Mathematics": 2,
+    "Discrete Mathematics": 16,
+    "General Aptitude": 0
+  },
+  "typeCounts": {
+    "MCQ": 18,
+    "MSQ": 0,
+    "NAT": 0
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2006-1106101",
+      "sourceId": 1106101,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Consider the polynomial [latex]p(x)=a_{0}+a_{1}x+a_{2}x^{2} + a_{3}x^{3}[/latex], where [latex]a_{i}\\neq 0,\\forall i[/latex]. The minimum number of multiplications needed to evaluate p on an input x is:",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "9"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/792/gate2006-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106123",
+      "sourceId": 1106123,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "F is an nxn real matrix. b is an nx1 real vector. Suppose there are two nx1\nvectors, u and v such that u[latex]\\neq[/latex]v , and Fu=b, Fv=b.\n Which one of the following statements is false?",
+      "options": [
+        "Determinant of F is zero",
+        "There are an infinite number of solutions to Fx = b",
+        "There is an x[latex]\\neq[/latex]0 such that Fx = 0",
+        "F must have two identical rows"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/984/gate2006-23#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106102",
+      "sourceId": 1106102,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "MCQ",
+      "question": "Let X, Y, Z be sets of sizes x, y and z respectively. Let W=X[latex]\\times[/latex]Y and E be the\r\nset of all subsets of W. The number of functions from Z to E is",
+      "options": [
+        "[latex]Z^{2xy}[/latex]",
+        "[latex]Z*2^{xy}[/latex]",
+        "[latex]Z^{2x+y}[/latex]",
+        "[latex]2^{xyz}[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/881/gate2006-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106103",
+      "sourceId": 1106103,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Group Theory",
+      "questionType": "MCQ",
+      "question": "The set {1, 2, 3, 5, 7, 8, 9} under multiplication modulo 10 is not a group. Given\r\nbelow are four plausible reasons. Which one of them is false?",
+      "options": [
+        "It is not closed",
+        "2 does not have an inverse",
+        "3 does not have an inverse",
+        "8 does not have an inverse"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/882/gate2006-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106104",
+      "sourceId": 1106104,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Relation",
+      "questionType": "MCQ",
+      "question": "A relation R is defined on ordered pairs of integers as follows:<br>\n(x,y)R(u,v) if x[latex]\\lt[/latex]u and y[latex]\\gt[/latex]v. Then R is",
+      "options": [
+        "Neither a Partial Order nor an Equivalence Relation",
+        "A Partial Order but not a Total Order",
+        "A Total Order",
+        "An Equivalence Relation"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/883/gate2006-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106118",
+      "sourceId": 1106118,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "MCQ",
+      "question": "We are given a set [latex]X=\\{x_{1},...,x_{n}\\}[/latex] where [latex]x_{i}=2^{i}[/latex]. A sample [latex]S\\subseteq X[/latex]  is drawn by selecting each   [latex]x_{i}[/latex] independently with probability [latex]p_{i}=\\frac{1}{2}[/latex]. The expected value of the smallest number in sample S is:",
+      "options": [
+        "1/n",
+        "2",
+        "[latex]\\sqrt{n}[/latex]",
+        "n"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/979/gate2006-18#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106121",
+      "sourceId": 1106121,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "For each element in set of size 2n, an unbiased coin is tossed. The 2n coin tossed\nare independent. An element is chosen if the corresponding coin toss were head.\nThe probability that exactly n elements are chosen is",
+      "options": [
+        "[latex]\\frac{\\binom{2n}{n}}{4^{n}}[/latex]",
+        "[latex]\\frac{\\binom{2n}{n}}{2^{n}}[/latex]",
+        "[latex]\\frac{1}{\\binom{2n}{n}}[/latex]",
+        "[latex]\\frac{1}{2}[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/982/gate2006-21#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106122",
+      "sourceId": 1106122,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "MCQ",
+      "question": "Let E,F and G be finite sets.<br>\nLet X=(E [latex]\\cap[/latex]F) - (F[latex]\\cap[/latex]G) and Y = (E - (E[latex]\\cap[/latex]G)) - (E - F).  <br> Which one of the\nfollowing is true?",
+      "options": [
+        "[latex]X\\subset Y[/latex]",
+        "[latex]X\\supset Y[/latex]",
+        "X=Y",
+        "[latex]X-Y\\neq \\phi[/latex] and [latex]Y-X\\neq \\phi[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/983/gate2006-22#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106124",
+      "sourceId": 1106124,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "MCQ",
+      "question": "Given a set of elements N = {1,2,...,n} and two arbitrary subsets A[latex]\\subseteq[/latex]N and\nB[latex]\\subseteq[/latex]N , how many of the n! permutations p from N to N satisfy min[p(A)]=min[p(B)], where min(S) is the smallest integer in the set of integers S and\np(S) is the set of integers obtained by applying permutation p to each element of S ?",
+      "options": [
+        "[latex](n-|A\\cup B|)|A||B|[/latex]",
+        "[latex](|A|^{2}+|B|^{2})n^{2}[/latex]",
+        "[latex]n!(|A\\cap B|/|A\\cup B|)[/latex]",
+        "[latex]|A\\cap B|^{2}/\\binom{n}{|A\\cup B|^{2}}[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/987/gate2006-24#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106125",
+      "sourceId": 1106125,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "MCQ",
+      "question": "Let S={1,2,3....,m},m [latex]\\gt [/latex] 3. Let [latex]X_{1},...,X_{n}[/latex] be subsets of S each of size 3.\r\nDefine a function f from S to the set of natural numbers as, f(i) is the number of sets [latex]X_{j}[/latex] that contain the element i. That is [latex]f(i)=|\\{j|i\\in X_{j}\\}|[/latex]. Then [latex]\\sum_{i=1}^{m}f(i)[/latex]",
+      "options": [
+        "3m",
+        "3n",
+        "2m+1",
+        "2n+1"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/988/gate2006-25#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106126",
+      "sourceId": 1106126,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Which one of the first order predicate calculus statements given below correctly\nexpresses the following English statement? <br><br>Tigers and lions attack if they are hungry or threatened.",
+      "options": [
+        "[latex]\\forall x [/latex] [latex][(tiger(x)\\wedge lion(x))\\rightarrow [/latex] [latex]\\{(hungry(x)\\vee theatened(x))\\rightarrow attacks(x)\\}][/latex] ",
+        "[latex]\\forall x [/latex] [latex][(tiger(x)\\vee lion(x))\\rightarrow [/latex] [latex]\\{(hungry(x)\\vee theatened(x))\\wedge attacks(x)\\}][/latex]",
+        "[latex]\\forall x[/latex] [latex][(tiger(x)\\vee lion(x))\\rightarrow [/latex] [latex] \\{attacks (x)\\rightarrow (hungry(x)\\wedge theatened(x))\\}][/latex]",
+        "[latex]\\forall x [/latex] [latex][(tiger(x)\\vee lion(x))\\rightarrow [/latex] [latex] \\{(hungry(x)\\vee theatened(x))\\rightarrow attacks(x)\\}][/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/989/gate2006-26#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106127",
+      "sourceId": 1106127,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Consider the following propositional statements: <br> [latex]P1:((A\\wedge B)\\rightarrow C)\\equiv (A\\rightarrow C)\\wedge (B\\rightarrow C)[/latex] <br> [latex] P2:((A\\vee B)\\rightarrow C)\\equiv (A\\rightarrow C)\\vee (B\\rightarrow C) [/latex]<br> Which one of the following is true?",
+      "options": [
+        "P1 is a tautology, but not P2",
+        "P2 is a tautology, but not P1",
+        "P1 and P2 are both tautologies",
+        "Both P1 and P2 are not tautologies"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/990/gate2006-27#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106131",
+      "sourceId": 1106131,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "Let SHAM3 be the problem of finding a Hamiltonian cycle in a graph G=(V,E) with |V| divisible by 3 and DHAM3 be the problem of determining if a Hamltonian cycle exists in such graphs. Which one of the following is true?",
+      "options": [
+        "Both DHAM3 and SHAM3 are NP-hard",
+        "SHAM3 is NP-hard, but DHAM3 is not",
+        "DHAM3 is NP-hard, but SHAM3 is not",
+        "Neither DHAM3 nor SHAM3 is NP-hard"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/994/gate2006-31#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106148",
+      "sourceId": 1106148,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "Let T be a depth first search tree in a undirected graph G Vertices u and v are\nleaves of this tree T. The degrees of both u and v in G are at least 2. Which one\nof the following statements is true?",
+      "options": [
+        "There must exist a vertex w adjacent to both u and v in G",
+        "There must exist a vertex w whose removal disconnects u and v in G",
+        "There must be exist a cycle in G containing u and v",
+        "There must exist a cycle in G containing u and all its neighbours in G"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1824/gate2006-48#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106150",
+      "sourceId": 1106150,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "MCQ",
+      "question": "A set X can be represented by an array x[n] as follows <br> [latex]x[i]=\\left\\{\\begin{matrix} 1 &if  i\\in X \\\\ 0&  otherwise \\end{matrix}\\right.[/latex] <br> Consider the following algorithm in which x,y and z are boolean arrays of size n;\r\n<pre><code>algorithm zzz(x[] , y[], z [])\r\n{\r\n   int i;\r\n   for (i=O; i < n; ++i)\r\n         z[i] = (x[i] ^ ~y[i]) V (~x[i] ^ y[i])\r\n}</pre></code>\r\nThe set Z computed by the algorithm is",
+      "options": [
+        "[latex](X\\cap Y)[/latex]",
+        "[latex](X\\cup Y)[/latex]",
+        "[latex](X-Y)\\cap(Y-X)[/latex]",
+        "[latex](X-Y)\\cup(Y-X)[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1828/gate2006-50#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106171",
+      "sourceId": 1106171,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "The [latex]2^{n}[/latex] vertices of graph G correspond to all subsets of a set of size n, for [latex]n\\geq 6[/latex]. Two vertices of G are adjacent if and only if the corresponding sets intersect in exactly two elements. <br> <br> The number of vertices of degree zero in G is",
+      "options": [
+        "1",
+        "n",
+        "n+1",
+        "[latex]2^{n}[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1850/gate2006-71#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106172",
+      "sourceId": 1106172,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "The [latex]2^{n}[/latex] vertices of graph G correspond to all subsets of a set of size n, for [latex]n\\geq 6[/latex]. Two vertices of G are adjacent if and only if the corresponding sets intersect in exactly two elements. <br><br>  The maximum degree of a vertex in G is",
+      "options": [
+        "[latex]\\binom{n/2}{2}2^{n/2}[/latex]",
+        "[latex]2^{n-2}[/latex]",
+        "[latex]2^{n-3}[/latex]x3",
+        "[latex]2^{n-1}[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/43566/gate2006-72#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2006-1106173",
+      "sourceId": 1106173,
+      "year": 2006,
+      "set": null,
+      "exam": "GATE CSE 2006",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "The [latex]2^{n}[/latex] vertices of graph G correspond to all subsets of a set of size n, for [latex]n\\geq 6[/latex]. Two vertices of G are adjacent if and only if the corresponding sets intersect in exactly two elements. <br><br>   The number of connected components in G is",
+      "options": [
+        "n",
+        "n+2",
+        "[latex]2^{n/2}[/latex]",
+        "[latex]\\frac{2^{n}}{n}[/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2006",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/43567/gate2006-73#a_list"
+      }
+    }
+  ]
+}

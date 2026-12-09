@@ -1,0 +1,496 @@
+{
+  "year": 2020,
+  "status": "available",
+  "note": null,
+  "sets": [],
+  "totalQuestions": 18,
+  "totalMarks": 28,
+  "subjectCounts": {
+    "Engineering Mathematics": 2,
+    "Discrete Mathematics": 6,
+    "General Aptitude": 10
+  },
+  "typeCounts": {
+    "MCQ": 13,
+    "MSQ": 0,
+    "NAT": 5
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2020-1120156",
+      "sourceId": 1120156,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Raman is confident of speaking English _______six months as he has been practising regularly_______the last three weeks.",
+      "options": [
+        "during, for",
+        "for, since",
+        "for, in",
+        "within, for"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"<b>within</b> six months\" = before six months are over; \"<b>for</b> the last three weeks\" = a period of time continuing up to now.<br><br>\n<b>Answer: within, for</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/333240/gate-cse-2020-question-ga-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120157",
+      "sourceId": 1120157,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "His knowledge of the subject was excellent but his classroom performance was_______.",
+      "options": [
+        "extremely poor",
+        "good",
+        "desirable",
+        "praiseworthy"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"But\" signals a contrast with \"excellent\" knowledge, so his classroom performance must be bad: <b>extremely poor</b>.<br><br>\n<b>Answer: extremely poor</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/333239/gate-cse-2020-question-ga-2#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120158",
+      "sourceId": 1120158,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Select the word that fits the analogy:\n<br><br>\nCook : Cook :: Fly : _______",
+      "options": [
+        "Flyer",
+        "Flying",
+        "Flew",
+        "Flighter"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "The verb \"cook\" also names the person who cooks (a cook). For \"fly\", the person who flies is a <b>flyer</b>.<br><br>\n<b>Answer: Flyer</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/333238/gate-cse-2020-question-ga-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120159",
+      "sourceId": 1120159,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "The dawn of the 21st century witnessed the melting glaciers oscillating between giving too much and too little to billions of people who depend on them for fresh water. The UN climate report estimates that without deep cuts to man-made emissions, at least 30% of the northern hemisphere's surface permafrost could melt by the end of the century. Given this situation of imminent global exodus of billions of people displaced by rising seas, nation-states need to rethink their carbon footprint for political concerns, if not for environmental ones.<br><br>\n\nWhich one of the following statements can be inferred from the given passage?",
+      "options": [
+        "Nation-states do not have environmental concerns.",
+        "Nation-states are responsible for providing fresh water to billions of people.",
+        "Billions of people are responsible foe man-made emissions.",
+        "Billions of people are affected by melting glaciers."
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "The passage says glaciers give too much or too little water to billions who depend on them, and that billions may be displaced by rising seas. So billions of people are affected by melting glaciers. The other options are not stated.<br><br>\n<b>Answer: Billions of people are affected by melting glaciers</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/333237/gate-cse-2020-question-ga-4#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120160",
+      "sourceId": 1120160,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "There are multiple routes to reach from node 1 to node 2, as shown in the network.   <br><img src=\"/pyq/images/GATE_CS_20201_q60.jpg\" /><br>\n  The cost of travel on an edge between two nodes is given in rupees. Nodes 'a', 'b', 'c', 'd', 'e', and 'f' are toll booths. The toll price at toll booths marked 'a' and 'e' is Rs. 200, and is Rs. 100 for the other toll booths. Which is the cheapest route from node 1 to node 2?",
+      "options": [
+        "1 - a - c - 2",
+        "1 - f - b - 2",
+        "1 - b - 2",
+        "1 - f - e - 2"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Total cost = edge costs + tolls (a, e = 200; others = 100):<br>\n- 1-a-c-2: 200 + 100 + 100 + 200 + 100 = 700<br>\n- <b>1-f-b-2</b>: 100 + 0 + 200 + 100 + 100 = <b>500</b><br>\n- 1-b-2: 300 + 200 + 100 = 600<br>\n- 1-f-e-2: 100 + 100 + 200 + 100 + 200 = 700<br><br>\n<b>Answer: 1 - f - b - 2</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/333236/gate-cse-2020-question-ga-5#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120161",
+      "sourceId": 1120161,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Goods and Services Tax (GST) is an indirect tax introduced in India in 2017 that is imposed on the supply of goods and services, and it subsumes all indirect taxes except few. It is a destination-based tax imposed on goods and services used, and it is not imposed at the point of origin from where goods come. GST also has a few components specific to state governments, central government  and Union Territories (UTs).<br><br>\n\nWhich one of the following statements can be inferred from the given passage?",
+      "options": [
+        "GST is imposed on the production of goods and services.",
+        "GST includes all indirect taxes.",
+        "GST does not have a component specific to UT.",
+        "GST is imposed at the point of usage of goods and services."
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "GST is a <b>destination-based</b> tax on goods and services used, not imposed at the point of origin. So it is imposed at the point of usage.<br><br>\nIt does not include all indirect taxes (\"except few\") and it has a UT component, so the other options contradict the passage.<br><br>\n<b>Answer: GST is imposed at the point of usage of goods and services</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/333235/gate-cse-2020-question-ga-6#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120162",
+      "sourceId": 1120162,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "If P=3, R=27, T=243, then Q + S = ________",
+      "options": [
+        "40",
+        "80",
+        "90",
+        "110"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "P, Q, R, S, T are consecutive powers of 3: P = [latex]3^1[/latex], Q = [latex]3^2[/latex] = 9, R = [latex]3^3[/latex] = 27, S = [latex]3^4[/latex] = 81, T = [latex]3^5[/latex] = 243.<br><br>\nQ + S = 9 + 81 = 90<br><br>\n<b>Answer: 90</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/333234/gate-cse-2020-question-ga-7#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120163",
+      "sourceId": 1120163,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The figure below shows an annular ring with outer and inner as b and a, respectively. The annular space has been painted in the form of blue colour circles touching the outer and inner periphery of annular space. If maximum n number of circles can be painted, then the unpainted area available in annular space is _____.<br><img src=\"/pyq/images/GATE_CS_20201_q63.jpg\" /><br>",
+      "options": [
+        "[latex]\\pi [(b^{2}-a^{2})-\\frac{n}{4}(b-a)^{2}][/latex]",
+        "[latex]\\pi [(b^{2}-a^{2})-n(b-a)^{2}][/latex]",
+        "[latex]\\pi [(b^{2}-a^{2})+\\frac{n}{4}(b-a)^{2}][/latex]",
+        "[latex]\\pi [(b^{2}-a^{2})+n(b-a)^{2}][/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Each circle touches both rings, so its diameter = b [latex]-[/latex] a and its area = [latex]\\pi\\frac{(b-a)^2}{4}[/latex].<br><br>\nUnpainted area = ring area [latex]-[/latex] n circles = [latex]\\pi(b^2-a^2)-n\\pi\\frac{(b-a)^2}{4}=\\pi\\left[(b^2-a^2)-\\frac n4(b-a)^2\\right][/latex]<br><br>\n<b>Answer: Option 1</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/333233/gate-cse-2020-question-ga-8#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120164",
+      "sourceId": 1120164,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Two straight lines are drawn perpendicular to each other in X-Y plane. If [latex]\\alpha[/latex] and [latex]\\beta[/latex] are the acute angles the straight lines make with the X-axis, then [latex]\\alpha +\\beta[/latex] is ________.",
+      "options": [
+        "[latex]60^{\\circ}[/latex]",
+        "[latex]90^{\\circ}[/latex]",
+        "[latex]120^{\\circ}[/latex]",
+        "[latex]180^{\\circ}[/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "If one line makes acute angle [latex]\\alpha[/latex] with the X-axis, a perpendicular line makes [latex]90^\\circ+\\alpha[/latex], i.e. an acute angle of [latex]90^\\circ-\\alpha[/latex] with the axis.<br><br>\n[latex]\\alpha+\\beta=\\alpha+(90^\\circ-\\alpha)=90^\\circ[/latex]<br><br>\n<b>Answer: [latex]90^\\circ[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/333232/gate-cse-2020-question-ga-9#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120165",
+      "sourceId": 1120165,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The total revenue of a company during 2014 - 2018 is shown in the bar graph. If the total expenditure of the company in each year is 500 million rupees, then the aggregate profit or loss (in percentage) on the total expenditure of the company during 2014 - 2018 is ___________.<br><br><img src=\"/pyq/images/GATE_CS_20201_q65.jpg\"/><br>",
+      "options": [
+        "16.67%  profit",
+        "16.67%  loss",
+        "20%  profit",
+        "20%  loss"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Total revenue = 500 + 700 + 800 + 600 + 400 = 3000 million.<br>\nTotal expenditure = 5 [latex]\\times[/latex] 500 = 2500 million.<br><br>\nProfit = 500 million = 500/2500 [latex]\\times[/latex] 100 = 20% of expenditure.<br><br>\n<b>Answer: 20% profit</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/333231/gate-cse-2020-question-ga-10#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120101",
+      "sourceId": 1120101,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "Consider the functions <br><br>I. [latex]e^{-x}[/latex] <br>II. [latex]x^2-\\sin x[/latex] <br>III. [latex]\\sqrt{x^3+1}[/latex] <br> <br> \nWhich of the above functions is/are increasing everywhere in  [0,1] ?",
+      "options": [
+        "III only",
+        "II only",
+        "II and III only",
+        "I and III only"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Check the derivative on [0, 1]:<br>\n- I: [latex](e^{-x})'=-e^{-x} \\lt 0[/latex] [latex]\\rightarrow[/latex] decreasing.<br>\n- II: [latex]2x-\\cos x[/latex] is [latex]-1[/latex] at x = 0 [latex]\\rightarrow[/latex] decreasing near 0.<br>\n- III: [latex]\\frac{3x^2}{2\\sqrt{x^3+1}}\\ge0[/latex] [latex]\\rightarrow[/latex] increasing on the whole interval.<br><br>\n<b>Answer: III only</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/333230/gate2020-cs-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120127",
+      "sourceId": 1120127,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Let A and B be two nxn matrices over real numbers. Let rank(M) and det(M) denote the rank and determinant of a matrix M, respectively. Consider the following statements. <br><br>\nI.    rank(AB)=rank (A)rank (B)<br>\nII.  det(AB)=det(A)det(B)<br>\nIII. rank(A+B) [latex]\\leq[/latex] rank (A) + rank (B)<br>\nIV. det(A+B) [latex]\\leq[/latex] det(A) + det(B)<br><br>\nWhich of the above statements are TRUE?",
+      "options": [
+        "I and II only",
+        "I and IV only",
+        "II and III only",
+        "III and IV only"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Use A = B = I (n = 2):<br>\n- I: rank(AB) = 2 but rank(A)rank(B) = 4 [latex]\\text{---}[/latex] FALSE.<br>\n- II: det(AB) = det(A)det(B) is always true [latex]\\text{---}[/latex] TRUE.<br>\n- III: rank is subadditive: [latex]rank(A+B)\\le rank(A)+rank(B)[/latex] [latex]\\text{---}[/latex] TRUE.<br>\n- IV: det(2I) = 4 [latex]\\gt[/latex] det(I) + det(I) = 2 [latex]\\text{---}[/latex] FALSE.<br><br>\n<b>Answer: II and III only</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/333204/gate2020-cs-27#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120117",
+      "sourceId": 1120117,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "Discrete Mathematics",
+      "topic": "Relation",
+      "questionType": "NAT",
+      "question": "Let [latex]R[/latex] be the set of all binary relations on the set {1,2,3}. Suppose a relation is chosen from [latex]R[/latex] at random. The probability that the chosen relation is reflexive (round off to 3 decimal places) is ______.",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.125,
+        "max": 0.125
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "A relation on a 3-element set is any subset of the [latex]3\\times3=9[/latex] pairs [latex]\\rightarrow[/latex] [latex]2^9[/latex] relations.<br>\nReflexive: the 3 pairs (a, a) must be included; the other 6 are free [latex]\\rightarrow[/latex] [latex]2^6[/latex].<br><br>\n[latex]P=\\frac{2^6}{2^9}=\\frac18=0.125[/latex]<br><br>\n<b>Answer: 0.125</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/333214/gate2020-cs-17#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120118",
+      "sourceId": 1120118,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "Discrete Mathematics",
+      "topic": "Group Theory",
+      "questionType": "NAT",
+      "question": "Let G be a group of 35 elements. Then the largest possible size of a subgroup of G other than G itself is _______.",
+      "options": [],
+      "correctAnswer": {
+        "min": 7,
+        "max": 7
+      },
+      "marks": 1,
+      "negativeMarking": 0,
+      "explanation": "By Lagrange's theorem, the order of a subgroup divides the order of the group. Divisors of 35: 1, 5, 7, 35.<br><br>\nExcluding G itself, the largest possible is 7 (a group of order 35 is cyclic and has subgroups of every divisor order).<br><br>\n<b>Answer: 7</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/333213/gate2020-cs-18#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120139",
+      "sourceId": 1120139,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Which one of the following predicate formulae is NOT logically valid?\n<br>\nNote that W is a predicate formula without any free occurrence of x.",
+      "options": [
+        "[latex]\\forall x(p(x)\\vee W)\\equiv \\forall xp(x)\\vee W[/latex]",
+        "[latex]\\exists x(p(x)\\wedge W)\\equiv \\exists xp(x)\\wedge W[/latex]",
+        "[latex]\\forall x(p(x)\\rightarrow W)\\equiv \\forall xp(x)\\rightarrow W[/latex]",
+        "[latex]\\exists x(p(x)\\rightarrow W)\\equiv \\forall xp(x)\\rightarrow W[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Since x is not free in W:<br>\n- [latex]\\forall x(p(x)\\vee W)\\equiv\\forall x\\,p(x)\\vee W[/latex] [latex]\\text{---}[/latex] valid.<br>\n- [latex]\\exists x(p(x)\\wedge W)\\equiv\\exists x\\,p(x)\\wedge W[/latex] [latex]\\text{---}[/latex] valid.<br>\n- [latex]\\forall x(p(x)\\rightarrow W)\\equiv\\forall x(\\neg p(x)\\vee W)\\equiv\\neg\\exists x\\,p(x)\\vee W\\equiv\\exists x\\,p(x)\\rightarrow W[/latex], <b>not</b> [latex]\\forall x\\,p(x)\\rightarrow W[/latex] [latex]\\text{---}[/latex] not valid.<br>\n- [latex]\\exists x(p(x)\\rightarrow W)\\equiv\\neg\\forall x\\,p(x)\\vee W\\equiv\\forall x\\,p(x)\\rightarrow W[/latex] [latex]\\text{---}[/latex] valid.<br><br>\n<b>Answer: Option 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/333192/gate2020-cs-39#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120142",
+      "sourceId": 1120142,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "Discrete Mathematics",
+      "topic": "Combination",
+      "questionType": "NAT",
+      "question": "The number of permutations of the characters in LILAC so that no character appears in its original position, if the two L's are indistinguishable, is ______.",
+      "options": [],
+      "correctAnswer": {
+        "min": 12,
+        "max": 12
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Positions: 1 L, 2 I, 3 L, 4 A, 5 C. The two L's cannot use positions 1 or 3, so they take 2 of {2, 4, 5}:<br>\n- L's at {2, 4}: I, A, C fill 1, 3, 5 with C not at 5 [latex]\\rightarrow[/latex] 3! [latex]-[/latex] 2 = 4<br>\n- L's at {2, 5}: fill 1, 3, 4 with A not at 4 [latex]\\rightarrow[/latex] 4<br>\n- L's at {4, 5}: fill 1, 2, 3 with I not at 2 [latex]\\rightarrow[/latex] 4<br><br>\nTotal = 12<br><br>\n<b>Answer: 12</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/333189/gate2020-cs-42#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120145",
+      "sourceId": 1120145,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "NAT",
+      "question": "For n[latex]\\gt[/latex]2, let [latex]a \\in \\{0,1\\}^n[/latex] be a non-zero vector. Suppose that x is chosen uniformly at random from [latex]\\{0,1\\}^n[/latex]. Then, the probability that [latex]\\sum_{i=1}^{n}a_ix_i[/latex] is an odd number is______",
+      "options": [],
+      "correctAnswer": {
+        "min": 0.5,
+        "max": 0.5
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "Pick an index j with [latex]a_j=1[/latex]. For any fixed values of the other [latex]x_i[/latex], flipping [latex]x_j[/latex] changes the parity of the sum. So exactly half of all x make it odd.<br><br>\n<b>Answer: 0.5</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/333186/gate2020-cs-45#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2020-1120152",
+      "sourceId": 1120152,
+      "year": 2020,
+      "set": null,
+      "exam": "GATE CSE 2020",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "NAT",
+      "question": "Graph G is obtained by adding vertex s to [latex]K_{3,4}[/latex] and making s adjacent to every vertex of [latex]K_{3,4}[/latex]. The minimum number of colours required to edge-colour G is _______",
+      "options": [],
+      "correctAnswer": {
+        "min": 7,
+        "max": 7
+      },
+      "marks": 2,
+      "negativeMarking": 0,
+      "explanation": "s is joined to all 3 + 4 = 7 vertices, so deg(s) = 7, and the edges at s need 7 different colours. So at least 7 colours.<br><br>\n7 is enough: give s's edges colours 1-7. Each vertex of [latex]K_{3,4}[/latex] has degree at most 5 in G and has already used one colour, and the [latex]K_{3,4}[/latex] edges can be coloured with the remaining colours.<br><br>\n<b>Answer: 7</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2020",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/333179/gate2020-cs-52#a_list"
+      }
+    }
+  ]
+}

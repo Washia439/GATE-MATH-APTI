@@ -1,0 +1,317 @@
+{
+  "year": 2000,
+  "status": "available",
+  "note": "General Aptitude was introduced in GATE from 2010 onwards; Engineering & Discrete Mathematics questions are available.",
+  "sets": [],
+  "totalQuestions": 11,
+  "totalMarks": 11,
+  "subjectCounts": {
+    "Engineering Mathematics": 4,
+    "Discrete Mathematics": 7,
+    "General Aptitude": 0
+  },
+  "typeCounts": {
+    "MCQ": 11,
+    "MSQ": 0,
+    "NAT": 0
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2000-1101903",
+      "sourceId": 1101903,
+      "year": 2000,
+      "set": null,
+      "exam": "GATE CSE 2000",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "The determinant of the matrix<br>[latex]\\begin{bmatrix}2 &0 &0 &0 \\\\ 8& 1& 7& 2\\\\ 2& 0&2 &0 \\\\ 9&0 & 6 & 1 \\end{bmatrix}[/latex]",
+      "options": [
+        "4",
+        "0",
+        "15",
+        "20"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2000",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/626/gate2000-1-3"
+      }
+    },
+    {
+      "id": "gate-cse-2000-1101924",
+      "sourceId": 1101924,
+      "year": 2000,
+      "set": null,
+      "exam": "GATE CSE 2000",
+      "subject": "Engineering Mathematics",
+      "topic": "Numerical Method",
+      "questionType": "MCQ",
+      "question": "X, Y and Z are closed intervals of unit length on the real line. The overlap of X and Y is half a unit. The overlap of Y and Z is also half a unit. Let the overlap of X and Z be k units. Which of the following is true?",
+      "options": [
+        "k must be 1",
+        "k must be 0",
+        "k can take any value between 0 and 1",
+        "None of the above"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2000",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/648/gate2000-2-1"
+      }
+    },
+    {
+      "id": "gate-cse-2000-1101926",
+      "sourceId": 1101926,
+      "year": 2000,
+      "set": null,
+      "exam": "GATE CSE 2000",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "Let [latex]S = \\sum_{i=3}^{100} i \\log_{2} i[/latex], and [latex]T = \\int_{2}^{100} x \\log_{2}x dx.[/latex]<br>\nWhich of the following statements is true?",
+      "options": [
+        " [latex]S \\gt T [/latex]",
+        " [latex]S = T [/latex]",
+        " [latex]S \\lt T [/latex] and  [latex]2S \\gt T [/latex]",
+        " [latex]2S \\leq T[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2000",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/650/gate2000-2-3"
+      }
+    },
+    {
+      "id": "gate-cse-2000-1101927",
+      "sourceId": 1101927,
+      "year": 2000,
+      "set": null,
+      "exam": "GATE CSE 2000",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "A polynomial p(x) satisfies the following:<br>\np(1) = p(3) = p(5) = 1 <br>\np(2) = p(4) = -1<br>\nThe minimum degree of such a polynomial is",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2000",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/651/gate2000-2-4"
+      }
+    },
+    {
+      "id": "gate-cse-2000-1101901",
+      "sourceId": 1101901,
+      "year": 2000,
+      "set": null,
+      "exam": "GATE CSE 2000",
+      "subject": "Discrete Mathematics",
+      "topic": "Combination",
+      "questionType": "MCQ",
+      "question": "The minimum number of cards to be dealt from an arbitrarily shuffled deck of 52 cards to guarantee that three cards are from same suit is",
+      "options": [
+        "3",
+        "8",
+        "9",
+        "12"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2000",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/624/gate2000-1-1"
+      }
+    },
+    {
+      "id": "gate-cse-2000-1101913",
+      "sourceId": 1101913,
+      "year": 2000,
+      "set": null,
+      "exam": "GATE CSE 2000",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "The most appropriate matching for the following pairs is: <br>[latex]\\begin{array}{|l|l|}\\hline \\text{X: depth first search} & \\text{1: heap } \\\\\\hline \\text{Y: breadth first search} & \\text{2: queue} \\\\\\hline \\text{Z: sorting} & \\text{3: stack} \\\\\\hline \\end{array}[/latex]",
+      "options": [
+        "X - 1,  Y - 2,  Z - 3",
+        "X - 3,  Y - 1,  Z - 2",
+        "X - 3,  Y - 2,  Z - 1",
+        "X - 2,  Y - 3,  Z - 1"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2000",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/636/gate2000-1-13"
+      }
+    },
+    {
+      "id": "gate-cse-2000-1101925",
+      "sourceId": 1101925,
+      "year": 2000,
+      "set": null,
+      "exam": "GATE CSE 2000",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "[latex]E_{1}[/latex] and [latex]E_{2}[/latex]  are events in a probability space satisfying the following constraints:<br>\n[latex]Pr\\left ( E_{1} \\right ) = Pr\\left ( E_{2} \\right )[/latex]<br>\n[latex]Pr\\left ( E_{1}\\cup E_{2} \\right ) = 1[/latex]<br>\n[latex]E_{1}[/latex] and [latex]E_{2}[/latex] are independent\nThe value of Pr\\left ( E_{1} \\right ), the probability of the event E_{1},  is",
+      "options": [
+        "0",
+        "[latex]\\dfrac{1}{4}[/latex]",
+        "[latex]\\dfrac{1}{2}[/latex]",
+        "1"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2000",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/649/gate2000-2-2"
+      }
+    },
+    {
+      "id": "gate-cse-2000-1101928",
+      "sourceId": 1101928,
+      "year": 2000,
+      "set": null,
+      "exam": "GATE CSE 2000",
+      "subject": "Discrete Mathematics",
+      "topic": "Relation",
+      "questionType": "MCQ",
+      "question": "A relation R is defined on the set of integers as xRy iff (x + y) is even. Which of the following statements is true?",
+      "options": [
+        "R is not an equivalence relation",
+        "R is an equivalence relation having 1 equivalence class",
+        "R is an equivalence relation having 2 equivalence classes",
+        "R is an equivalence relation having 3 equivalence classes"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2000",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/652/gate2000-2-5"
+      }
+    },
+    {
+      "id": "gate-cse-2000-1101929",
+      "sourceId": 1101929,
+      "year": 2000,
+      "set": null,
+      "exam": "GATE CSE 2000",
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "questionType": "MCQ",
+      "question": "Let P(S) denotes the power set of set S. Which of the following is always true?",
+      "options": [
+        "[latex]P(P(S)) = P(S)[/latex]",
+        "[latex]P(S) \\cap P(P(S)) = \\{ \\emptyset \\}[/latex]",
+        "[latex]P(S) \\cap S = P(S)[/latex]",
+        "[latex]S \\notin P(S)[/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2000",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/653/gate2000-2-6"
+      }
+    },
+    {
+      "id": "gate-cse-2000-1101930",
+      "sourceId": 1101930,
+      "year": 2000,
+      "set": null,
+      "exam": "GATE CSE 2000",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Let a, b, c, d be propositions. Assume that the equivalence [latex]a \\Leftrightarrow ( b \\vee \\neg b) \\text{ and }b \\Leftrightarrow c[/latex] hold. Then the truth-value of the formula [latex](a \\land b) \\rightarrow (a \\land c) \\lor d[/latex] is always",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "Same as the truth-value of b",
+        "Same as the truth-value of d"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2000",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/654/gate2000-2-7"
+      }
+    },
+    {
+      "id": "gate-cse-2000-1101942",
+      "sourceId": 1101942,
+      "year": 2000,
+      "set": null,
+      "exam": "GATE CSE 2000",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "Let G be an undirected graph. Consider a depth-first traversal of G, and let T be the resulting depth-first search tree. Let u be a vertex in G and let v be the first new (unvisited) vertex visited after visiting u in the traversal. Which of the following statement is always true?",
+      "options": [
+        "u, v must be an edge in G, and u is a descendant of v in T",
+        "u, v must be an edge in G, and v is a descendant of u in T",
+        "If u, v is not an edge in G then u is a leaf in T",
+        "If u, v is not an edge in G then u and v must have the same parent in T"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Official step-by-step community solution is linked in the source reference.",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2000",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/4208/gate2000-2-19"
+      }
+    }
+  ]
+}

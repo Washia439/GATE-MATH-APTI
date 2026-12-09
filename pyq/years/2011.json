@@ -1,0 +1,506 @@
+{
+  "year": 2011,
+  "status": "available",
+  "note": null,
+  "sets": [],
+  "totalQuestions": 18,
+  "totalMarks": 28,
+  "subjectCounts": {
+    "Engineering Mathematics": 2,
+    "Discrete Mathematics": 6,
+    "General Aptitude": 10
+  },
+  "typeCounts": {
+    "MCQ": 18,
+    "MSQ": 0,
+    "NAT": 0
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2011-1111156",
+      "sourceId": 1111156,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Which of the following options is the closest in the meaning to the word below:\n<br>\nInexplicable",
+      "options": [
+        "Incomprehensible",
+        "Indelible",
+        "Inextricable",
+        "Infallible"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Inexplicable = cannot be explained or understood [latex]\\rightarrow[/latex] incomprehensible.<br><br>\n<b>Answer: Incomprehensible</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2165/gate-cse-2011-question-56#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111157",
+      "sourceId": 1111157,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "If [latex]\\log (\\text{P}) = (1/2)\\log (\\text{Q}) = (1/3)\\log (\\text{R})[/latex], then which of the following options is TRUE?",
+      "options": [
+        "[latex]\\text{P}^2 = \\text{Q}^3\\text{R}^2[/latex]",
+        "[latex]\\text{Q}^2 = \\text{PR}[/latex]",
+        "[latex]\\text{Q}^2 = \\text{R}^3\\text{P}[/latex]",
+        "[latex]\\text{R} = \\text{P}^2\\text{Q}^2[/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Let log P = k. Then log Q = 2k and log R = 3k.<br><br>\nlog(Q[latex]^2[/latex]) = 4k and log(PR) = k + 3k = 4k [latex]\\rightarrow[/latex] Q[latex]^2[/latex] = PR<br><br>\n<b>Answer: Q[latex]^2[/latex] = PR</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2166/gate-cse-2011-question-57#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111158",
+      "sourceId": 1111158,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Choose the most appropriate word(s) from the options given below to complete the following sentence.\n<br>\nI contemplated _________ Singapore for my vacation but decided against it.",
+      "options": [
+        "to visit",
+        "having to visit",
+        "visiting",
+        "for a visit"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"Contemplate\" is followed by a gerund (-ing form): \"contemplated visiting\".<br><br>\n<b>Answer: visiting</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2167/gate-cse-2011-question-58#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111159",
+      "sourceId": 1111159,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Choose the most appropriate word from the options given below to complete the following sentence.\n<br>\nIf you are trying to make a strong impression on your audience, you cannot do so by being understated, tentative or ________.",
+      "options": [
+        "hyperbolic",
+        "restrained",
+        "argumentative",
+        "indifferent"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "The blank must be like \"understated\" and \"tentative\" (holding back). \"Restrained\" fits.<br><br>\n<b>Answer: restrained</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2169/gate-cse-2011-question-59#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111160",
+      "sourceId": 1111160,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Choose the word from the options given below that is most nearly opposite in the meaning to the given word\n<br>\nAmalgamate",
+      "options": [
+        "merge",
+        "split",
+        "collect",
+        "separate"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Amalgamate = combine into one. Opposite: separate.<br><br>\n<b>Answer: separate</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2170/gate-cse-2011-question-60#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111161",
+      "sourceId": 1111161,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Few school curricula include a unit on how to deal with bereavement and grief, and\nyet all students at some point in their lives suffer from losses through death and parting.\n<br>\nBased on the above passage which topic would not be included in a unit on bereavement?",
+      "options": [
+        "how to write a letter of condolence",
+        "what emotional stages are passed through in the healing process",
+        "what the leading causes of death are",
+        "how to give support to a grieving friend"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "A bereavement unit is about coping with loss: emotions, condolence, supporting others. Leading causes of death is a medical/statistical topic, not about dealing with grief.<br><br>\n<b>Answer: what the leading causes of death are</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2171/gate-cse-2011-question-61#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111162",
+      "sourceId": 1111162,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "P,Q,R  and S are four types of dangerous microbes recently found in a human habitat. The area of each circle with its diameter printed in brackets represents the growth of a single microbe surviving human immunity system within 24 hours of entering the body. The danger to human beings varies proportionately with the toxicity, potency and growth attributed to a microbe shown in the figure below :  <br><img src=\"/pyq/images/GATE_CS_20111_q62.jpg\" /><br>\n    A pharmaceutical company is contemplating the development of a vaccine against the most dangerous microbe. Which microbe should the company target in its first attempt?",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Danger [latex]\\propto[/latex] potency [latex]\\times[/latex] growth (area [latex]\\propto d^2[/latex]) [latex]\\times[/latex] toxicity. A lower \"mg needed to destroy\" value means more toxic, so divide by it:<br><br>\n- P: 0.4 [latex]\\times[/latex] 2500 / 800 = 1.25<br>\n- Q: 0.5 [latex]\\times[/latex] 1600 / 600 = 1.33<br>\n- R: 0.4 [latex]\\times[/latex] 900 / 300 = 1.2<br>\n- S: 0.8 [latex]\\times[/latex] 400 / 200 = 1.6 (highest)<br><br>\n<b>Answer: S</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2172/gate-cse-2011-question-62#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111163",
+      "sourceId": 1111163,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The variable cost [latex](V)[/latex] of manufacturing a product varies according to the equation [latex]V=4q[/latex], where [latex]q[/latex] is the quantity produced. The fixed cost ([latex]F[/latex]) of production of same product reduces with q according to the equation [latex]F=\\frac{100}{q}[/latex]. How many units should be produced to minimize the total cost [latex](V+F)[/latex]?",
+      "options": [
+        "5",
+        "4",
+        "7",
+        "6"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Total cost C = 4q + 100/q.<br><br>\n[latex]\\frac{dC}{dq}=4-\\frac{100}{q^2}=0\\Rightarrow q^2=25\\Rightarrow q=5[/latex]<br><br>\n<b>Answer: 5</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2173/gate-cse-2011-question-63#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111164",
+      "sourceId": 1111164,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A transporter receives the same number of orders each day. Currently, he has some pending orders (backlog) to be shipped. If he uses 7 trucks, then at the end of the 4th day he can clear all the orders. Alternatively, if he uses only 3 trucks, then all the orders are cleared at the end of the 10th day. What is the minimum number of trucks required so that there will be no pending order at the end of 5th day?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Let backlog = B, new orders per day = d, one truck clears c orders per day.<br>\n- 7 [latex]\\times[/latex] 4c = B + 4d<br>\n- 3 [latex]\\times[/latex] 10c = B + 10d<br><br>\nSubtracting: 2c = 6d [latex]\\rightarrow[/latex] c = 3d, and B = 80d.<br><br>\nFor 5 days: N [latex]\\times[/latex] 5 [latex]\\times[/latex] 3d [latex]\\ge[/latex] 80d + 5d [latex]\\rightarrow[/latex] N [latex]\\ge[/latex] 5.67 [latex]\\rightarrow[/latex] 6 trucks<br><br>\n<b>Answer: 6</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2174/gate-cse-2011-question-64#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111165",
+      "sourceId": 1111165,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A container originally contains 10 litres of pure spirit. From this container, 1 litre of spirit replaced with 1 litre of water. Subsequently, 1 litre of the mixture is again replaced with 1 litre of water and this process is repeated one more time. How much spirit is now left in the container?",
+      "options": [
+        "7.58  litres",
+        "7.84  litres",
+        "7  litres",
+        "7.29  litres"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Each replacement keeps 9/10 of the spirit. After 3 replacements:<br><br>\n[latex]10\\times\\left(\\frac{9}{10}\\right)^3=7.29[/latex] litres<br><br>\n<b>Answer: 7.29 litres</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2175/gate-cse-2011-question-65#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111131",
+      "sourceId": 1111131,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "Given [latex]i=\\sqrt{-1}[/latex], what will be the evaluation of the definite integral [latex]\\int_{0}^{\\pi /2}\\frac{cosx + i sinx}{cosx -i sinx} dx[/latex]?",
+      "options": [
+        "0",
+        "2",
+        "i",
+        "[latex]-i[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "[latex]\\frac{\\cos x+i\\sin x}{\\cos x-i\\sin x}=\\frac{e^{ix}}{e^{-ix}}=e^{2ix}[/latex]<br><br>\n[latex]\\int_0^{\\pi/2}e^{2ix}dx=\\frac{e^{i\\pi}-1}{2i}=\\frac{-2}{2i}=-\\frac1i=i[/latex]<br><br>\n<b>Answer: i</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/2133/gate2011-31#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111140",
+      "sourceId": 1111140,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Consider the matrix as given below. <br>[latex]\\begin{bmatrix} 1 & 2&3 \\\\ 0& 4 & 7\\\\ 0&0 & 3 \\end{bmatrix}[/latex] <br> Which one of the following provides the CORRECT values of eigenvalues of the matrix?",
+      "options": [
+        "1,4,3",
+        "3,7,3",
+        "7,3,2",
+        "1,2,3"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "For an upper triangular matrix, the eigenvalues are the diagonal entries: 1, 4, 3.<br><br>\n<b>Answer: 1, 4, 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/2142/gate2011-40#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111103",
+      "sourceId": 1111103,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "If two fair coins are flipped and at least one of the outcomes is known to be a\nhead, what is the probability that both outcomes are heads?",
+      "options": [
+        "[latex]1/3[/latex]",
+        "[latex]1/4[/latex]",
+        "[latex]1/2[/latex]",
+        "[latex]2/3[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Outcomes with at least one head: HH, HT, TH (equally likely).<br><br>\nP(both heads) = 1/3<br><br>\n<b>Answer: 1/3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/2105/gate2011-3#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111117",
+      "sourceId": 1111117,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "Discrete Mathematics",
+      "topic": "Planar Graph",
+      "questionType": "MCQ",
+      "question": "K4 and Q3 are graphs with the following structures <br><img src=\"/pyq/images/GATE_CS_20111_q5.jpg\"/> Which one of the following statements is TRUE in relation to these graphs?",
+      "options": [
+        "K4 is planar while Q3 is not",
+        "Both K4 and Q3 are planar",
+        "Q3 is planar while K4 is not",
+        "Neither K4 not Q3 is planar"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Checking each statement:<br>- K4 can be drawn with one vertex inside the triangle of the other three, with no crossings.<br>\n- Q3 (cube) can be drawn as a square inside a square with corners joined, with no crossings.<br><br>\n<b>Answer: Both K4 and Q3 are planar</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/2119/gate2011-17#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111118",
+      "sourceId": 1111118,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "If the difference between the expectation of the square of random variable [latex](E[X^{2}])[/latex]  and the square of the expectation of the random variable [latex](E[X^{2}])[/latex] is denoted by R then",
+      "options": [
+        "R=0",
+        "R[latex]\\lt[/latex]0",
+        "R[latex] \\gt [/latex]0",
+        "R[latex]\\gt=[/latex]0"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]R=E[X^2]-(E[X])^2[/latex] is the variance of X, which can never be negative. It is 0 for a constant X.<br><br>\n<b>Answer: R [latex]\\ge[/latex] 0</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/2120/gate2011-18#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111130",
+      "sourceId": 1111130,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Which one of the following options is CORRECT given three positive integers x, y\nand z, and a predicate <br> [latex]P(x)=\\neg (x=1)\\wedge \\forall y(\\exists z(x=y*z))\\Rightarrow (y=x)\\vee (y=1)[/latex]",
+      "options": [
+        "P(x) being true means that x is a prime number",
+        "P(x) being true means that x is a number other than 1",
+        "P(x) is always true irrespective of the value of x",
+        "P(x) being true means that x has exactly two factors other than 1 and x"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "P(x): x [latex]\\ne[/latex] 1, and whenever y divides x (x = y[latex]\\cdot[/latex]z), y must be 1 or x.<br><br>\nSo x has no divisors other than 1 and itself, i.e. x is prime.<br><br>\n<b>Answer: P(x) being true means that x is a prime number</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/2132/gate2011-30#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111133",
+      "sourceId": 1111133,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "Consider a finite sequence of random values [latex]X=[x_{1},x_{2},...,x_{n}][/latex]. Let [latex]\\mu _{x}[/latex]\n be the mean\nand  [latex]\\sigma _{x}[/latex]\n be the standard deviation of X .Let another finite sequence Y of equal\nlength be derived from this as [latex]y_{i}=a*x_{i}+b[/latex], where a and b are positive\nconstants. Let Let [latex]\\mu _{y}[/latex]  be the mean and [latex]\\sigma _{y}[/latex] be the standard deviation of this\nsequence. Which one of the following statements is INCORRECT?",
+      "options": [
+        "Index position of mode of X in X is the same as the index position of mode of Y\nin Y.",
+        "Index position of median of X in X is the same as the index position of median\nof Y in Y.",
+        "[latex]\\mu _{y}=a\\mu _{x}+b[/latex]",
+        "[latex]\\sigma _{y }=a\\sigma _{x}+b[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Adding b shifts every value; multiplying by a (positive) scales the spread.<br><br>\n- Mean: [latex]\\mu_y=a\\mu_x+b[/latex] (correct)<br>\n- Mode and median keep their positions (order is preserved)<br>\n- Standard deviation: [latex]\\sigma_y=a\\sigma_x[/latex], b does not appear [latex]\\rightarrow[/latex] option 4 is INCORRECT<br><br>\n<b>Answer: [latex]\\sigma_y=a\\sigma_x+b[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/2135/gate2011-33#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2011-1111134",
+      "sourceId": 1111134,
+      "year": 2011,
+      "set": null,
+      "exam": "GATE CSE 2011",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "A deck of 5 cards (each carrying a distinct number from 1 to 5) is shuffled\nthoroughly. Two cards are then removed one at a time from the deck. What is\nthe probability that the two cards are selected with the number on the first card\nbeing one higher than the number on the second card?",
+      "options": [
+        "[latex]1/5[/latex]",
+        "[latex]4/25[/latex]",
+        "[latex]1/45[/latex]",
+        "[latex]2/5[/latex]"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Ordered pairs (first, second): 5 [latex]\\times[/latex] 4 = 20.<br><br>\nFavourable: (2, 1), (3, 2), (4, 3), (5, 4) = 4<br><br>\nProbability = 4/20 = 1/5<br><br>\n<b>Answer: 1/5</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2011",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/2136/gate2011-34#a_list"
+      }
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "year": 2012,
+  "status": "available",
+  "note": null,
+  "sets": [],
+  "totalQuestions": 21,
+  "totalMarks": 31,
+  "subjectCounts": {
+    "Engineering Mathematics": 3,
+    "Discrete Mathematics": 8,
+    "General Aptitude": 10
+  },
+  "typeCounts": {
+    "MCQ": 21,
+    "MSQ": 0,
+    "NAT": 0
+  },
+  "questions": [
+    {
+      "id": "gate-cse-2012-1112156",
+      "sourceId": 1112156,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "The cost function for a product in a firm is given by [latex]5q^2[/latex], where [latex]q[/latex] is the amount of production. The firm can sell the product at a market price of Rs. 50 per unit. The number of units to be produced by the firm such that the profit is maximized is",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "25"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Profit = 50q [latex]-[/latex] 5q[latex]^2[/latex]. [latex]\\frac{d}{dq}=50-10q=0\\Rightarrow q=5[/latex]<br><br>\n<b>Answer: 5</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2193/gate-cse-2012-question-56#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112157",
+      "sourceId": 1112157,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Choose the most appropriate alternative from the options given below to complete the following sentence:\n<br><br>\nDespite several _________ the mission succeeded in its attempt to resolve the conflict.",
+      "options": [
+        "attempts",
+        "setbacks",
+        "meetings",
+        "delegations"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"Despite\" needs something negative that the mission overcame: setbacks.<br><br>\n<b>Answer: setbacks</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2195/gate-cse-2012-question-57#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112158",
+      "sourceId": 1112158,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Which one of the following options is the closest in meaning to the word given below?\n<br><br>\nMitigate",
+      "options": [
+        "Diminish",
+        "Divulge",
+        "Dedicate",
+        "Denote"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Mitigate = make less severe [latex]\\rightarrow[/latex] diminish.<br><br>\n<b>Answer: Diminish</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2197/gate-cse-2012-question-58#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112159",
+      "sourceId": 1112159,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Choose the grammatically INCORRECT sentence:",
+      "options": [
+        "They gave us the money back less the service charges of Three Hundred rupees.",
+        "This country's expenditure is not less than that of Bangladesh.",
+        "The committee initially asked for a funding of Fifty Lakh rupees, but later settled for a lesser sum.",
+        "This country's expenditure on educational reforms is very less."
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"Less\" cannot be modified by \"very\" this way. It should be \"very little\" or \"very low\".<br><br>\n<b>Answer: This country's expenditure on educational reforms is very less</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2198/gate-cse-2012-question-59#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112160",
+      "sourceId": 1112160,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Choose the most appropriate alternative from the options given below to complete the following sentence:\n<br><br>\nSuresh's dog is the one ________ was hurt in the stampede.",
+      "options": [
+        "that",
+        "which",
+        "who",
+        "whom"
+      ],
+      "correctAnswer": 0,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "For an animal (not a person), use \"that\" or \"which\". In a defining clause after \"the one\", \"that\" is the right choice.<br><br>\n<b>Answer: that</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2200/gate-cse-2012-question-60#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112161",
+      "sourceId": 1112161,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "General Aptitude",
+      "topic": "Verbal Ability",
+      "questionType": "MCQ",
+      "question": "Wanted Temporary, Part-time persons for the post of Field Interviewer to conduct personal interviews to collect and collate economic data. Requirements: High School-pass, must be available for Day, Evening and Saturday work. Transportation paid, expenses reimbursed.\n<br><br>\nWhich one of the following is the best inference from the above advertisement?",
+      "options": [
+        "Gender-discriminatory",
+        "Xenophobic",
+        "Not designed to make the post attractive",
+        "Not gender-discriminatory"
+      ],
+      "correctAnswer": 3,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The advert says \"persons\" and asks for nothing based on gender, so it is not gender-discriminatory.<br><br>\n<b>Answer: Not gender-discriminatory</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2209/gate-cse-2012-question-61#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112162",
+      "sourceId": 1112162,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "A political party orders an arch for the entrance to the ground in which the annual convention is being held. The profile of the arch follows the equation  [latex] y=2x-0.1x^2 [/latex]where [latex]y[/latex] is the height of the arch in meters. The maximum possible height of the arch is",
+      "options": [
+        "8 meters",
+        "10 meters",
+        "12 meters",
+        "14 meters"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "[latex]\\frac{dy}{dx}=2-0.2x=0\\Rightarrow x=10[/latex]<br><br>\ny = 2(10) [latex]-[/latex] 0.1(100) = 10 m<br><br>\n<b>Answer: 10 meters</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2210/gate-cse-2012-question-62#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112163",
+      "sourceId": 1112163,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "An automobile plant contracted to buy shock absorbers from two suppliers X and Y. X supplies 60% and Y supplies 40% of the shock absorbers. All shock absorbers are subjected to a quality test. The ones that pass the quality test are considered reliable. Of X's shock absorbers, 96% are reliable. Of Y's shock absorbers, 72% are reliable.\n<br><br>\nThe probability that a randomly chosen shock absorber, which is found to be reliable, is made by Y is",
+      "options": [
+        "0.288",
+        "0.334",
+        "0.667",
+        "0.72"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Bayes' theorem:<br><br>\n[latex]P(Y\\mid R)=\\frac{0.4\\times0.72}{0.6\\times0.96+0.4\\times0.72}=\\frac{0.288}{0.864}\\approx0.334[/latex]<br><br>\n<b>Answer: 0.334</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2211/gate-cse-2012-question-63#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112164",
+      "sourceId": 1112164,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Which of the following assertions are CORRECT?\n<br><br>\nP: Adding 7 to each entry in a list adds 7 to the mean of the list <br>\nQ: Adding 7 to each entry in a list adds 7 to the standard deviation of the list <br>\nR: Doubling each entry in a list doubles the mean of the list<br>\nS: Doubling each entry in a list leaves the standard deviation of the list unchanged",
+      "options": [
+        "P, Q",
+        "Q, R",
+        "P, R",
+        "R, S"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Checking each statement:<br>- Adding 7: mean +7 (P true), SD unchanged (Q false)<br>\n- Doubling: mean doubles (R true), SD doubles (S false)<br><br>\n<b>Answer: P, R</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2212/gate-cse-2012-question-64#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112165",
+      "sourceId": 1112165,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "General Aptitude",
+      "topic": "Numerical Ability",
+      "questionType": "MCQ",
+      "question": "Given the sequence of terms, AD CG FK JP, the next term is",
+      "options": [
+        "OV",
+        "OW",
+        "PV",
+        "PW"
+      ],
+      "correctAnswer": 0,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Letter positions:<br>\n- First letters: A(1), C(3), F(6), J(10), adding 2, 3, 4, so next is 15 = O<br>\n- Second letters: D(4), G(7), K(11), P(16), adding 3, 4, 5, so next is 22 = V<br><br>\n<b>Answer: OV</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/general-aptitude",
+        "detailUrl": "https://gateoverflow.in/2213/gate-cse-2012-question-65#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112109",
+      "sourceId": 1112109,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "Engineering Mathematics",
+      "topic": "Calculus",
+      "questionType": "MCQ",
+      "question": "Consider the function f(x)=sin(x) in the interval x [latex]\\in [\\pi/4, 7\\pi/4][/latex]. The number and location(s) of the local minima of this function are",
+      "options": [
+        "One, at [latex]\\pi[/latex]/2",
+        "One, at 3[latex]\\pi[/latex]/2",
+        "Two, at [latex]\\pi[/latex]/2 and 3[latex]\\pi[/latex]/2",
+        "Two, at [latex]\\pi[/latex]/4 and 3[latex]\\pi[/latex]/2"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Checking each statement:<br>- Inside the interval, sin x has a minimum at [latex]3\\pi/2[/latex] (value [latex]-[/latex]1).<br>\n- At the left end [latex]\\pi/4[/latex], sin x is increasing, so nearby points are larger: it is a local minimum.<br>\n- At [latex]7\\pi/4[/latex], sin x is increasing towards it, so it is a local maximum.<br><br>\n<b>Answer: Two, at [latex]\\pi/4[/latex] and [latex]3\\pi/2[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/41/gate2012-9#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112111",
+      "sourceId": 1112111,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "Engineering Mathematics",
+      "topic": "Linear Algebra",
+      "questionType": "MCQ",
+      "question": "Let A be the 2x2 matrix with elements [latex]a_{11}=a_{12}=a_{21}=+1[/latex] and [latex]a_{22}=-1[/latex]. Then the eigenvalues of\nthe matrix [latex]A^{19}[/latex] are",
+      "options": [
+        "1024 and -1024",
+        "1024[latex]\\sqrt{2}[/latex] and -1024[latex]\\sqrt{2}[/latex]",
+        "4[latex]\\sqrt{2}[/latex] and -4[latex]\\sqrt{2}[/latex]",
+        "512[latex]\\sqrt{2}[/latex] and -512[latex]\\sqrt{2}[/latex]"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]A=\\begin{bmatrix}1&1\\\\1&-1\\end{bmatrix}[/latex] has [latex]A^2=2I[/latex], so [latex]A^{19}=(A^2)^9A=512A[/latex].<br><br>\nThe eigenvalues of A are [latex]\\pm\\sqrt2[/latex] ([latex]\\lambda^2=2[/latex]), so those of [latex]A^{19}[/latex] are [latex]\\pm512\\sqrt2[/latex].<br><br>\n<b>Answer: [latex]512\\sqrt2[/latex] and [latex]-512\\sqrt2[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/43/gate2012-11#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112128",
+      "sourceId": 1112128,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "Engineering Mathematics",
+      "topic": "Numerical Method",
+      "questionType": "MCQ",
+      "question": "The bisection method is applied to compute a zero of the function  [latex]f(x) = x^{4}-x^{3}-x^{2}-4[/latex] in the interval [1,9]. The method converges to a solution after _____iterations.",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "7"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "f(1) = [latex]-[/latex]5 [latex]\\lt[/latex] 0 and f(9) [latex]\\gt[/latex] 0.<br><br>\n- Iteration 1: x = 5, f(5) = 471 [latex]\\gt[/latex] 0 [latex]\\rightarrow[/latex] [1, 5]<br>\n- Iteration 2: x = 3, f(3) = 41 [latex]\\gt[/latex] 0 [latex]\\rightarrow[/latex] [1, 3]<br>\n- Iteration 3: x = 2, f(2) = 16 [latex]-[/latex] 8 [latex]-[/latex] 4 [latex]-[/latex] 4 = 0 [latex]\\rightarrow[/latex] root found<br><br>\n<b>Answer: 3</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/engineering-mathematics",
+        "detailUrl": "https://gateoverflow.in/1614/gate2012-28#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112101",
+      "sourceId": 1112101,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "Consider the following logical inferences.<br<br>\nI1: If it rains then the cricket match will not be played. <br>\nThe cricket match was played. <br>\nInference: There was no rain. <br>\nI2: If it rains then the cricket match will not be played. <br>\nIt did not rain. <br>\nInference: The cricket match was played. <br><br>\nWhich of the following is TRUE?",
+      "options": [
+        "Both I1 and I2 are correct inferences",
+        "I1 is correct but I2 is not a correct inference",
+        "I1 is not correct but I2 is a correct inference",
+        "Both I1 and I2 are not correct inferences"
+      ],
+      "correctAnswer": 1,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Let R = it rains, M = match is played. Rule: [latex]R\\rightarrow\\neg M[/latex].<br><br>\n- I1: M is true, so [latex]\\neg M[/latex] is false [latex]\\rightarrow[/latex] R must be false (modus tollens) [latex]\\rightarrow[/latex] valid.<br>\n- I2: [latex]\\neg R[/latex] does not tell us anything about M (denying the antecedent) [latex]\\rightarrow[/latex] invalid.<br><br>\n<b>Answer: I1 is correct but I2 is not a correct inference</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/33/gate2012-1#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112113",
+      "sourceId": 1112113,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "Discrete Mathematics",
+      "topic": "Propositional Logic",
+      "questionType": "MCQ",
+      "question": "What is the correct translation of the following statement into mathematical logic? <br>\n\"Some real numbers are rational\"",
+      "options": [
+        "[latex]\\exists x (real(x) \\vee rational(x))[/latex]",
+        "[latex]\\forall x (real(x) \\rightarrow  rational(x)) [/latex]",
+        "[latex]\\exists x (real(x) \\wedge rational(x))[/latex]",
+        "[latex]\\exists x (rational(x) \\rightarrow real(x))[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "\"Some real numbers are rational\": there exists an x that is real and rational.<br><br>\n[latex]\\exists x\\,(real(x)\\wedge rational(x))[/latex]<br><br>\n<b>Answer: [latex]\\exists x(real(x)\\wedge rational(x))[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/45/gate2012-13#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112117",
+      "sourceId": 1112117,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "Discrete Mathematics",
+      "topic": "Planar Graph",
+      "questionType": "MCQ",
+      "question": "Let G be a simple undirected planar graph on 10 vertices with 15 edges. If G is a connected graph,\nthen the number of bounded faces in any embedding of G on the plane is equal to",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctAnswer": 3,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "Euler's formula: f = e [latex]-[/latex] v + 2 = 15 [latex]-[/latex] 10 + 2 = 7 faces, including the one unbounded outer face.<br><br>\nBounded faces = 7 [latex]-[/latex] 1 = 6<br><br>\n<b>Answer: 6</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/49/gate2012-17#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112121",
+      "sourceId": 1112121,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "Consider a random variable X that takes values +1 and -1 with probability 0.5 each. The values of\nthe cumulative distribution function F(x) at x = -1 and +1 are",
+      "options": [
+        "0 and 0.5",
+        "0 and 1",
+        "0.5 and 1",
+        "0.25 and 0.75"
+      ],
+      "correctAnswer": 2,
+      "marks": 1,
+      "negativeMarking": 0.3333,
+      "explanation": "[latex]F(x)=P(X\\le x)[/latex]:<br>\n- F([latex]-[/latex]1) = P(X = [latex]-[/latex]1) = 0.5<br>\n- F(1) = 0.5 + 0.5 = 1<br><br>\n<b>Answer: 0.5 and 1</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1577/gate2012-21#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112126",
+      "sourceId": 1112126,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "Which of the following graphs is isomorphic to <br><img src=\"/pyq/images/GATE_CS_20121_q26.jpg\"/><br><img src=\"/pyq/images/GATE_CS_20121_q26a.jpg\"/>",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "The given graph has 8 vertices and 8 edges, exactly one cycle of length 5, and a degree-4 vertex on that cycle carrying a pendant vertex and a path of length 2.<br><br>\n- A has a 3-cycle and D has a 4-cycle [latex]\\rightarrow[/latex] not isomorphic.<br>\n- C has a 5-cycle but no vertex of degree 4.<br>\n- B matches: 5-cycle (closed by the long arc), with the degree-4 vertex carrying one leaf and a 2-edge path.<br><br>\n<b>Answer: B</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1611/gate2012-26#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112133",
+      "sourceId": 1112133,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "Discrete Mathematics",
+      "topic": "Probability Theory",
+      "questionType": "MCQ",
+      "question": "Suppose a fair six-sided die is rolled once. If the value on the die is 1, 2, or 3, the die is rolled a\nsecond time. What is the probability that the sum total of values that turn up is at least 6?",
+      "options": [
+        "[latex]10/20[/latex]",
+        "[latex]5/12[/latex]",
+        "[latex]2/3[/latex]",
+        "[latex]1/6[/latex]"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Checking each statement:<br>- First roll 4 or 5: no second roll, sum [latex]\\lt[/latex] 6. First roll 6: success, probability 1/6.<br>\n- First 1: need second [latex]\\ge[/latex] 5 (2/6); first 2: [latex]\\ge[/latex] 4 (3/6); first 3: [latex]\\ge[/latex] 3 (4/6).<br><br>\n[latex]P=\\frac16+\\frac16\\cdot\\frac{2+3+4}{6}=\\frac{6}{36}+\\frac{9}{36}=\\frac{15}{36}=\\frac{5}{12}[/latex]<br><br>\n<b>Answer: 5/12</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1751/gate2012-33#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112137",
+      "sourceId": 1112137,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "Discrete Mathematics",
+      "topic": "Functions",
+      "questionType": "MCQ",
+      "question": "How many onto (or surjective) functions are there from an n-element ( [latex]n \\geq 2[/latex] ) set to a 2-element set?",
+      "options": [
+        "[latex]2^{n}[/latex]",
+        "[latex]2^{n}-1[/latex]",
+        "[latex]2^{n}-2[/latex]",
+        "[latex]2(2^{n}-2)[/latex]"
+      ],
+      "correctAnswer": 2,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "All functions to {a, b}: [latex]2^n[/latex]. Remove the 2 constant functions (all to a, all to b), which are not onto.<br><br>\n<b>Answer: [latex]2^n-2[/latex]</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/1759/gate2012-37#a_list"
+      }
+    },
+    {
+      "id": "gate-cse-2012-1112138",
+      "sourceId": 1112138,
+      "year": 2012,
+      "set": null,
+      "exam": "GATE CSE 2012",
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "questionType": "MCQ",
+      "question": "Let G be a complete undirected graph on 6 vertices. If vertices of G are labeled, then the number of\ndistinct cycles of length 4 in G is equal to",
+      "options": [
+        "15",
+        "45",
+        "90",
+        "360"
+      ],
+      "correctAnswer": 1,
+      "marks": 2,
+      "negativeMarking": 0.6667,
+      "explanation": "Choose 4 vertices: [latex]\\binom64=15[/latex]. Four labelled vertices form [latex]\\frac{(4-1)!}{2}=3[/latex] different 4-cycles.<br><br>\n15 [latex]\\times[/latex] 3 = 45<br><br>\n<b>Answer: 45</b>",
+      "sourceReference": {
+        "provider": "PracticePaper",
+        "url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+        "subjectUrl": "https://practicepaper.in/gate-cse/discrete-mathematics",
+        "detailUrl": "https://gateoverflow.in/473/gate2012-38#a_list"
+      }
+    }
+  ]
+}
